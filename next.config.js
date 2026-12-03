@@ -31,11 +31,20 @@ const nextConfig = {
       '/for-foreigners': '/blog/register-company-as-foreigner',
       '/taxes': '/blog/company-taxes-north-macedonia',
     };
-    return Object.entries(map).map(([source, destination]) => ({
+    // Free tools are Macedonian-only and live under /mk (same paths as on nexa.mk).
+    const tools = ['/test-biznis', '/test-biznis/r/:code', '/procenka-biznis'].map((source) => ({
       source,
-      destination,
-      permanent: true,
+      destination: `/mk${source}`,
+      permanent: false,
     }));
+    return [
+      ...Object.entries(map).map(([source, destination]) => ({
+        source,
+        destination,
+        permanent: true,
+      })),
+      ...tools,
+    ];
   },
 };
 
