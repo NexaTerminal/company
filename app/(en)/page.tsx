@@ -7,13 +7,13 @@ const locale = 'en' as const;
 export const metadata = buildMetadata({
   locale,
   basePath: '/',
-  title: 'Company Registration in North Macedonia — Free Guides 2026',
+  title: 'Legal Guides for Companies in North Macedonia (2026)',
   description:
-    'Free guides to register and run a company in North Macedonia: DOO/DOOEL setup, costs, changes, taxes, VAT, compliance and GDPR — in English and Macedonian.',
+    'Free guides for companies in North Macedonia: founding a DOO, company changes, corporate decisions, tax and VAT, compliance, GDPR and regulation.',
   keywords: [
-    'company registration Macedonia', 'company registration North Macedonia', 'register a company Macedonia',
-    'company formation Macedonia', 'open a company in Macedonia', 'start a business Macedonia',
-    'LLC registration Macedonia', 'DOO registration', 'company registration Skopje', 'Central Registry',
+    'company law North Macedonia', 'business guides Macedonia', 'company compliance Macedonia',
+    'company registration North Macedonia', 'company changes Macedonia', 'corporate tax Macedonia',
+    'VAT North Macedonia', 'GDPR Macedonia', 'DOO DOOEL', 'Central Registry',
   ],
 });
 

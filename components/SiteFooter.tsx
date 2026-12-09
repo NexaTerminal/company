@@ -6,7 +6,7 @@ import Image from 'next/image';
 type Lang = 'en' | 'mk';
 
 const GUIDE_LINKS = [
-  { href: '/category/registration', en: 'Company registration', mk: 'Регистрација на фирма' },
+  { href: '/category/registration', en: 'Founding a company', mk: 'Основање фирма' },
   { href: '/blog/company-legal-forms-north-macedonia', en: 'Legal forms (DOO, DOOEL, AD)', mk: 'Правни форми (ДОО, ДООЕЛ, АД)' },
   { href: '/blog/how-to-register-company-north-macedonia', en: 'Registration process', mk: 'Постапка за регистрација' },
   { href: '/blog/register-company-as-foreigner', en: 'For foreigners', mk: 'За странци' },
@@ -30,7 +30,7 @@ export default function SiteFooter({ language }: { language: Lang }) {
   const t = {
     en: {
       siteName: 'Company.Nexa.mk',
-      sitePurpose: 'Plain-language guide to company registration in North Macedonia (DOO, AD, sole proprietor, branch).',
+      sitePurpose: 'Plain-language guides for companies in North Macedonia: founding, changes, tax, compliance, data protection and regulation.',
       aboutLink: 'About this site',
       ecosystem: 'Part of the Nexa ecosystem',
       legal: 'Legal',
@@ -54,7 +54,7 @@ export default function SiteFooter({ language }: { language: Lang }) {
     },
     mk: {
       siteName: 'Company.Nexa.mk',
-      sitePurpose: 'Водич со јасен јазик за регистрација на компанија во Северна Македонија (ДОО, АД, индивидуален претприемач, подружница).',
+      sitePurpose: 'Водичи со јасен јазик за фирмите во Северна Македонија: основање, промени, даноци, усогласеност, заштита на податоци и регулатива.',
       aboutLink: 'За оваа страница',
       ecosystem: 'Дел од Nexa екосистемот',
       legal: 'Правно',

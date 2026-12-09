@@ -1,13 +1,13 @@
 # Company.Nexa.mk
-> A plain-language guide to running a business in North Macedonia — for founders and business owners. Covers company registration, company changes, tax, compliance, personal data protection (GDPR) and general corporate matters. Bilingual (English at the root, Macedonian under /mk). Every guide cites the law it is based on. Part of the Nexa ecosystem.
+> Plain-language legal and business guides for companies in North Macedonia — for owners, managers and the people who run a company's administration. Covers founding a company, company changes, corporate decisions, tax and VAT, compliance, personal data protection (GDPR) and sector regulation. (Legal questions of individuals are covered by the sister site samodaprasham.mk.) Bilingual (English at the root, Macedonian under /mk). Every guide cites the law it is based on. Part of the Nexa ecosystem.
 
 ## Topics (category hubs)
-- [Company Registration](https://company.nexa.mk/category/registration) — choosing a legal form (DOO, DOOEL, PDOO, AD, sole proprietor), share capital, the Central Registry process, documents, costs, and registration for foreigners.
+- [Founding a Company](https://company.nexa.mk/category/registration) — choosing a legal form (DOO, DOOEL, PDOO, AD, sole proprietor), share capital, the Central Registry process, documents, costs, and registration for foreigners.
 - [Company Changes](https://company.nexa.mk/category/company-changes) — changing the manager, address, name, activity, ownership or share capital, and filing changes with the Central Registry.
 - [Tax](https://company.nexa.mk/category/tax) — corporate profit tax, VAT, personal income tax, contributions, and the obligations of a running business.
 - [Compliance](https://company.nexa.mk/category/compliance) — bookkeeping and annual accounts, UBO registration, AML, licences, corporate governance.
 - [Data Protection (GDPR)](https://company.nexa.mk/category/data-protection) — personal-data-protection duties for businesses under the Law on Personal Data Protection and the GDPR.
-- [General / Other](https://company.nexa.mk/category/other) — everything else a business owner should know.
+- [Corporate & Regulatory](https://company.nexa.mk/category/other) — corporate governance, owner and manager decisions, contracts, licences, employer duties and sector regulation.
 
 Macedonian versions of every page live under the `/mk` prefix (e.g. https://company.nexa.mk/mk/category/tax).
 

@@ -18,8 +18,8 @@ export default function HomeView({ locale }: { locale: Locale }) {
 
   const heading =
     locale === 'mk'
-      ? 'Регистрација на компанија и водење бизнис во Северна Македонија'
-      : 'Company registration & running a business in North Macedonia';
+      ? 'Правни и деловни водичи за фирми во Северна Македонија'
+      : 'Legal and business guides for companies in North Macedonia';
 
   return (
     <div className="min-h-screen flex flex-col bg-gradient-to-br from-slate-50 to-blue-50">

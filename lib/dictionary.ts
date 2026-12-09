@@ -48,7 +48,7 @@ export interface Dictionary {
 
 const en: Dictionary = {
   siteName: 'Company · Nexa',
-  tagline: 'A plain-language guide to running a business in North Macedonia — registration, changes, tax, compliance, data protection and more.',
+  tagline: 'Everything a company in North Macedonia needs to know, from founding to day-to-day operations: company changes, corporate decisions, tax, compliance, data protection and regulation. Plain language, with the law cited.',
   nav: {
     topics: 'Topics',
     search: 'Search',
@@ -70,7 +70,7 @@ const en: Dictionary = {
     noResults: 'No articles found.',
   },
   footer: {
-    sitePurpose: 'Practical, plain-language guidance for founders and business owners in North Macedonia. Every guide cites the law it is based on and is general information, not legal advice.',
+    sitePurpose: 'Practical, plain-language guidance for companies in North Macedonia: owners, managers and the people who run their administration. Every guide cites the law it is based on and is general information, not legal advice.',
     topics: 'Topics',
     ecosystem: 'Part of the Nexa ecosystem',
     legal: 'Legal',
@@ -91,7 +91,7 @@ const en: Dictionary = {
 
 const mk: Dictionary = {
   siteName: 'Компанија · Nexa',
-  tagline: 'Водич со јасен јазик за водење бизнис во Северна Македонија — регистрација, промени, даноци, усогласеност, заштита на податоци и повеќе.',
+  tagline: 'Сè што треба да знае една фирма во Северна Македонија, од основање до секојдневно работење: промени во фирма, корпоративни одлуки, даноци, усогласеност, заштита на лични податоци и регулатива. Со јасен јазик и со наведен закон.',
   nav: {
     topics: 'Теми',
     search: 'Пребарување',
@@ -113,7 +113,7 @@ const mk: Dictionary = {
     noResults: 'Не се пронајдени статии.',
   },
   footer: {
-    sitePurpose: 'Практични совети со јасен јазик за основачи и сопственици на бизниси во Северна Македонија. Секој водич го наведува законот на кој се темели и е општа информација, а не правен совет.',
+    sitePurpose: 'Практични совети со јасен јазик за фирмите во Северна Македонија: сопственици, управители и луѓето што ја водат администрацијата. Секој водич го наведува законот на кој се темели и е општа информација, а не правен совет.',
     topics: 'Теми',
     ecosystem: 'Дел од Nexa екосистемот',
     legal: 'Правно',

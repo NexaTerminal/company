@@ -36,7 +36,7 @@ export function GET() {
   <channel>
     <title>Company · Nexa — Guides for running a business in North Macedonia</title>
     <link>${SITE_URL}</link>
-    <description>Registration, changes, tax, compliance, data protection and more.</description>
+    <description>Guides for companies in North Macedonia: founding, company changes, corporate decisions, tax, compliance, data protection and regulation.</description>
     <language>en</language>
     <lastBuildDate>${new Date().toUTCString()}</lastBuildDate>
 ${items}

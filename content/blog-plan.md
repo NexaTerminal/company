@@ -8,6 +8,18 @@ Site: Next.js, content in JSON. English at the root (`content/<category>.json`),
 (`content/mk/<category>.json`). Every article exists in both languages, same `slug` and `id`.
 Free Nexa tool links for Macedonian articles: add the slug to `lib/nexaTools.ts` (MK pages only).
 
+## Positioning (decided 09.12.2026)
+
+company.nexa.mk is **the Nexa site for companies**. samodaprasham.mk is for individuals.
+Founding a company is one topic, not the identity. Scope: everything a company in North Macedonia
+deals with: founding and legal forms, Central Registry changes, owner/manager decisions and
+corporate governance, tax and VAT, accounting and annual accounts, compliance (UBO, AML, licences),
+personal data protection, employer duties (from the company's side), contracts and sector regulation.
+Reader: owner, manager, office/HR/admin person, accountant, foreign investor.
+A topic that concerns a person as a private individual belongs on samodaprasham.mk; link across instead.
+New topics with no category yet go under "Corporate & Regulatory" (`other`) until there are 3+ articles,
+then get their own category (likely next: "Employer duties", "Contracts").
+
 ## Goals (baseline: Search Console, 08.09–07.12.2026)
 
 | Metric | Now (3 months) | Target by 31.03.2027 | Target by 30.09.2027 |

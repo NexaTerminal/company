@@ -65,7 +65,7 @@ export function breadcrumbSchema(path: string, leafName: string) {
     '@type': 'BreadcrumbList',
     itemListElement: [
       { '@type': 'ListItem', position: 1, name: 'Nexa', item: 'https://nexa.mk' },
-      { '@type': 'ListItem', position: 2, name: 'Company Registration', item: SITE_URL },
+      { '@type': 'ListItem', position: 2, name: 'Company · Nexa', item: SITE_URL },
       { '@type': 'ListItem', position: 3, name: leafName, item: `${SITE_URL}${path}` },
     ],
   };

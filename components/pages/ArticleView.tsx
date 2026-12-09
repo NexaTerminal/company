@@ -64,7 +64,7 @@ export default function ArticleView({ locale, slug }: { locale: Locale; slug: st
       url: canonicalUrl(locale, '/about'),
       image: AUTHOR.image,
       jobTitle: AUTHOR.jobTitle,
-      knowsAbout: ['corporate law', 'company registration', 'tax', 'compliance', 'data protection'],
+      knowsAbout: ['corporate law', 'company law', 'tax', 'compliance', 'data protection', 'regulation'],
       sameAs: AUTHOR.sameAs,
     },
     publisher: {

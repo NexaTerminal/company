@@ -20,7 +20,7 @@ const copy = {
       'The terminal automates document generation, contract analysis, AI-assisted legal research, and compliance health checks. The guide sites translate complex legal procedures into plain language so people can act with confidence — or get matched to a verified professional when they need help.',
     ],
     whyTitle: 'Why this site exists',
-    why: 'company.nexa.mk is the company-registration guide within the Nexa ecosystem. It walks founders through entity selection (DOO, AD, sole proprietor, branch, representative office), the Central Registry process, document and notary requirements, AML/UBO obligations, and realistic timelines and costs — all sourced from current Macedonian regulation.',
+    why: 'company.nexa.mk is the Nexa guide for companies. samodaprasham.mk answers the legal questions of individuals; this site covers what a company needs: founding and legal forms, changes in the Central Registry, owner and manager decisions, corporate profit tax and VAT, annual accounts, UBO and AML duties, personal data protection, licences and other regulation. Every guide is based on current Macedonian law and cites it.',
     operatorTitle: 'Operator',
     operator: [
       'Legal entity: Company for Services NEKSA AMD DOOEL Skopje',
@@ -31,7 +31,7 @@ const copy = {
     sistersTitle: 'Other Nexa properties',
     sisters: [
       { name: 'nexa.mk', label: 'Terminal — the SaaS app for documents, AI, and compliance', url: 'https://nexa.mk' },
-      { name: 'samodaprasham.mk', label: 'Consumer legal questions and answers', url: 'https://samodaprasham.mk' },
+      { name: 'samodaprasham.mk', label: 'Everyday legal questions for individuals', url: 'https://samodaprasham.mk' },
       { name: 'immigration.mk', label: 'Immigration guide for North Macedonia', url: 'https://immigration.mk' },
       { name: 'macedoniancitizenship.mk', label: 'Macedonian citizenship application guide', url: 'https://macedoniancitizenship.mk' },
       { name: 'iplaw.nexa.mk', label: 'IP, trademark and patent guide', url: 'https://iplaw.nexa.mk' },
@@ -47,7 +47,7 @@ const copy = {
       'Терминалот автоматизира изработка на документи, анализа на договори, правно истражување потпомогнато од вештачка интелигенција и проверки на усогласеност. Водич-сајтовите ги преведуваат сложените правни постапки на јасен јазик за луѓето да дејствуваат со сигурност — или да се поврзат со верифициран професионалец кога им треба помош.',
     ],
     whyTitle: 'Зошто постои овој сајт',
-    why: 'company.nexa.mk е водичот за регистрација на компанија во Nexa екосистемот. Ги води основачите низ изборот на правен ентитет (ДОО, АД, индивидуален претприемач, подружница, претставништво), процесот на Централниот регистар, барањата за документи и нотар, AML/UBO обврските, како и реалните рокови и трошоци — сè базирано на актуелните македонски прописи.',
+    why: 'company.nexa.mk е водичот на Nexa за фирми. samodaprasham.mk одговара на правните прашања на граѓаните, а овој сајт го покрива она што ѝ треба на една фирма: основање и правни форми, промени во Централниот регистар, одлуки на содружниците и управителот, данок на добивка и ДДВ, годишна сметка, обврски за вистински сопственик и спречување перење пари, заштита на лични податоци, дозволи и друга регулатива. Секој водич се темели на актуелните македонски прописи и ги наведува.',
     operatorTitle: 'Оператор',
     operator: [
       'Правен субјект: Друштво за услуги НЕКСА АМД ДООЕЛ Скопје',
@@ -58,14 +58,14 @@ const copy = {
     sistersTitle: 'Други Nexa имоти',
     sisters: [
       { name: 'nexa.mk', label: 'Терминал — SaaS апликација за документи, AI и усогласеност', url: 'https://nexa.mk' },
-      { name: 'samodaprasham.mk', label: 'Прашања и одговори за потрошувачко право', url: 'https://samodaprasham.mk' },
+      { name: 'samodaprasham.mk', label: 'Секојдневни правни прашања за граѓаните', url: 'https://samodaprasham.mk' },
       { name: 'immigration.mk', label: 'Водич за имиграција во Северна Македонија', url: 'https://immigration.mk' },
       { name: 'macedoniancitizenship.mk', label: 'Водич за барање за македонско државјанство', url: 'https://macedoniancitizenship.mk' },
       { name: 'iplaw.nexa.mk', label: 'Водич за интелектуална сопственост, трговски марки и патенти', url: 'https://iplaw.nexa.mk' },
       { name: 'topics.nexa.mk', label: 'Платформа за прашања и одговори од експерти', url: 'https://topics.nexa.mk' },
     ],
     ctaTitle: 'Бесплатни алатки на Nexa',
-    ctaText: 'Документи за основање и за промени во фирма, проверки на усогласеност и калкулатори за плата и данок на добивка. Пробајте ги пред да се регистрирате — основниот пакет на Nexa е бесплатен засекогаш.',
+    ctaText: 'Документи за основање и за промени во фирма, проверки на усогласеност и калкулатори за плата и данок на добивка. Основниот пакет на Nexa е бесплатен засекогаш.',
     ctaButton: 'Погледнете ги алатките',
   },
 };
@@ -79,7 +79,7 @@ export default function AboutPage() {
     '@type': 'BreadcrumbList',
     itemListElement: [
       { '@type': 'ListItem', position: 1, name: 'Nexa', item: 'https://nexa.mk' },
-      { '@type': 'ListItem', position: 2, name: 'Company Registration', item: 'https://company.nexa.mk' },
+      { '@type': 'ListItem', position: 2, name: 'Company · Nexa', item: 'https://company.nexa.mk' },
       { '@type': 'ListItem', position: 3, name: 'About', item: 'https://company.nexa.mk/about' },
     ],
   };

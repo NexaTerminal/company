@@ -7,16 +7,16 @@ const inter = Inter({ subsets: ['latin', 'cyrillic'], display: 'swap' });
 
 const SITE_URL = 'https://company.nexa.mk';
 
-const TITLE_EN = 'Company Registration in North Macedonia (2026) · Nexa';
+const TITLE_EN = 'Legal Guides for Companies in North Macedonia (2026) · Nexa';
 const DESC_EN =
-  'Step-by-step guide to registering a company in North Macedonia: DOO, DOOEL, PDOO, AD, sole proprietor and branch — capital, fees, taxes, and incorporation for foreigners.';
+  'Plain-language guides for companies in North Macedonia: founding, company changes, corporate decisions, tax and VAT, compliance, data protection and regulation.';
 
 export const rootMetadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: TITLE_EN,
   description: DESC_EN,
   keywords:
-    'company registration Macedonia, DOO registration, open company North Macedonia, регистрација на фирма, регистрација на фирма во Македонија, ДОО, ДООЕЛ, ПДОО, АД, Централен регистар',
+    'companies North Macedonia, company law Macedonia, company registration Macedonia, corporate compliance Macedonia, VAT Macedonia, GDPR Macedonia, фирма, ДОО, ДООЕЛ, усогласеност, даноци за фирми, Централен регистар',
   // No root-level alternates: every page sets its own canonical (and hreflang where both languages exist).
   openGraph: {
     title: TITLE_EN,
@@ -31,7 +31,7 @@ export const rootMetadata: Metadata = {
         url: `${SITE_URL}/marketing-5.jpg`,
         width: 1200,
         height: 630,
-        alt: 'Nexa — Company Registration in North Macedonia',
+        alt: 'Nexa — Legal guides for companies in North Macedonia',
       },
     ],
   },

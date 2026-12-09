@@ -4,7 +4,7 @@
 ---
 ## Company Registration in North Macedonia: Register a Company (2026)
 URL: https://company.nexa.mk/blog/register-company-north-macedonia
-Category: Company Registration
+Category: Founding a Company
 Published: 2026-05-21
 Updated: 2026-09-14
 Summary: How to register a company in North Macedonia (Macedonia): company formation via DOO or DOOEL (EUR 5,000 capital, payable within a year), 100% foreign ownership with no residency, and a flat 10% corporate profit tax.
@@ -50,7 +50,7 @@ A: At the Central Registry of the Republic of North Macedonia, through its One-S
 ---
 ## LLC Registration in North Macedonia: DOO, DOOEL, PDOO & AD
 URL: https://company.nexa.mk/blog/company-legal-forms-north-macedonia
-Category: Company Registration
+Category: Founding a Company
 Published: 2026-05-21
 Updated: 2026-09-14
 Summary: LLC registration in Macedonia means a DOO or DOOEL. Compare the company legal forms — DOO, DOOEL (single-member LLC), PDOO, AD, sole proprietor and branch — by founders, capital, liability and best use.
@@ -78,7 +78,7 @@ A: The simplified LLC (PDOO) requires only EUR 1, and a sole proprietor (TP) req
 ---
 ## How to Register a Company in North Macedonia, Step by Step
 URL: https://company.nexa.mk/blog/how-to-register-company-north-macedonia
-Category: Company Registration
+Category: Founding a Company
 Published: 2026-05-21
 Updated: 2026-09-14
 Summary: The registration process through the Central Registry's One-Stop-Shop System, the documents you need, what it costs, and how long it takes.
@@ -125,7 +125,7 @@ A: The Central Registry usually decides within five business days, and within 24
 ---
 ## Registering a Company in North Macedonia as a Foreigner
 URL: https://company.nexa.mk/blog/register-company-as-foreigner
-Category: Company Registration
+Category: Founding a Company
 Published: 2026-05-21
 Updated: 2026-09-14
 Summary: Foreigners can own and manage a company 100% with no residency requirement — and forming a company can open a path to a residence permit. Plus FDI registration and post-registration obligations.

@@ -4,8 +4,8 @@
     "slug": "registration",
     "icon": "Building2",
     "image": "/categories/registration.jpg",
-    "name_en": "Company Registration",
-    "name_mk": "Регистрација на фирма",
+    "name_en": "Founding a Company",
+    "name_mk": "Основање фирма",
     "description_en": "Choosing a legal form, share capital, the registration process, documents and costs — including for foreigners.",
     "description_mk": "Избор на правна форма, основачки влог, постапка за регистрација, документи и трошоци — вклучително и за странци."
   },
@@ -54,9 +54,9 @@
     "slug": "other",
     "icon": "FileText",
     "image": "/categories/other.jpg",
-    "name_en": "General / Other",
-    "name_mk": "Друго",
-    "description_en": "Everything else a business owner should know that doesn't fit neatly into the other topics.",
-    "description_mk": "Сè друго што треба да го знае еден сопственик на бизнис, а не спаѓа во другите теми."
+    "name_en": "Corporate & Regulatory",
+    "name_mk": "Корпоративно и регулаторно",
+    "description_en": "Corporate governance, decisions of owners and managers, contracts, licences, employer duties and sector regulation.",
+    "description_mk": "Корпоративно управување, одлуки на содружниците и управителот, договори, дозволи, обврски на работодавачот и секторска регулатива."
   }
 ]
