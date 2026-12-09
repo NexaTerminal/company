@@ -8,6 +8,7 @@ import { Card, CardContent } from '@/components/ui/card';
 import { ArrowRight, ExternalLink } from 'lucide-react';
 import SiteNavbar from '@/components/SiteNavbar';
 import SiteFooter from '@/components/SiteFooter';
+import { nexaUrl } from '@/lib/nexaTools';
 
 const copy = {
   en: {
@@ -36,12 +37,6 @@ const copy = {
       { name: 'iplaw.nexa.mk', label: 'IP, trademark and patent guide', url: 'https://iplaw.nexa.mk' },
       { name: 'topics.nexa.mk', label: 'Expert-authored Q&A platform', url: 'https://topics.nexa.mk' },
     ],
-    forProsTitle: 'For lawyers and accountants',
-    forProsText: 'Join the Nexa network as a Super User: get exclusive lead routing, sub-seats for your clients, and distribution through our newsletter and Topics platform.',
-    forProsCta: 'For lawyers and accountants: join the Nexa network →',
-    ctaTitle: 'Ready to start?',
-    ctaText: 'Create a Nexa account to access the terminal, generate documents, and connect to verified professionals.',
-    ctaButton: 'Open a Nexa account',
   },
   mk: {
     badge: 'Дел од Nexa екосистемот',
@@ -69,12 +64,9 @@ const copy = {
       { name: 'iplaw.nexa.mk', label: 'Водич за интелектуална сопственост, трговски марки и патенти', url: 'https://iplaw.nexa.mk' },
       { name: 'topics.nexa.mk', label: 'Платформа за прашања и одговори од експерти', url: 'https://topics.nexa.mk' },
     ],
-    forProsTitle: 'За адвокати и сметководители',
-    forProsText: 'Придружете се на Nexa мрежата како Super User: ексклузивно насочување на потенцијални клиенти, под-седишта за вашите клиенти и дистрибуција преку нашиот newsletter и Topics платформа.',
-    forProsCta: 'За адвокати и сметководители: придружете се на Nexa мрежата →',
-    ctaTitle: 'Подготвени сте да започнете?',
-    ctaText: 'Креирајте Nexa сметка за да пристапите до терминалот, да генерирате документи и да се поврзете со верифицирани професионалци.',
-    ctaButton: 'Отворете Nexa сметка',
+    ctaTitle: 'Бесплатни алатки на Nexa',
+    ctaText: 'Документи за основање и за промени во фирма, проверки на усогласеност и калкулатори за плата и данок на добивка. Пробајте ги пред да се регистрирате — основниот пакет на Nexa е бесплатен засекогаш.',
+    ctaButton: 'Погледнете ги алатките',
   },
 };
 
@@ -150,33 +142,22 @@ export default function AboutPage() {
             </div>
           </section>
 
-          {/* For-professionals cross-link (B.1) */}
-          <section className="mb-12">
-            <Card className="bg-gradient-to-r from-[#1E4DB7] to-[#2BB3C0] border-0 shadow-xl">
-              <CardContent className="p-8 text-white">
-                <h2 className="text-2xl font-bold mb-3">{t.forProsTitle}</h2>
-                <p className="text-blue-100 mb-5 leading-relaxed">{t.forProsText}</p>
-                <a href="https://nexa.mk/for-professionals" className="inline-flex items-center text-white font-semibold underline hover:no-underline">
-                  {t.forProsCta}
-                </a>
-              </CardContent>
-            </Card>
-          </section>
-
+          {language === 'mk' && (
           <section>
             <Card className="bg-white border border-gray-200 shadow-md">
               <CardContent className="p-8 lg:p-10">
-                <h2 className="text-2xl lg:text-3xl font-bold text-gray-900 mb-3">{t.ctaTitle}</h2>
-                <p className="text-gray-700 mb-6 text-lg">{t.ctaText}</p>
-                <a href="https://nexa.mk/signup">
+                <h2 className="text-2xl lg:text-3xl font-bold text-gray-900 mb-3">{copy.mk.ctaTitle}</h2>
+                <p className="text-gray-700 mb-6 text-lg">{copy.mk.ctaText}</p>
+                <a href={nexaUrl('/alatki', 'about', 'cta')}>
                   <Button size="lg" className="bg-[#1E4DB7] hover:bg-[#163d92] text-white px-8 py-6 rounded-xl shadow-lg">
-                    {t.ctaButton}
+                    {copy.mk.ctaButton}
                     <ArrowRight className="ml-2 h-5 w-5" />
                   </Button>
                 </a>
               </CardContent>
             </Card>
           </section>
+          )}
         </article>
       </main>
 

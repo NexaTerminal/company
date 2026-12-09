@@ -31,12 +31,12 @@ const nextConfig = {
       '/for-foreigners': '/blog/register-company-as-foreigner',
       '/taxes': '/blog/company-taxes-north-macedonia',
     };
-    // Free tools are Macedonian-only and live under /mk (same paths as on nexa.mk).
-    const tools = ['/test-biznis', '/test-biznis/r/:code', '/procenka-biznis'].map((source) => ({
-      source,
-      destination: `/mk${source}`,
-      permanent: false,
-    }));
+    // The free tools now live only on nexa.mk (same paths, same share-code
+    // format), so old links and shared results keep working there.
+    const tools = ['/test-biznis', '/test-biznis/r/:code', '/procenka-biznis'].flatMap((path) => [
+      { source: path, destination: `https://nexa.mk${path}`, permanent: true },
+      { source: `/mk${path}`, destination: `https://nexa.mk${path}`, permanent: true },
+    ]);
     return [
       ...Object.entries(map).map(([source, destination]) => ({
         source,

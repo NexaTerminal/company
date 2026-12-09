@@ -46,11 +46,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     })),
   ];
 
-  // Free tools — Macedonian only.
-  for (const path of ['/test-biznis', '/procenka-biznis']) {
-    entries.push({ url: canonicalUrl('mk', path), lastModified: now, changeFrequency: 'monthly', priority: 0.8 });
-  }
-
   for (const { path, priority, changeFrequency } of localisedPaths) {
     for (const locale of LOCALE_LIST) {
       const slug = path.startsWith('/blog/') ? path.replace('/blog/', '') : undefined;

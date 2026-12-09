@@ -9,6 +9,8 @@ import ArticleCard from '@/components/ArticleCard';
 import AuthorBio from '@/components/AuthorBio';
 import BlogContactForm from '@/components/BlogContactForm';
 import { SidebarContactCta, InContentCta, FloatingContactCta } from '@/components/ArticleCtas';
+import { NexaToolBox, NexaToolSidebar } from '@/components/NexaToolBox';
+import { getArticleTools } from '@/lib/nexaTools';
 import {
   getArticleBySlug,
   getRelatedArticles,
@@ -38,10 +40,14 @@ export default function ArticleView({ locale, slug }: { locale: Locale; slug: st
     ? (article.image.startsWith('http') ? article.image : SITE_URL + article.image)
     : `${SITE_URL}/marketing-5.jpg`;
 
-  // Mid-article CTA position (only for longer articles).
-  const ctaIndex = article.content.sections.length >= 3
-    ? Math.floor(article.content.sections.length * 0.66)
-    : -1;
+  // Free Nexa tool for this article (Macedonian pages only).
+  const sectionCount = article.content.sections.length;
+  const tools = getArticleTools(article.slug, locale, sectionCount);
+
+  // Mid-article expert CTA (only for longer articles). If the tool box sits in
+  // the same slot, move the expert CTA one section later (or drop it).
+  let ctaIndex = sectionCount >= 3 ? Math.floor(sectionCount * 0.66) : -1;
+  if (tools && ctaIndex === tools.after) ctaIndex = ctaIndex + 1 < sectionCount ? ctaIndex + 1 : -1;
 
   const articleSchema = {
     '@context': 'https://schema.org',
@@ -170,6 +176,7 @@ export default function ArticleView({ locale, slug }: { locale: Locale; slug: st
                             ))}
                           </div>
                         </section>
+                        {tools && i === tools.after && <NexaToolBox tools={tools} slug={article.slug} />}
                         {i === ctaIndex && <InContentCta locale={locale} />}
                       </Fragment>
                     );
@@ -215,6 +222,7 @@ export default function ArticleView({ locale, slug }: { locale: Locale; slug: st
 
               {/* Sidebar */}
               <aside className="lg:col-span-4 space-y-6 lg:sticky lg:top-24 lg:self-start">
+                {tools && <NexaToolSidebar tools={tools} slug={article.slug} />}
                 <SidebarContactCta locale={locale} />
                 <AuthorBio locale={locale} />
               </aside>

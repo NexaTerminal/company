@@ -17,13 +17,13 @@ export default function ContactView({
     locale === 'mk'
       ? {
           title: 'Најдете верифициран експерт',
-          desc: 'Кажете ни неколку детали за вашето прашање и ќе ви помогнеме да се поврзете со верифициран експерт од мрежата на Nexa. Ќе добиете јасен опсег и понуда — без обврска.',
+          desc: 'Кажете ни неколку детали за вашето прашање и ќе провериме дали има достапен професионалец од мрежата на Nexa. Ако некој го преземе барањето, ве контактира директно со опсег и цена.',
           consent:
             'Кога ќе нѐ контактирате, вашето барање се презентира пред верифицираната Nexa мрежа анонимно — без вашето име. Контактот го споделуваме само доколку професионалец изрази интерес да помогне, а барањето можете да го повлечете во секое време на info@nexa.mk. Кон Nexa немате финансиски обврски; условите и цената ги договарате директно со професионалецот.',
         }
       : {
           title: 'Find a verified expert',
-          desc: 'Tell us a few details about your question and we will help you connect with a verified expert from the Nexa network. You will get a clear scope and quote — no obligation.',
+          desc: 'Tell us a few details about your question and we will check whether a professional from the Nexa network is available. If one takes on your request, they contact you directly with scope and price.',
           consent:
             'When you contact us, your request is presented to the verified Nexa network anonymously — without your name. We share your contact only if a professional expresses interest in helping, and you can withdraw your request at any time by emailing info@nexa.mk. You have no financial obligation toward Nexa; any terms and price are agreed directly with the professional.',
         };

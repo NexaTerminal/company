@@ -8,19 +8,19 @@ import type { Locale } from '@/lib/i18n';
 const COPY = {
   en: {
     sidebarHeading: 'Have a question about your business?',
-    sidebarText: 'Connect with a verified expert from the Nexa network — anonymously.',
+    sidebarText: 'Describe your situation anonymously — we check whether a professional from the Nexa network is available.',
     sidebarButton: 'Contact an expert',
     inEyebrow: 'Not sure how this applies to you?',
-    inText: 'Get a clear answer from a verified expert.',
+    inText: 'Send your question anonymously — we check whether a professional is available.',
     inButton: 'Ask an expert',
     floating: 'Contact an expert',
   },
   mk: {
     sidebarHeading: 'Имате прашање за вашиот бизнис?',
-    sidebarText: 'Поврзете се со верифициран експерт од Nexa мрежата — анонимно.',
+    sidebarText: 'Опишете ја ситуацијата анонимно — проверуваме дали има достапен професионалец од Nexa мрежата.',
     sidebarButton: 'Поврзете се со експерт',
     inEyebrow: 'Не сте сигурни како ова се однесува на вас?',
-    inText: 'Добијте јасен одговор од верифициран експерт.',
+    inText: 'Испратете го прашањето анонимно — проверуваме дали има достапен професионалец.',
     inButton: 'Прашајте експерт',
     floating: 'Поврзете се со експерт',
   },
