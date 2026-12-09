@@ -25,7 +25,7 @@
           "level": 2,
           "paragraphs": [
             "<p>The exact set depends on whether the company is a ДОО or a ДООЕЛ, but the core documents are:</p>",
-            "<ul><li><strong>Decision to dismiss and appoint the manager</strong> (Одлука за разрешување и именување управител).</li><li><strong>Decision to amend the founding act</strong> — the founding agreement for a ДОО, or the founding statement for a ДООЕЛ — because the manager is named in it.</li><li><strong>Consolidated (clean) text of the founding act</strong> (пречистен текст) reflecting the new manager.</li><li><strong>Statement under Article 32 of the Law on Trade Companies (ЗТД)</strong> — confirming the new manager meets the legal requirements to serve.</li><li><strong>Statement under Article 183 of the ЗТД</strong> — the new manager's own statement accepting the role and its responsibilities.</li><li><strong>Signature specimen form (ЗП-образец)</strong> — the new manager's certified signature, deposited with the Central Registry.</li><li><strong>Copy of the new manager's ID card or passport.</strong></li></ul>"
+            "<ul><li><strong>Decision to dismiss and appoint the manager</strong> (Одлука за разрешување и именување управител).</li><li><strong>Decision to amend the founding act</strong> — the founding agreement for a ДОО, or the founding statement for a ДООЕЛ — because the manager is named in it.</li><li><strong>Consolidated (clean) text of the founding act</strong> (пречистен текст) reflecting the new manager.</li><li><strong>Statement under Article 32 of the Law on Trade Companies (ЗТД)</strong> — confirming the new manager meets the legal requirements to serve.</li><li><strong>Statement under Article 183 of the ЗТД</strong> — the new manager's own statement accepting the role and its responsibilities.</li><li><strong>Signature specimen form (ЗП-образец)</strong> — the new manager's certified signature, deposited with the <a href=\"/blog/how-to-register-company-north-macedonia\">Central Registry</a>.</li><li><strong>Copy of the new manager's ID card or passport.</strong></li></ul>"
           ]
         },
         {
@@ -69,7 +69,7 @@
           "level": 2,
           "paragraphs": [
             "<p>The transfer is documented in a share transfer agreement (Договор за пренос на удел), which <strong>must be notarized</strong>. The contract identifies the seller and the buyer, describes the share being transferred, and sets the price and method of payment. A share can be transferred for a price or, for example, gifted without compensation — the contract states which.</p>",
-            "<p>A key precondition: the member can only transfer a share whose underlying contribution has been <strong>fully paid in</strong>. A member who has unpaid taxes, contributions or customs duties generally cannot buy or transfer a share. In practice, the notary will ask for a tax clearance certificate from the Public Revenue Office and a customs clearance certificate confirming there are no outstanding obligations.</p>"
+            "<p>A key precondition: the member can only transfer a share whose underlying <a href=\"/blog/vlog-vs-udel-north-macedonia\">contribution</a> has been <strong>fully paid in</strong>. A member who has unpaid taxes, contributions or customs duties generally cannot buy or transfer a share. In practice, the notary will ask for a tax clearance certificate from the Public Revenue Office and a customs clearance certificate confirming there are no outstanding obligations.</p>"
           ]
         },
         {
@@ -83,7 +83,7 @@
           "heading": "Registering the new owner",
           "level": 2,
           "paragraphs": [
-            "<p>After the contract is notarized, the change of ownership is filed with the Central Registry, normally through an authorized registration agent. The manager also updates the company's internal Register of Shares (Книга на удели) — only persons recorded there count as members. Because ownership has changed, you should also update the Ultimate Beneficial Owner (UBO) register and notify the company's bank.</p>"
+            "<p>After the contract is notarized, the change of ownership is filed with the <a href=\"/blog/how-to-register-company-north-macedonia\">Central Registry</a>, normally through an authorized registration agent. The manager also updates the company's internal Register of Shares (Книга на удели) — only persons recorded there count as members. Because ownership has changed, you should also update the Ultimate Beneficial Owner (UBO) register and notify the company's bank.</p>"
           ]
         },
         {
@@ -184,7 +184,7 @@
           "heading": "Notifying creditors — the deadlines",
           "level": 2,
           "paragraphs": [
-            "<p>Creditors must be given a chance to come forward. After the Central Registry's first decision registering the liquidation, the liquidator has <strong>7 days</strong> to publish a public notice on the Central Registry's website calling on creditors to report their claims. Creditors then have <strong>15 days</strong> to file their claims.</p>",
+            "<p>Creditors must be given a chance to come forward. After the <a href=\"/blog/how-to-register-company-north-macedonia\">Central Registry</a>'s first decision registering the liquidation, the liquidator has <strong>7 days</strong> to publish a public notice on the Central Registry's website calling on creditors to report their claims. Creditors then have <strong>15 days</strong> to file their claims.</p>",
             "<p>If no creditor claims are filed after the 15-day period expires, the liquidator must submit the deregistration application within <strong>3 days</strong>. If claims are filed, they must be settled before the company can be deleted.</p>"
           ]
         },
@@ -192,7 +192,7 @@
           "heading": "Settling obligations and deregistration",
           "level": 2,
           "paragraphs": [
-            "<p>Before the company can be struck off, all obligations must be satisfied and the authorities must be clear. In practice the liquidator provides a solvency certificate from the company's bank, a certificate that taxes and contributions are paid, and proof that the annual accounts have been filed. Any assets remaining after all debts are paid are distributed to the members according to the founding agreement. Once the Central Registry approves the deregistration, the company ceases to exist.</p>"
+            "<p>Before the company can be struck off, all obligations must be satisfied and the authorities must be clear. In practice the liquidator provides a solvency certificate from the company's bank, a certificate that taxes and contributions are paid, and proof that the <a href=\"/blog/company-compliance-checklist-north-macedonia\">annual accounts</a> have been filed. Any assets remaining after all debts are paid are distributed to the members according to the founding agreement. Once the Central Registry approves the deregistration, the company ceases to exist.</p>"
           ]
         },
         {

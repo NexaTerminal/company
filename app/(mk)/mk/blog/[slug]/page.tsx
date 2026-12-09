@@ -18,7 +18,7 @@ export function generateMetadata({ params }: { params: { slug: string } }): Meta
     title: a.seo.metaTitle ?? `${a.title} — Компанија · Nexa`,
     description: a.seo.metaDescription,
     keywords: a.seo.keywords,
-    image: a.image,
+    generatedImage: true,
     type: 'article',
     publishedTime: a.publishedDate,
     modifiedTime: a.updatedDate ?? a.publishedDate,

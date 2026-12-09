@@ -8,6 +8,8 @@ import type { BlogArticle } from '@/lib/blogData';
 
 type Cat = { slug: string; name: string };
 
+import { runSeoChecks } from '@/lib/admin/seoChecks';
+
 interface LocaleFields {
   title: string;
   excerpt: string;
@@ -69,7 +71,7 @@ export default function ArticleEditor({
   const [shared, setShared] = useState<Shared>({
     slug: initial?.en.slug ?? '',
     categorySlug: initial?.categorySlug ?? categories[0]?.slug ?? '',
-    author: initial?.en.author ?? 'Nexa Legal Network',
+    author: initial?.en.author ?? 'Martin Boshkoski',
     publishedDate: initial?.en.publishedDate ?? today,
     updatedDate: initial?.en.updatedDate ?? today,
     image: initial?.en.image ?? '',
@@ -87,6 +89,12 @@ export default function ArticleEditor({
 
   const cur = tab === 'en' ? en : mk;
   const setCur = tab === 'en' ? setEn : setMk;
+
+  const other = tab === 'en' ? mk : en;
+  const seoChecks = runSeoChecks(cur, {
+    otherLocaleEmpty: !other.title.trim() && !other.introduction.trim(),
+    relatedCount: shared.relatedArticles.split(',').map((x) => x.trim()).filter(Boolean).length,
+  });
 
   function patch(p: Partial<LocaleFields>) {
     setCur((prev) => ({ ...prev, ...p }));
@@ -298,10 +306,22 @@ export default function ArticleEditor({
           <textarea className={`${input} font-mono text-xs`} rows={3} value={cur.conclusion} onChange={(e) => patch({ conclusion: e.target.value })} />
         </div>
 
+        {/* SEO check (live, for the active language) */}
+        <div className="pt-2 border-t border-gray-100">
+          <label className={label}>SEO check ({tab.toUpperCase()})</label>
+          <ul className="space-y-1 text-sm">
+            {seoChecks.map((c, i) => (
+              <li key={i} className={c.level === 'error' ? 'text-red-700' : c.level === 'warn' ? 'text-amber-700' : 'text-green-700'}>
+                {c.level === 'error' ? '✕' : c.level === 'warn' ? '!' : '✓'} {c.msg}
+              </li>
+            ))}
+          </ul>
+        </div>
+
         {/* SEO */}
         <div className="grid sm:grid-cols-2 gap-4 pt-2 border-t border-gray-100">
           <div>
-            <label className={label}>SEO meta title</label>
+            <label className={label}>SEO meta title <span className="font-normal text-gray-400">({cur.metaTitle.length}/60)</span></label>
             <input className={input} value={cur.metaTitle} onChange={(e) => patch({ metaTitle: e.target.value })} />
           </div>
           <div>
@@ -309,7 +329,7 @@ export default function ArticleEditor({
             <input className={input} value={cur.keywords} onChange={(e) => patch({ keywords: e.target.value })} />
           </div>
           <div className="sm:col-span-2">
-            <label className={label}>SEO meta description</label>
+            <label className={label}>SEO meta description <span className="font-normal text-gray-400">({cur.metaDescription.length}/160)</span></label>
             <textarea className={input} rows={2} value={cur.metaDescription} onChange={(e) => patch({ metaDescription: e.target.value })} />
           </div>
         </div>

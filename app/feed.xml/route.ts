@@ -46,6 +46,8 @@ ${items}
   return new Response(xml, {
     headers: {
       'Content-Type': 'application/xml; charset=utf-8',
+      // The feed is for readers, not search results.
+      'X-Robots-Tag': 'noindex',
       'Cache-Control': 'public, max-age=3600',
     },
   });

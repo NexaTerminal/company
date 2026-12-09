@@ -31,7 +31,7 @@
           "heading": "The core principles",
           "level": 2,
           "paragraphs": [
-            "<p>Processing must follow a set of principles: <strong>lawfulness, fairness and transparency</strong>; <strong>purpose limitation</strong> (collect data for specified purposes, don't repurpose it freely); <strong>data minimisation</strong> (only what you need); <strong>accuracy</strong>; <strong>storage limitation</strong> (don't keep it longer than necessary); and <strong>integrity and confidentiality</strong> (keep it secure). You must also be able to demonstrate compliance — accountability is itself an obligation.</p>"
+            "<p>Processing must follow a set of principles: <strong>lawfulness, fairness and transparency</strong>; <strong>purpose limitation</strong> (collect data for specified purposes, don't repurpose it freely); <strong>data minimisation</strong> (only what you need); <strong>accuracy</strong>; <strong>storage limitation</strong> (don't keep it longer than necessary); and <strong>integrity and confidentiality</strong> (keep it secure). You must also be able to demonstrate <a href=\"/blog/company-compliance-checklist-north-macedonia\">compliance</a> — accountability is itself an obligation.</p>"
           ]
         },
         {
@@ -90,7 +90,7 @@
           "heading": "When a DPO is mandatory",
           "level": 2,
           "paragraphs": [
-            "<p>Under the Law on Personal Data Protection, a controller or processor must appoint a DPO in any of these cases:</p>",
+            "<p>Under the Law on <a href=\"/blog/gdpr-for-businesses-north-macedonia\">Personal Data</a> Protection, a controller or processor must appoint a DPO in any of these cases:</p>",
             "<ul><li><strong>Public authority</strong> — the processing is carried out by a state body (courts acting in their judicial capacity are an exception).</li><li><strong>Large-scale regular and systematic monitoring</strong> — your <em>core</em> activities consist of processing operations that, by their nature, scope and/or purposes, require regular and systematic monitoring of individuals on a large scale (for example, extensive tracking or profiling).</li><li><strong>Large-scale sensitive data</strong> — your core activities consist of large-scale processing of special categories of data (health, biometric, religious or political data, etc.) or data on criminal convictions and offences.</li></ul>",
             "<p>The key words are <strong>core activities</strong> and <strong>large scale</strong>. Processing that is merely ancillary to your business (like ordinary payroll) does not usually trigger the requirement. If none of the three cases applies, appointing a DPO is optional — but still allowed, and sometimes worthwhile.</p>"
           ]
@@ -99,7 +99,7 @@
           "heading": "One DPO for a group",
           "level": 2,
           "paragraphs": [
-            "<p>A group of companies may designate a <strong>single DPO</strong>, provided the officer is easily reachable by each entity in the group, by the Agency, and by data subjects. This makes compliance more efficient for company groups without each entity hiring its own officer.</p>"
+            "<p>A group of companies may designate a <strong>single DPO</strong>, provided the officer is easily reachable by each entity in the group, by the Agency, and by data subjects. This makes <a href=\"/blog/company-compliance-checklist-north-macedonia\">compliance</a> more efficient for company groups without each entity hiring its own officer.</p>"
           ]
         },
         {
@@ -141,7 +141,7 @@
           "heading": "Adopt an act on video surveillance",
           "level": 2,
           "paragraphs": [
-            "<p>The controller must adopt a formal internal <strong>act on the manner of performing video surveillance</strong>. It sets out the legal basis, the purpose(s) of the surveillance, the categories of personal data captured, a description of the surveillance system, the retention period, the notice to individuals, a privacy statement, the technical specification of the equipment (number of cameras, resolution, workstations that access the system), and a plan showing where the system is installed. In short, the act is the documented justification and design of your CCTV.</p>"
+            "<p>The controller must adopt a formal internal <strong>act on the manner of performing video surveillance</strong>. It sets out the legal basis, the purpose(s) of the surveillance, the categories of <a href=\"/blog/gdpr-for-businesses-north-macedonia\">personal data</a> captured, a description of the surveillance system, the retention period, the notice to individuals, a privacy statement, the technical specification of the equipment (number of cameras, resolution, workstations that access the system), and a plan showing where the system is installed. In short, the act is the documented justification and design of your CCTV.</p>"
           ]
         },
         {

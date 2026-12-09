@@ -1,0 +1,30 @@
+# After Vercel finishes a production deploy, tell IndexNow (Bing → ChatGPT search,
+# Copilot; Yandex, Seznam…) which pages changed. Vercel reports the deploy to GitHub
+# as a deployment_status event.
+name: IndexNow after deploy
+
+on:
+  deployment_status:
+
+jobs:
+  indexnow:
+    if: github.event.deployment_status.state == 'success' && github.event.deployment.environment == 'Production'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.deployment.sha }}
+          fetch-depth: 2
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Submit changed pages
+        run: |
+          CHANGED=$(git diff --name-only HEAD~1 HEAD || true)
+          echo "$CHANGED"
+          # Only content, page code or SEO files change what search engines see.
+          if echo "$CHANGED" | grep -qE '^(content/|app/|components/|lib/seo|public/llms)'; then
+            node scripts/indexnow.mjs
+          else
+            echo "No page changes — skipping IndexNow."
+          fi

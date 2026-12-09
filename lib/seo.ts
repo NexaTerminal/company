@@ -135,10 +135,12 @@ export function buildMetadata(opts: {
   type?: 'website' | 'article';
   publishedTime?: string;
   modifiedTime?: string;
+  /** The route has its own opengraph-image/twitter-image file: don't declare images here. */
+  generatedImage?: boolean;
 }): Metadata {
   const {
     locale, basePath, title, description, keywords, image,
-    type = 'website', publishedTime, modifiedTime,
+    type = 'website', publishedTime, modifiedTime, generatedImage = false,
   } = opts;
   const url = canonicalUrl(locale, basePath);
   const ogImage = image
@@ -163,14 +165,14 @@ export function buildMetadata(opts: {
         .filter((l) => l !== locale)
         .map((l) => LOCALES[l].ogLocale),
       siteName: locale === 'mk' ? 'Компанија · Nexa' : 'Company · Nexa',
-      images: [{ url: ogImage, width: 1200, height: 630, alt: title }],
+      ...(generatedImage ? {} : { images: [{ url: ogImage, width: 1200, height: 630, alt: title }] }),
       ...(type === 'article' ? { publishedTime, modifiedTime } : {}),
     },
     twitter: {
       card: 'summary_large_image',
       title,
       description,
-      images: [ogImage],
+      ...(generatedImage ? {} : { images: [ogImage] }),
     },
   };
 }

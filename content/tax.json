@@ -17,7 +17,7 @@
           "heading": "Tax rates and thresholds",
           "level": 2,
           "paragraphs": [
-            "<table><thead><tr><th>Tax</th><th>Rate / threshold</th></tr></thead><tbody><tr><td>Corporate profit tax</td><td>10% (flat)</td></tr><tr><td>Personal income tax</td><td>10% (flat)</td></tr><tr><td>VAT — standard</td><td>18%</td></tr><tr><td>VAT — reduced</td><td>10% (catering, some food) / 5% (basic food, water, pharma, books)</td></tr><tr><td>VAT registration threshold</td><td>MKD 2,000,000 turnover (mandatory)</td></tr></tbody></table>"
+            "<table><thead><tr><th>Tax</th><th>Rate / threshold</th></tr></thead><tbody><tr><td><a href=\"/blog/corporate-profit-tax-north-macedonia\">Corporate profit tax</a></td><td>10% (flat)</td></tr><tr><td>Personal income tax</td><td>10% (flat)</td></tr><tr><td><a href=\"/blog/vat-north-macedonia\">VAT</a> — standard</td><td>18%</td></tr><tr><td>VAT — reduced</td><td>10% (catering, some food) / 5% (basic food, water, pharma, books)</td></tr><tr><td>VAT registration threshold</td><td>MKD 2,000,000 turnover (mandatory)</td></tr></tbody></table>"
           ]
         },
         {
@@ -58,7 +58,7 @@
           "heading": "The rate and who pays it",
           "level": 2,
           "paragraphs": [
-            "<p>The profit tax rate is a flat <strong>10%</strong>. It is paid by resident companies (DOO, DOOEL, AD and other trade companies) on the profit they earn, and by non-residents on profit attributable to a permanent establishment in the country. Non-profit organisations are, as a rule, not profit-tax payers on their non-commercial activity.</p>"
+            "<p>The profit tax rate is a flat <strong>10%</strong>. It is paid by resident companies (DOO, <a href=\"/blog/company-legal-forms-north-macedonia\">DOOEL</a>, AD and other trade companies) on the profit they earn, and by non-residents on profit attributable to a permanent establishment in the country. Non-profit organisations are, as a rule, not profit-tax payers on their non-commercial activity.</p>"
           ]
         },
         {
@@ -141,7 +141,7 @@
           "level": 2,
           "paragraphs": [
             "<p>A Macedonian VAT number is the company's <strong>13-digit tax number (ЕДБ)</strong>, issued by the Public Revenue Office (УЈП) at registration, written with the country prefix <strong>MK</strong> on invoices for VAT purposes — for example <strong>MK40XXXXXXXXXXX</strong> (MK followed by 13 digits). A company that is not registered for VAT still has an ЕДБ, but it may not charge VAT on its invoices.</p>",
-            "<p>North Macedonia is not an EU member, so its VAT numbers <strong>cannot be checked in the EU's VIES system</strong>. To check a business partner, look the company up by name or number in the public company search of the Public Revenue Office (ujp.gov.mk) or the Central Registry (crm.com.mk), and ask the supplier for its VAT registration certificate. Make sure the name and ЕДБ on the invoice match the registry.</p>"
+            "<p>North Macedonia is not an EU member, so its VAT numbers <strong>cannot be checked in the EU's VIES system</strong>. To check a business partner, look the company up by name or number in the public company search of the Public Revenue Office (ujp.gov.mk) or the <a href=\"/blog/how-to-register-company-north-macedonia\">Central Registry</a> (crm.com.mk), and ask the supplier for its VAT registration certificate. Make sure the name and ЕДБ on the invoice match the registry.</p>"
           ]
         },
         {

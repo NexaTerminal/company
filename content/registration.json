@@ -17,7 +17,7 @@
           "heading": "Why register a company in North Macedonia",
           "level": 2,
           "paragraphs": [
-            "<p>North Macedonia is one of the most accessible places in Southeast Europe to start a business. The country offers a flat 10% corporate profit tax and a flat 10% personal income tax — among the lowest rates in Europe — and free-trade access to more than 650 million consumers through agreements with the EU (Stabilisation and Association Agreement), CEFTA, and EFTA. Its location on major European transport corridors, a multilingual workforce, and a low cost of living make cities like Skopje, Bitola, Ohrid, and Tetovo attractive bases for technology, services, manufacturing, and trade.</p>",
+            "<p>North Macedonia is one of the most accessible places in Southeast Europe to start a business. The country offers a flat 10% <a href=\"/blog/corporate-profit-tax-north-macedonia\">corporate profit tax</a> and a flat 10% personal income tax — among the lowest rates in Europe — and free-trade access to more than 650 million consumers through agreements with the EU (Stabilisation and Association Agreement), CEFTA, and EFTA. Its location on major European transport corridors, a multilingual workforce, and a low cost of living make cities like Skopje, Bitola, Ohrid, and Tetovo attractive bases for technology, services, manufacturing, and trade.</p>",
             "<p>Registration itself is fast and largely electronic. The Central Registry of the Republic of North Macedonia operates a One-Stop-Shop System that lets you register your company, obtain a tax number, and complete several formalities in a single coordinated process. For founders who want to relocate, owning and managing a company can also open a path to a residence permit.</p>"
           ]
         },
@@ -33,7 +33,7 @@
           "level": 2,
           "paragraphs": [
             "<p>This guide is the starting point. From here, choose the path that fits your situation:</p>",
-            "<ul><li><a href=\"/blog/company-legal-forms-north-macedonia\">Compare the legal forms</a> — DOO, DOOEL, PDOO, AD, sole proprietor and branch.</li><li><a href=\"/blog/how-to-register-company-north-macedonia\">The step-by-step registration process</a> — documents, cost and timeline.</li><li><a href=\"/blog/register-company-as-foreigner\">Registering as a foreigner</a> — 100% ownership, residence permits and FDI.</li><li><a href=\"/blog/company-taxes-north-macedonia\">Taxes for companies</a> — profit tax, VAT and contributions.</li></ul>"
+            "<ul><li><a href=\"/blog/company-legal-forms-north-macedonia\">Compare the legal forms</a> — DOO, DOOEL, PDOO, AD, sole proprietor and branch.</li><li><a href=\"/blog/how-to-register-company-north-macedonia\">The step-by-step registration process</a> — documents, cost and timeline.</li><li><a href=\"/blog/register-company-as-foreigner\">Registering as a foreigner</a> — 100% ownership, residence permits and FDI.</li><li><a href=\"/blog/company-taxes-north-macedonia\">Taxes for companies</a> — profit tax, <a href=\"/blog/vat-north-macedonia\">VAT</a> and contributions.</li></ul>"
           ]
         }
       ]
@@ -72,7 +72,7 @@
           "heading": "The main legal forms",
           "level": 2,
           "paragraphs": [
-            "<p><strong>DOO — Limited Liability Company.</strong> The most common choice for small and medium businesses. A DOO can have between 2 and 50 founders, who may be individuals or legal entities, domestic or foreign. Liability is limited to each member's capital contribution. The minimum share capital is EUR 5,000, which may be contributed in cash or in kind and may be paid within one year of registration.</p>",
+            "<p><strong>DOO — Limited Liability Company.</strong> The most common choice for small and medium businesses. A DOO can have between 2 and 50 founders, who may be individuals or legal entities, domestic or foreign. Liability is limited to each member's <a href=\"/blog/vlog-vs-udel-north-macedonia\">capital contribution</a>. The minimum share capital is EUR 5,000, which may be contributed in cash or in kind and may be paid within one year of registration.</p>",
             "<p><strong>DOOEL — Single-Member LLC.</strong> A DOO with exactly one founder. It carries the same EUR 5,000 minimum capital and the same limited-liability protection. This is the typical structure for a solo entrepreneur or a wholly-owned subsidiary.</p>",
             "<p><strong>TP — Sole Proprietor (Trgovec Poedinec).</strong> A business run by a single individual who is personally liable for all obligations of the business with their entire personal assets. There is no minimum capital. It is the simplest and cheapest form, commonly used by craftspeople, farmers, artists, carriers, and small service providers — but the unlimited personal liability is a significant trade-off.</p>",
             "<p><strong>PDOO — Simplified LLC (the “1-euro company”).</strong> A simplified limited liability company can be founded by up to three individuals, one of whom is the manager. The minimum share capital is just EUR 1 (in denar equivalent), with a minimum nominal share of 10 cents. In exchange for the low entry capital, a PDOO must build a mandatory reserve by setting aside one quarter of its annual profit until the reserve reaches the level of standard share capital. It is designed to lower the barrier for first-time founders.</p>",
@@ -118,9 +118,9 @@
           "heading": "The registration process, step by step",
           "level": 2,
           "paragraphs": [
-            "<p><strong>1. Choose legal form and capital.</strong> Decide between TP, DOOEL, DOO, PDOO, or AD, and decide whether your capital contribution will be in cash or in kind.</p>",
+            "<p><strong>1. Choose <a href=\"/blog/company-legal-forms-north-macedonia\">legal form</a> and capital.</strong> Decide between TP, DOOEL, DOO, PDOO, or AD, and decide whether your <a href=\"/blog/vlog-vs-udel-north-macedonia\">capital contribution</a> will be in cash or in kind.</p>",
             "<p><strong>2. Reserve company name and activity code.</strong> Your company name must be unique and not misleading; it can be checked and reserved through the Central Registry. You also select your principal activity code from the National Classification of Activities (NKD) maintained by the State Statistical Office.</p>",
-            "<p><strong>3. Prepare and notarize founding documents.</strong> For a DOO this is the Articles of Incorporation (founding agreement); for a DOOEL it is the founding statement. You also prepare the decision appointing the manager and the statutory statements required under the Company Law. Documents are notarized.</p>",
+            "<p><strong>3. Prepare and notarize founding documents.</strong> For a DOO this is the Articles of Incorporation (founding agreement); for a DOOEL it is the founding statement. You also prepare the decision <a href=\"/blog/change-company-manager-north-macedonia\">appointing the manager</a> and the statutory statements required under the Company Law. Documents are notarized.</p>",
             "<p><strong>4. Submit to the Central Registry (One-Stop-Shop).</strong> Documents are filed electronically with the Central Registry. The One-Stop-Shop System coordinates registration and the issuance of your tax number in one process.</p>",
             "<p><strong>5. Receive your registration decision and tax number.</strong> The Central Registry reviews the application and, on approval, issues the registration decision and assigns your Unique Identification Number (EDB), the tax number you will use for all financial and legal operations.</p>",
             "<p><strong>6. Company seal and bank account.</strong> After registration you produce the company seal and open a corporate bank account. The manager generally must appear in person at the bank to finalize the account.</p>"
@@ -147,7 +147,7 @@
           "heading": "How long does it take?",
           "level": 2,
           "paragraphs": [
-            "<p>Registration is one of the faster processes in the region. Once a complete set of documents is submitted, the Central Registry typically issues its decision within five business days, and in straightforward cases within 24 to 48 hours. Realistically, from first consultation to a fully operational company — including the seal, a permanent bank account, and any initial VAT or employee registration — allow one to two weeks.</p>"
+            "<p>Registration is one of the faster processes in the region. Once a complete set of documents is submitted, the Central Registry typically issues its decision within five business days, and in straightforward cases within 24 to 48 hours. Realistically, from first consultation to a fully operational company — including the seal, a permanent bank account, and any initial <a href=\"/blog/vat-north-macedonia\">VAT</a> or employee registration — allow one to two weeks.</p>"
           ]
         }
       ]
@@ -181,7 +181,7 @@
           "heading": "100% foreign ownership",
           "level": 2,
           "paragraphs": [
-            "<p>There is no restriction on foreign ownership: foreign individuals and companies can hold all of the shares and appoint foreign managers. This makes the DOO and DOOEL a straightforward vehicle for entering the market.</p>"
+            "<p>There is no restriction on foreign ownership: foreign individuals and companies can hold all of the shares and appoint <a href=\"/blog/change-company-manager-north-macedonia\">foreign managers</a>. This makes the DOO and <a href=\"/blog/company-legal-forms-north-macedonia\">DOOEL</a> a straightforward vehicle for entering the market.</p>"
           ]
         },
         {
@@ -195,7 +195,7 @@
           "heading": "Foreign Direct Investment (FDI) registration",
           "level": 2,
           "paragraphs": [
-            "<p>Where the founders are foreign, the company must also be recorded in the Foreign Direct Investment register. This is normally handled as part of the incorporation process.</p>"
+            "<p>Where the founders are foreign, the company must also be recorded in the Foreign Direct Investment register. This is normally handled as part of the <a href=\"/blog/register-company-north-macedonia\">incorporation process</a>.</p>"
           ]
         },
         {
@@ -203,7 +203,7 @@
           "level": 2,
           "paragraphs": [
             "<p><strong>Ultimate Beneficial Owner (UBO) registration.</strong> Every company must identify and register its ultimate beneficial owner(s) — the natural person(s) who ultimately own or control the company — in the UBO register. This is a legal obligation tied to anti-money-laundering rules.</p>",
-            "<p><strong>VAT registration.</strong> VAT registration becomes mandatory once your taxable turnover exceeds MKD 2,000,000 in a calendar year (or is expected to). You may also register voluntarily by applying to the Public Revenue Office (UJP), generally within 15 days of registration. Note the annual registration/deregistration window closes on 15 January.</p>",
+            "<p><strong><a href=\"/blog/vat-north-macedonia\">VAT</a> registration.</strong> VAT registration becomes mandatory once your taxable turnover exceeds MKD 2,000,000 in a calendar year (or is expected to). You may also register voluntarily by applying to the Public Revenue Office (UJP), generally within 15 days of registration. Note the annual registration/deregistration window closes on 15 January.</p>",
             "<p><strong>Registering the manager and employees.</strong> If the manager is to be employed by the company, and for any other employees, you register them with the Employment Agency (using the employment contract and the M1/M2 and PPR forms) so they are covered by mandatory social insurance.</p>"
           ]
         }
