@@ -3,13 +3,6 @@ import { LOCALES, canonicalUrl, DEFAULT_LOCALE, type Locale } from '@/lib/i18n';
 
 export const SITE_URL = 'https://company.nexa.mk';
 
-/** Named professional reviewer for E-E-A-T. Owner to confirm/replace. */
-export const REVIEWER = {
-  name: 'Nexa Legal Network',
-  // TODO(owner): replace with a named licensed lawyer/accountant and their credentials.
-  description: 'Reviewed by licensed professionals in the Nexa network',
-};
-
 /**
  * Per-page metadata. Canonical + hreflang are self-referential to the page URL
  * because the site serves EN and MK from the same URL (client-side toggle).
@@ -33,10 +26,8 @@ export function pageMetadata({
     title,
     description,
     keywords,
-    alternates: {
-      canonical: url,
-      languages: { en: url, mk: url, 'x-default': url },
-    },
+    // Single-URL pages (EN/MK toggled in the browser): canonical only, no hreflang.
+    alternates: { canonical: url },
     openGraph: {
       title,
       description,
@@ -100,7 +91,6 @@ export function articleSchema({
     dateModified: '2026-06-19',
     author: ORG,
     publisher: { ...ORG, logo: { '@type': 'ImageObject', url: 'https://nexa.mk/nexa-logo-navbar.png' } },
-    reviewedBy: { '@type': 'Organization', name: REVIEWER.name, description: REVIEWER.description },
     image: `${SITE_URL}/marketing-5.jpg`,
   };
 }

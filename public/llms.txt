@@ -1,5 +1,5 @@
 # Company.Nexa.mk
-> A plain-language guide to running a business in North Macedonia — for founders and business owners. Covers company registration, company changes, tax, compliance, personal data protection (GDPR) and general corporate matters. Bilingual (English at the root, Macedonian under /mk). Reviewed by licensed professionals in the Nexa network. Part of the Nexa ecosystem.
+> A plain-language guide to running a business in North Macedonia — for founders and business owners. Covers company registration, company changes, tax, compliance, personal data protection (GDPR) and general corporate matters. Bilingual (English at the root, Macedonian under /mk). Every guide cites the law it is based on. Part of the Nexa ecosystem.
 
 ## Topics (category hubs)
 - [Company Registration](https://company.nexa.mk/category/registration) — choosing a legal form (DOO, DOOEL, PDOO, AD, sole proprietor), share capital, the Central Registry process, documents, costs, and registration for foreigners.
@@ -51,7 +51,7 @@ At the Central Registry of the Republic of North Macedonia (Централен �
 - [Find a licensed lawyer (MBA directory)](https://mba.org.mk/index.php/mk/imenik-advokati/imenik-aktivni-advokati)
 
 ## About
-Company.Nexa.mk is part of the Nexa ecosystem (https://nexa.mk). Operator: Company for Services NEKSA AMD DOOEL Skopje, Bulevar Partizanski Odredi 102/2-14, Skopje – Karposh, North Macedonia. Contact: info@nexa.mk, +389 78 534 258. Content is general legal and informational material and does not constitute legal advice. Reviewed by licensed professionals in the Nexa network.
+Company.Nexa.mk is part of the Nexa ecosystem (https://nexa.mk). Operator: Company for Services NEKSA AMD DOOEL Skopje, Bulevar Partizanski Odredi 102/2-14, Skopje – Karposh, North Macedonia. Contact: info@nexa.mk, +389 78 534 258. Content is general legal and informational material and does not constitute legal advice. Nexa is not a law firm; guides cite the underlying Macedonian law.
 
 ## Sister properties (Nexa ecosystem)
 - https://nexa.mk — Hub and Terminal SaaS

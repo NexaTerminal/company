@@ -70,7 +70,7 @@ const en: Dictionary = {
     noResults: 'No articles found.',
   },
   footer: {
-    sitePurpose: 'Practical, plain-language guidance for founders and business owners in North Macedonia. Reviewed by licensed professionals in the Nexa network.',
+    sitePurpose: 'Practical, plain-language guidance for founders and business owners in North Macedonia. Every guide cites the law it is based on and is general information, not legal advice.',
     topics: 'Topics',
     ecosystem: 'Part of the Nexa ecosystem',
     legal: 'Legal',
@@ -113,7 +113,7 @@ const mk: Dictionary = {
     noResults: 'Не се пронајдени статии.',
   },
   footer: {
-    sitePurpose: 'Практични совети со јасен јазик за основачи и сопственици на бизниси во Северна Македонија. Прегледано од лиценцирани професионалци во мрежата на Nexa.',
+    sitePurpose: 'Практични совети со јасен јазик за основачи и сопственици на бизниси во Северна Македонија. Секој водич го наведува законот на кој се темели и е општа информација, а не правен совет.',
     topics: 'Теми',
     ecosystem: 'Дел од Nexa екосистемот',
     legal: 'Правно',

@@ -364,7 +364,7 @@ A: Payments such as dividends, interest and royalties to non-residents are gener
 URL: https://company.nexa.mk/blog/vat-north-macedonia
 Category: Tax
 Published: 2026-09-22
-Updated: 2026-09-22
+Updated: 2026-12-09
 Summary: VAT registration becomes mandatory above MKD 2,000,000 of annual turnover. The standard rate is 18%, with reduced rates of 10% and 5%. Your tax period is quarterly or monthly depending on turnover.
 
 Value Added Tax (ДДВ) is charged on most supplies of goods and services. As a business owner your main questions are: do I have to register, what rate do I charge, how often do I file, and can I reclaim the VAT I pay on my own purchases? This guide answers each, based on the Law on Value Added Tax.
@@ -376,6 +376,10 @@ You can also register voluntarily below the threshold. This is often worthwhile 
 ### The rates
 The standard rate is 18% and applies to most goods and services. Two reduced rates — 10% and 5% — apply to specific categories set by law and government decision (for example basic foodstuffs, water, medicines, books and certain other supplies). Charge the standard 18% unless the supply clearly falls within a reduced-rate category.
 
+### What does a Macedonian VAT number look like, and how do you check one?
+A Macedonian VAT number is the company's 13-digit tax number (ЕДБ), issued by the Public Revenue Office (УЈП) at registration, written with the country prefix MK on invoices for VAT purposes — for example MK40XXXXXXXXXXX (MK followed by 13 digits). A company that is not registered for VAT still has an ЕДБ, but it may not charge VAT on its invoices.
+North Macedonia is not an EU member, so its VAT numbers cannot be checked in the EU's VIES system. To check a business partner, look the company up by name or number in the public company search of the Public Revenue Office (ujp.gov.mk) or the Central Registry (crm.com.mk), and ask the supplier for its VAT registration certificate. Make sure the name and ЕДБ on the invoice match the registry.
+
 ### Your tax period and filing
 How often you file depends on size. If your total turnover in the previous calendar year did not exceed MKD 25,000,000, your tax period is the calendar quarter; above that, the tax period is the calendar month. For each period you submit a VAT return declaring the VAT you charged (output VAT) and pay the tax due.
 
@@ -383,6 +387,9 @@ How often you file depends on size. If your total turnover in the previous calen
 A registered business does not bear the VAT on its own purchases used for its taxable activity. The VAT you pay on business inputs (input VAT) is deducted from the VAT you charge your customers (output VAT); you pay only the difference to the Public Revenue Office, or claim a refund when input exceeds output. This is the core reason VAT registration can benefit a growing business — but it requires proper VAT invoices and bookkeeping, and adjustments apply to assets (with longer correction periods for real estate) if their use changes.
 
 ### FAQ
+Q: What is the format of a VAT number in North Macedonia?
+A: MK followed by the company's 13-digit tax number (ЕДБ). North Macedonia is not in the EU VIES system, so check it through the Public Revenue Office or the Central Registry company search.
+
 Q: When is VAT registration mandatory in North Macedonia?
 A: When your total turnover in the previous calendar year exceeded MKD 2,000,000, or you expect to exceed it at the start of your activity. You file the application by the 15th of the month after crossing the threshold.
 

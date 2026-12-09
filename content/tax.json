@@ -30,8 +30,8 @@
       ]
     },
     "seo": {
-      "metaTitle": "Taxes for Companies in North Macedonia — Rates & VAT (2026)",
-      "metaDescription": "Company taxes in North Macedonia: flat 10% corporate profit tax, flat 10% personal income tax, 18% standard VAT (reduced 10%/5%), and the MKD 2,000,000 VAT threshold.",
+      "metaTitle": "North Macedonia Company Tax Rates 2026 — 10% Profit, 18% VAT",
+      "metaDescription": "Corporate tax rate in North Macedonia: flat 10% profit tax, flat 10% income tax, 18% VAT (10% and 5% reduced), the MKD 2M VAT threshold and withholding tax.",
       "keywords": ["company tax North Macedonia", "corporate profit tax Macedonia", "VAT North Macedonia", "VAT registration threshold Macedonia", "10% flat tax Macedonia", "business tax Macedonia"]
     },
     "faq": [
@@ -115,7 +115,7 @@
     "excerpt": "VAT registration becomes mandatory above MKD 2,000,000 of annual turnover. The standard rate is 18%, with reduced rates of 10% and 5%. Your tax period is quarterly or monthly depending on turnover.",
     "author": "Nexa Legal Network",
     "publishedDate": "2026-09-22",
-    "updatedDate": "2026-09-22",
+    "updatedDate": "2026-12-09",
     "readingTime": "6 min read",
     "image": "/categories/tax.jpg",
     "content": {
@@ -137,6 +137,14 @@
           ]
         },
         {
+          "heading": "What does a Macedonian VAT number look like, and how do you check one?",
+          "level": 2,
+          "paragraphs": [
+            "<p>A Macedonian VAT number is the company's <strong>13-digit tax number (ЕДБ)</strong>, issued by the Public Revenue Office (УЈП) at registration, written with the country prefix <strong>MK</strong> on invoices for VAT purposes — for example <strong>MK40XXXXXXXXXXX</strong> (MK followed by 13 digits). A company that is not registered for VAT still has an ЕДБ, but it may not charge VAT on its invoices.</p>",
+            "<p>North Macedonia is not an EU member, so its VAT numbers <strong>cannot be checked in the EU's VIES system</strong>. To check a business partner, look the company up by name or number in the public company search of the Public Revenue Office (ujp.gov.mk) or the Central Registry (crm.com.mk), and ask the supplier for its VAT registration certificate. Make sure the name and ЕДБ on the invoice match the registry.</p>"
+          ]
+        },
+        {
           "heading": "Your tax period and filing",
           "level": 2,
           "paragraphs": [
@@ -153,11 +161,12 @@
       ]
     },
     "seo": {
-      "metaTitle": "VAT in North Macedonia — Registration, Rates & Filing (2026)",
-      "metaDescription": "VAT for businesses in North Macedonia: the MKD 2,000,000 registration threshold, the 18% standard rate (10%/5% reduced), quarterly vs monthly periods, and reclaiming input VAT.",
-      "keywords": ["VAT North Macedonia", "ДДВ регистрација", "VAT registration threshold Macedonia", "VAT rates Macedonia", "input VAT deduction", "VAT tax period Macedonia"]
+      "metaTitle": "VAT in North Macedonia — 18% Rate, Threshold and VAT Number",
+      "metaDescription": "North Macedonia VAT: 18% standard rate (10% and 5% reduced), MKD 2,000,000 threshold, quarterly or monthly returns, and the VAT number format (MK + 13 digits).",
+      "keywords": ["VAT North Macedonia", "ДДВ регистрација", "VAT registration threshold Macedonia", "VAT rates Macedonia", "input VAT deduction", "VAT tax period Macedonia", "VAT number Macedonia", "Macedonian VAT number format"]
     },
     "faq": [
+      { "question": "What is the format of a VAT number in North Macedonia?", "answer": "MK followed by the company's 13-digit tax number (ЕДБ). North Macedonia is not in the EU VIES system, so check it through the Public Revenue Office or the Central Registry company search." },
       { "question": "When is VAT registration mandatory in North Macedonia?", "answer": "When your total turnover in the previous calendar year exceeded MKD 2,000,000, or you expect to exceed it at the start of your activity. You file the application by the 15th of the month after crossing the threshold." },
       { "question": "What are the VAT rates?", "answer": "A standard rate of 18%, with reduced rates of 10% and 5% for specific categories such as basic foodstuffs, water, medicines and books." },
       { "question": "How often do I file VAT?", "answer": "Quarterly if your previous-year turnover did not exceed MKD 25,000,000; monthly if it did." },

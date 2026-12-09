@@ -1,7 +1,7 @@
 import type { MetadataRoute } from 'next';
 import { canonicalUrl, LOCALE_LIST } from '@/lib/i18n';
+import { getAllArticles, getAllArticleSlugs, getArticlesByCategory } from '@/lib/blogData';
 import { getAllCategorySlugs } from '@/lib/categories';
-import { getAllArticles, getAllArticleSlugs } from '@/lib/blogData';
 
 // Portal routes exist in every locale (EN at "/", MK at "/mk").
 // hreflang alternates are emitted per-page via the Metadata API (alternates.languages).
@@ -32,9 +32,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   const localisedPaths: { path: string; priority: number; changeFrequency: MetadataRoute.Sitemap[number]['changeFrequency'] }[] = [
     { path: '/', priority: 1.0, changeFrequency: 'weekly' },
-    { path: '/search', priority: 0.4, changeFrequency: 'monthly' },
     { path: '/contact', priority: 0.6, changeFrequency: 'yearly' },
-    ...getAllCategorySlugs().map((slug) => ({
+    // Empty categories are noindex, so they stay out of the sitemap.
+    ...getAllCategorySlugs().filter((slug) => getArticlesByCategory(slug, 'en').length > 0).map((slug) => ({
       path: `/category/${slug}`,
       priority: 0.8,
       changeFrequency: 'weekly' as const,

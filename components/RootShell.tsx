@@ -1,9 +1,9 @@
-import './globals.css';
+import '@/app/globals.css';
+import CookieBanner from '@/components/CookieBanner';
 import type { Metadata } from 'next';
 import { Inter } from 'next/font/google';
-import CookieBanner from '@/components/CookieBanner';
 
-const inter = Inter({ subsets: ['latin'], display: 'swap' });
+const inter = Inter({ subsets: ['latin', 'cyrillic'], display: 'swap' });
 
 const SITE_URL = 'https://company.nexa.mk';
 
@@ -11,20 +11,13 @@ const TITLE_EN = 'Company Registration in North Macedonia (2026) · Nexa';
 const DESC_EN =
   'Step-by-step guide to registering a company in North Macedonia: DOO, DOOEL, PDOO, AD, sole proprietor and branch — capital, fees, taxes, and incorporation for foreigners.';
 
-export const metadata: Metadata = {
+export const rootMetadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: TITLE_EN,
   description: DESC_EN,
   keywords:
     'company registration Macedonia, DOO registration, open company North Macedonia, регистрација на фирма, регистрација на фирма во Македонија, ДОО, ДООЕЛ, ПДОО, АД, Централен регистар',
-  alternates: {
-    canonical: SITE_URL,
-    languages: {
-      en: SITE_URL,
-      mk: SITE_URL,
-      'x-default': SITE_URL,
-    },
-  },
+  // No root-level alternates: every page sets its own canonical (and hreflang where both languages exist).
   openGraph: {
     title: TITLE_EN,
     description: DESC_EN,
@@ -94,7 +87,7 @@ const websiteSchema = {
   '@type': 'WebSite',
   name: 'Company · Nexa',
   url: SITE_URL,
-  inLanguage: 'en',
+  inLanguage: ['en', 'mk'],
   publisher: { '@type': 'Organization', name: 'Nexa', legalName: 'NEKSA AMD DOOEL' },
   potentialAction: {
     '@type': 'SearchAction',
@@ -106,38 +99,18 @@ const websiteSchema = {
   },
 };
 
-const legalServiceSchema = {
-  '@context': 'https://schema.org',
-  '@type': 'LegalService',
-  name: 'Nexa — Company Registration Services',
-  description:
-    'Guidance and lead routing for company registration (DOO, AD, sole proprietor, branch) in North Macedonia.',
-  url: SITE_URL,
-  image: `${SITE_URL}/marketing-5.jpg`,
-  areaServed: { '@type': 'Country', name: 'North Macedonia' },
-  provider: {
-    '@type': 'Organization',
-    name: 'Nexa',
-    legalName: 'NEKSA AMD DOOEL',
-    url: 'https://nexa.mk',
-  },
-  address: {
-    '@type': 'PostalAddress',
-    streetAddress: 'Bul. Partizanski Odredi 102/2-14',
-    addressLocality: 'Skopje',
-    addressCountry: 'MK',
-  },
-  telephone: '+389-78-534-258',
-  email: 'info@nexa.mk',
-};
 
-export default function RootLayout({
+
+/** Shared <html> shell. Each language has its own root layout so <html lang> is right in the server HTML. */
+export default function RootShell({
   children,
+  lang,
 }: {
   children: React.ReactNode;
+  lang: 'en' | 'mk';
 }) {
   return (
-    <html lang="en">
+    <html lang={lang}>
       <head>
         {/* Canonical + hreflang are emitted per-page via the Metadata API (see metadata.alternates). */}
         <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -173,17 +146,13 @@ export default function RootLayout({
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(websiteSchema) }}
         />
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(legalServiceSchema) }}
-        />
       </head>
       <body className={inter.className}>
         <a
           href="#main"
           className="sr-only focus:not-sr-only focus:fixed focus:top-2 focus:left-2 focus:z-[100] focus:bg-white focus:text-[#1E4DB7] focus:px-3 focus:py-2 focus:rounded focus:shadow focus:outline-2 focus:outline-[#1E4DB7]"
         >
-          Skip to content
+          {lang === 'mk' ? 'Прескокни до содржината' : 'Skip to content'}
         </a>
         {children}
         <CookieBanner />
