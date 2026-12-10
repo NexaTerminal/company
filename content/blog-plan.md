@@ -95,7 +95,7 @@ Each links to the matching Nexa document via `lib/nexaTools.ts`.
 - [ ] Промена на седиште на фирма | „промена на седиште“ | Company changes | Промени во фирма
 - [ ] Промена на дејност и шифра на дејност (НКД) | „промена на дејност“, „шифра на дејност“ | Company changes | Промени во фирма
 - [ ] Внесување нов содружник во ДОО | „нов содружник“ | Company changes | Промени во фирма
-- [ ] Зголемување на основната главнина | „зголемување на главнина“ | Company changes | Промени во фирма
+- [x] Зголемување на основната главнина | „зголемување на главнина“ | Company changes | Промени во фирма
 - [x] Намалување на основната главнина | „намалување на главнина“ | Company changes | Намалување на основна главнина
 - [ ] Отворање подружница | „подружница на фирма“ | Company changes | Промени во фирма
 - [ ] Мирување и бришење по скратена постапка | „скратена постапка бришење фирма“ | Company changes | —
@@ -133,3 +133,4 @@ Each links to the matching Nexa document via `lib/nexaTools.ts`.
 | 2026-12-09 | 8 top pages + homepage | new meta titles/descriptions (CTR) |
 | 2026-12-09 | vat-north-macedonia (EN+MK) | refresh: VAT number section + FAQ |
 | 2026-12-10 | reduce-share-capital-company-north-macedonia (EN+MK) | new: capital reduction, ЗТД чл. 261–264; MK → nexa.mk capital-reduction document; backlink from vlog-vs-udel |
+| 2026-12-10 | increase-share-capital-company-north-macedonia (EN+MK) | new: capital increase, ЗТД чл. 254–260; MK → nexa.mk promeni-vo-firma (no dedicated capital-increase document on nexa.mk yet); backlink from reduce-share-capital |

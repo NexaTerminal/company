@@ -248,7 +248,7 @@
           "heading": "How low can the capital go?",
           "level": 2,
           "paragraphs": [
-            "<p>The share capital may not be reduced below <strong>EUR 5,000</strong> in denar equivalent (Art. 261(3)). A stricter rule applies when the reduction is done by paying contributions back or by releasing members from paying them in: the contributions that remain in the company may not fall below <strong>EUR 2,500</strong>, and at the same time the members must adopt a decision to increase the capital to at least EUR 5,000.</p>"
+            "<p>The share capital may not be reduced below <strong>EUR 5,000</strong> in denar equivalent (Art. 261(3)). A stricter rule applies when the reduction is done by paying contributions back or by releasing members from paying them in: the contributions that remain in the company may not fall below <strong>EUR 2,500</strong>, and at the same time the members must adopt a <a href=\"/blog/increase-share-capital-company-north-macedonia\">decision to increase the capital</a> to at least EUR 5,000.</p>"
           ]
         },
         {
@@ -306,6 +306,112 @@
       {
         "question": "Is the manager personally liable in a capital reduction?",
         "answer": "Yes, if the proof that creditors were paid or secured is untrue. The manager is then liable with all their property for the amount creditors could not collect from the company, unless they prove they did not know the documents were untrue (Art. 263(3)–(4))."
+      }
+    ]
+  },
+  {
+    "id": "chg-6",
+    "slug": "increase-share-capital-company-north-macedonia",
+    "category_id": "2",
+    "author": "Nexa Legal Network",
+    "publishedDate": "2026-12-10",
+    "updatedDate": "2026-12-10",
+    "image": "/categories/company-changes.jpg",
+    "relatedArticles": [
+      "reduce-share-capital-company-north-macedonia",
+      "vlog-vs-udel-north-macedonia",
+      "transfer-sale-company-share-north-macedonia"
+    ],
+    "title": "Increasing the Share Capital of a DOO in North Macedonia: New Contributions, Loans and Reserves",
+    "excerpt": "A DOO increases its share capital by a members' decision that amends the founding agreement, either with new contributions (cash, in kind or a converted loan) or by turning reserves and profit into capital. Existing members get first offer: 15 days, then 8 days for the others.",
+    "readingTime": "7 min read",
+    "content": {
+      "introduction": "<p>A limited liability company (DOO) in North Macedonia increases its share capital (основна главнина) by a decision of the members' assembly that amends the founding agreement, and only if <strong>all earlier contributions are fully paid in</strong> (Law on Trade Companies, Art. 254). There are two routes: members or outsiders take on <strong>new contributions</strong> (cash, assets in kind, or a loan converted into a contribution), or the company turns its <strong>reserves and profit</strong> into capital. With new contributions, existing members have a first right to take them up: <strong>15 days</strong> from the registered letter, then <strong>8 days</strong> for the other members, before anyone outside the company can be offered them (Art. 256).</p>",
+      "sections": [
+        {
+          "heading": "What must the capital increase decision say?",
+          "level": 2,
+          "paragraphs": [
+            "<p>The decision sets out every term of the increase (Art. 255(1)): the amount of the increase; how the people taking on new contributions share in the profit and from when in that business year; how much must be paid before the application to the trade register is filed; the deadline and method of payment; the type of any in-kind contributions; the loan amount, if a loan is converted; and any additional obligations or other conditions.</p>",
+            "<p>Only this decision can require payment <strong>above the nominal amount</strong> of a new contribution (a premium) or attach special rights to the new contributions, and any premium must be paid before the registration is filed (Art. 255(2)). In-kind contributions must be stated expressly, with a deadline, and handed over to the company before filing (Art. 255(3)). They are valued under the same rules as at founding, and the member who contributes them carries the same liability (Art. 255(5), referring to Art. 35). The rules on the minimum contribution, payment and late payment also apply to new <a href=\"/blog/vlog-vs-udel-north-macedonia\">contributions</a> (Art. 255(4)).</p>"
+          ]
+        },
+        {
+          "heading": "Do existing members get the new contributions first?",
+          "level": 2,
+          "paragraphs": [
+            "<p>Yes. Existing members have a right of first take-up in proportion to the contributions they already hold, unless the founding agreement or the increase decision says otherwise (Art. 256(2)). The manager offers each member their portion by <strong>registered letter</strong>. A member who does not take it up within <strong>15 days</strong> of delivery loses it to the other members, who are offered it the same way and have <strong>8 days</strong>. If they also decline, the manager may offer it, at their discretion and in the company's interest, to people who are not members (Art. 256(3)).</p>",
+            "<p>A contribution is taken on with a written or electronic <strong>subscription statement</strong>. It states the amount and all other obligations from the founding agreement or the decision. An outsider also confirms in it that they become a member and accept the rights and obligations in the founding agreement. A paper statement is submitted certified, through the registration agent's electronic signature, or the statement is signed electronically by the members in the e-registration system (Art. 256(4)).</p>"
+          ]
+        },
+        {
+          "heading": "Can a loan be converted into a contribution?",
+          "level": 2,
+          "paragraphs": [
+            "<p>Yes. A loan given by a member, or by a third party as an investor, can be converted into a new contribution (Art. 256-а(1)). A third-party investor's loan must be given <strong>in money only</strong> and can be converted no later than the end of the <strong>third year</strong> after the loan agreement is signed (Art. 256-а(2)–(3)).</p>",
+            "<p>The conversion needs two documents: a loan agreement made for conversion into a contribution, and a decision on the conversion (Art. 256-а(4)). The agreement must state the total loan, the repayment terms, the conditions and the period for conversion, and the percentage share the lender will receive, or how that share will be calculated if it cannot be fixed on signing. It must be in writing, signed by the investor, the manager and the founder(s), and certified by a notary (Art. 256-а(5)–(6)).</p>"
+          ]
+        },
+        {
+          "heading": "How is an increase with new contributions registered?",
+          "level": 2,
+          "paragraphs": [
+            "<p>Once the cash is paid in and the in-kind contributions are handed over as the decision requires, the increase is filed for entry in the trade register kept by the <a href=\"/blog/how-to-register-company-north-macedonia\">Central Registry</a> (Art. 257(1)). The application is filed by the manager or by someone they authorise with a notarised power of attorney (Art. 257(3)). Depending on the route, it includes (Art. 257(2)):</p>",
+            "<ul><li>the capital increase decision;</li><li>the subscription statements, certified by a notary;</li><li>a list of the people who took on new contributions, with the amounts subscribed and paid and proof of payment;</li><li>for in-kind contributions, the contribution agreement and proof of ownership: a note in the real estate register, the register entry for registrable movables, or, for securities, an ownership record noting the restriction lodged with the Central Securities Depository;</li><li>for a converted loan, the loan agreement, the conversion decision and bank proof that the loan was paid.</li></ul>",
+            "<p>Until the registration is published, the company may not mention the increase in its business announcements or correspondence (Art. 257(4)).</p>"
+          ]
+        },
+        {
+          "heading": "How do you increase capital from reserves or profit?",
+          "level": 2,
+          "paragraphs": [
+            "<p>The members can decide to turn reserves into share capital, again as an amendment to the founding agreement. The shares grow in proportion to the existing contributions and must keep exactly the same ratio as before (Art. 258(1), (6)). The decision is allowed only after the <strong>annual accounts</strong> have been adopted, showing no current or uncovered losses from earlier years, and after an authorised auditor's report confirming them has been adopted. To use profit, the members first allocate it to reserves, earmarked for the capital increase (Art. 258(2)–(3)).</p>",
+            "<p>The increase raises the nominal amounts of the existing shares. Shares the company holds itself take part equally. Unless the decision says otherwise, the increased shares share in the profit of the whole business year in which the decision is made. Any term of the decision that breaks these rules is void (Art. 258(4)–(9)).</p>",
+            "<p>The application must be filed <strong>without delay</strong>, with the decision, the adopted annual accounts with an unqualified (or only mildly qualified) audit opinion, and a notarised statement by the manager that the company's assets have not changed in a way that would block the decision (Art. 259(1)–(2)). The annual accounts may be no older than <strong>8 months</strong>, counted from the last day they cover to the day of filing. If more time has passed, a new balance sheet and a new audit are needed (Art. 258(2), Art. 259(3)). The entry states that the capital was increased from the company's own funds (Art. 259(5)).</p>"
+          ]
+        },
+        {
+          "heading": "What changes when a DOOEL gets a second member?",
+          "level": 2,
+          "paragraphs": [
+            "<p>When a new person joins a single-member company (DOOEL) by taking on a new contribution, the members must bring the company's organisation and operations in line with the rules for companies with two or more members. The manager then files that alignment for registration (Art. 260). Legal basis checked on 10 December 2026.</p>"
+          ]
+        }
+      ],
+      "conclusion": "<p>Before you start, confirm that every existing contribution is fully paid, choose the route (new contributions, a converted loan, or reserves), and put all the terms in the decision, since several of them can be set nowhere else. For the opposite procedure, see our guide to <a href=\"/blog/reduce-share-capital-company-north-macedonia\">reducing share capital</a>.</p>"
+    },
+    "seo": {
+      "metaTitle": "Increasing Share Capital of a DOO in North Macedonia: Steps",
+      "metaDescription": "How a DOO in North Macedonia increases its share capital: members' decision, 15- and 8-day pre-emption, loan-to-equity conversion, reserves, Central Registry.",
+      "keywords": [
+        "increase share capital North Macedonia",
+        "capital increase DOO",
+        "зголемување на основна главнина",
+        "loan to equity conversion Macedonia",
+        "Law on Trade Companies Article 254",
+        "new member DOOEL capital increase"
+      ]
+    },
+    "faq": [
+      {
+        "question": "Can a DOO increase its capital if a member has not paid in their contribution?",
+        "answer": "No. The share capital can be increased only if all earlier contributions have been paid in full (Law on Trade Companies, Art. 254(3))."
+      },
+      {
+        "question": "How long do existing members have to take up new contributions?",
+        "answer": "15 days from delivery of the manager's registered letter. Portions not taken up go to the other members, who have 8 days, and only then can the manager offer them to outsiders, unless the founding agreement or the decision says otherwise (Art. 256(3))."
+      },
+      {
+        "question": "Can a loan to the company be turned into a share?",
+        "answer": "Yes. A loan from a member or a third-party investor can be converted into a contribution. An investor's loan must be in cash and converted within three years of signing, under a notarised loan agreement and a conversion decision (Art. 256-а)."
+      },
+      {
+        "question": "Can capital be increased from profit?",
+        "answer": "Yes, after the annual accounts and the auditor's report are adopted and show no uncovered losses. The profit is first allocated to reserves earmarked for the increase, and the existing shares grow in the same proportions (Art. 258)."
+      },
+      {
+        "question": "How old can the annual accounts be for an increase from reserves?",
+        "answer": "No older than 8 months, counted from the last day they cover to the day the registration is filed; otherwise a new audited balance sheet is required (Arts. 258(2) and 259(3))."
       }
     ]
   }
