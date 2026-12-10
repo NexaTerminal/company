@@ -136,6 +136,7 @@ const ARTICLE_TOOLS: Record<string, { primary: ToolKey; more?: ToolKey[]; after:
   // Company changes
   'change-company-manager-north-macedonia': { primary: 'promeni', after: 1 },
   'transfer-sale-company-share-north-macedonia': { primary: 'promeni', more: ['kursUdel'], after: 2 },
+  'company-manager-liability-dismissal-resignation': { primary: 'promeni', after: 5 },
   'increase-share-capital-company-north-macedonia': { primary: 'promeni', more: ['kursUdel'], after: 1 },
   'reduce-share-capital-company-north-macedonia': { primary: 'namaluvanjeGlavnina', more: ['kursUdel'], after: 3 },
   'vlog-vs-udel-north-macedonia': { primary: 'kursUdel', more: ['osnovanje', 'promeni'], after: 1 },

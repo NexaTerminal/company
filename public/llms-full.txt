@@ -398,6 +398,61 @@ Q: How old can the annual accounts be for an increase from reserves?
 A: No older than 8 months, counted from the last day they cover to the day the registration is filed; otherwise a new audited balance sheet is required (Arts. 258(2) and 259(3)).
 
 ---
+## Manager of a DOO in North Macedonia: Personal Liability, Dismissal and Resignation
+URL: https://company.nexa.mk/blog/company-manager-liability-dismissal-resignation
+Category: Company Changes
+Published: 2026-12-10
+Updated: 2026-12-10
+Summary: The manager of a DOO is personally and without limit liable for breaking the law or the founding agreement, and must prove they acted with due care. Members can sue within 3 years (10 for a crime), dismiss the manager at any time, and a resigning manager can be held on for up to 30 days.
+
+The manager (управител) of a limited liability company (DOO) in North Macedonia must run the company with the care of a prudent and conscientious businessperson, and is personally and without limit liable, to the company and to third parties, for acting against the law or the founding agreement (Law on Trade Companies, Art. 241). Members can sue the manager within 3 years, or 10 years if the act is a crime. They can dismiss the manager at any time, with or without reasons. A manager can resign at any time, and the members can require them to stay on for no more than 30 days (Art. 242).
+
+### What duties does a company manager have?
+The manager must run the company's business with the care of a prudent and conscientious businessperson and must keep the company's business secrets (Art. 241(1)). This is the standard every decision is measured against if it is later challenged.
+
+### When is the manager personally liable?
+The manager is personally and without limit liable, to the company and to third parties, for acting against the law or other regulations and for not respecting the founding agreement. If the company has two or more managers, they are liable jointly and severally (Art. 241(2)).
+The law singles out two cases where the manager must pay the damage:
+Unlawful payments to members. The manager divides the company's assets against the law or the founding agreement: returns contributions to members in whole or in part, pays them interest or profit, or lets the company acquire, take in pledge or withdraw its own share (Art. 241(3)). Returning capital, for example, is allowed only after a capital reduction is registered.
+Deals with the company for their own account. The manager concludes a transaction with the company, in their own name or someone else's but for their own account, without prior consent from the supervisory body or, if there is none, from the other managers (Art. 241(4)).
+
+### Who has to prove what in a dispute?
+The burden is on the manager. In a dispute, the manager must prove they acted in the company's interest and with the care of a prudent and conscientious businessperson. If several managers took part in the same act, the court decides how much each one contributed to the damage (Art. 241(5)).
+
+### Can members sue the manager for damage to the company?
+Yes. Besides suing for damage they suffered personally, members can sue the manager, alone or as a group, for the damage the company suffered (Art. 241(6)).
+This right cannot be taken away. Any clause in the founding agreement that makes a lawsuit depend on the members' assembly's prior opinion or approval, or that waives the right to sue in advance, is void (Art. 241(7)). No decision of the members' assembly can stop a lawsuit over the manager's mistakes in office (Art. 241(8)).
+
+### How long do you have to sue a manager?
+Claims for unlawful payments, unauthorised self-dealing and members' claims on behalf of the company expire after 3 years. The period runs from the day of the harmful act or the day the damage occurred, or, if the act was concealed, from its discovery. If the act is a criminal offence, the period is 10 years (Art. 241(9)).
+
+### Can the members dismiss the manager at any time?
+Yes. The members can dismiss the manager at any time, with or without giving reasons, by deciding the same way they decided on the appointment. Any different clause in the founding agreement is void (Art. 242(1)). If the manager is also a member, the court can dismiss them on another member's proposal (Art. 242(2)).
+A dismissed manager is entitled to compensation only if the contract governing their relationship with the company provides for it (Art. 242(5)). The registration steps and documents for appointing the successor are in our guide to changing the company manager.
+
+### How does a manager resign?
+A manager can resign at any time by written notice to all members, unless the company's interests require otherwise (Art. 242(3)). The resignation is given on paper with the signature certified by a notary, or electronically, signed with an electronic signature through the e-registration system. The mandate ends on the date the manager states in it, and the members do not decide whether to accept it (Art. 242(4)).
+If the company's interests require it, the members can oblige the manager to keep working until a new manager is elected, but for no more than 30 days. The resignation is filed with the trade register so the manager's entry is deleted. If the company had only one manager and has not elected a new one, the court appoints a temporary manager (Art. 242(4)). Legal basis checked on 10 December 2026.
+
+For a manager, the safest habits follow from the burden of proof: get prior consent before any deal with the company, never pay members anything the law does not allow, and keep a record of why each important decision was in the company's interest. For members, remember that the 3-year period can start running before anyone notices the damage.
+
+### FAQ
+Q: Is a DOO manager personally liable for company debts?
+A: Not for every debt, but the manager is personally and without limit liable to the company and to third parties for acting against the law, other regulations or the founding agreement. Several managers are liable jointly and severally (Law on Trade Companies, Art. 241(2)).
+
+Q: Can the founding agreement protect the manager from lawsuits?
+A: No. A clause that requires the assembly's approval before suing, or waives the right to sue in advance, is void, and no assembly decision can block a lawsuit over the manager's mistakes (Art. 241(7)–(8)).
+
+Q: What is the deadline to sue a manager?
+A: 3 years from the harmful act or the damage, or from discovery if it was concealed; 10 years if the act is a criminal offence (Art. 241(9)).
+
+Q: Can a manager be dismissed without a reason?
+A: Yes. The members can dismiss the manager at any time, with or without reasons, the same way they appointed them. Compensation is due only if the manager's contract with the company provides for it (Art. 242(1), (5)).
+
+Q: Does the company have to accept a manager's resignation?
+A: No. The members do not decide on accepting it, and the mandate ends on the date stated in the resignation. The members can only oblige the manager to stay until a successor is elected, for at most 30 days (Art. 242(4)).
+
+---
 ## Taxes for Companies in North Macedonia (2026)
 URL: https://company.nexa.mk/blog/company-taxes-north-macedonia
 Category: Tax

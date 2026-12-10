@@ -134,3 +134,4 @@ Each links to the matching Nexa document via `lib/nexaTools.ts`.
 | 2026-12-09 | vat-north-macedonia (EN+MK) | refresh: VAT number section + FAQ |
 | 2026-12-10 | reduce-share-capital-company-north-macedonia (EN+MK) | new: capital reduction, ЗТД чл. 261–264; MK → nexa.mk capital-reduction document; backlink from vlog-vs-udel |
 | 2026-12-10 | increase-share-capital-company-north-macedonia (EN+MK) | new: capital increase, ЗТД чл. 254–260; MK → nexa.mk promeni-vo-firma (no dedicated capital-increase document on nexa.mk yet); backlink from reduce-share-capital |
+| 2026-12-10 | company-manager-liability-dismissal-resignation (EN+MK) | new: manager duty of care, liability, dismissal, resignation (ЗТД чл. 241–242); MK → promeni-vo-firma; backlink from change-company-manager |
