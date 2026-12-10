@@ -29,6 +29,12 @@ const TOOLS = {
     title: 'Подгответе ги документите за промената',
     text: 'Изберете што менувате — управител, содружник, удел, седиште или назив — и се составуваат потребните одлуки, изјави и полномошно со податоците на Вашата фирма.',
   },
+  namaluvanjeGlavnina: {
+    path: '/alatki/dokumenti/namaluvanje-na-osnovna-glavnina',
+    label: 'Документи за намалување на основна главнина',
+    title: 'Подгответе ги документите за намалувањето',
+    text: 'Двете фази на постапката: одлука за намерата и полномошно, па одлука за намалување, изјава на управителот за доверителите и книга на удели — пополнети со податоците на Вашата фирма.',
+  },
   kursUdel: {
     path: '/alatki/kursevi/udel-vo-trgovsko-drushtvo',
     label: 'Курс: удел во трговско друштво',
@@ -130,6 +136,7 @@ const ARTICLE_TOOLS: Record<string, { primary: ToolKey; more?: ToolKey[]; after:
   // Company changes
   'change-company-manager-north-macedonia': { primary: 'promeni', after: 1 },
   'transfer-sale-company-share-north-macedonia': { primary: 'promeni', more: ['kursUdel'], after: 2 },
+  'reduce-share-capital-company-north-macedonia': { primary: 'namaluvanjeGlavnina', more: ['kursUdel'], after: 3 },
   'vlog-vs-udel-north-macedonia': { primary: 'kursUdel', more: ['osnovanje', 'promeni'], after: 1 },
   // Compliance
   'company-compliance-checklist-north-macedonia': { primary: 'proverka', more: ['usoglasenost'], after: 2 },

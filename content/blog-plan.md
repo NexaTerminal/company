@@ -96,7 +96,7 @@ Each links to the matching Nexa document via `lib/nexaTools.ts`.
 - [ ] Промена на дејност и шифра на дејност (НКД) | „промена на дејност“, „шифра на дејност“ | Company changes | Промени во фирма
 - [ ] Внесување нов содружник во ДОО | „нов содружник“ | Company changes | Промени во фирма
 - [ ] Зголемување на основната главнина | „зголемување на главнина“ | Company changes | Промени во фирма
-- [ ] Намалување на основната главнина | „намалување на главнина“ | Company changes | Намалување на основна главнина
+- [x] Намалување на основната главнина | „намалување на главнина“ | Company changes | Намалување на основна главнина
 - [ ] Отворање подружница | „подружница на фирма“ | Company changes | Промени во фирма
 - [ ] Мирување и бришење по скратена постапка | „скратена постапка бришење фирма“ | Company changes | —
 - [ ] Исплата на дивиденда во ДООЕЛ: одлука, данок, рокови | „исплата на дивиденда“ | Tax | Одлука за исплата на дивиденда
@@ -132,3 +132,4 @@ Each links to the matching Nexa document via `lib/nexaTools.ts`.
 |---|---|---|
 | 2026-12-09 | 8 top pages + homepage | new meta titles/descriptions (CTR) |
 | 2026-12-09 | vat-north-macedonia (EN+MK) | refresh: VAT number section + FAQ |
+| 2026-12-10 | reduce-share-capital-company-north-macedonia (EN+MK) | new: capital reduction, ЗТД чл. 261–264; MK → nexa.mk capital-reduction document; backlink from vlog-vs-udel |

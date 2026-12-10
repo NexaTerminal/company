@@ -126,7 +126,7 @@
           "heading": "Влог — the contribution",
           "level": 2,
           "paragraphs": [
-            "<p>The влог is the economic contribution a member transfers to the company — at founding or on a capital increase. It can be <strong>monetary</strong> (cash paid into the company's account, in denars or foreign currency) or <strong>non-monetary / in kind</strong> (property, vehicles, equipment, or rights such as patents and licences). In-kind contributions must be independently valued by an authorized appraiser. In certain cases, a loan or claim against the company can also be converted into a contribution. Once transferred, contributions form the company's basic capital (основна главнина).</p>"
+            "<p>The влог is the economic contribution a member transfers to the company — at founding or on a capital increase. It can be <strong>monetary</strong> (cash paid into the company's account, in denars or foreign currency) or <strong>non-monetary / in kind</strong> (property, vehicles, equipment, or rights such as patents and licences). In-kind contributions must be independently valued by an authorized appraiser. In certain cases, a loan or claim against the company can also be converted into a contribution. Once transferred, contributions form the company's <a href=\"/blog/reduce-share-capital-company-north-macedonia\">basic capital</a> (основна главнина).</p>"
           ]
         },
         {
@@ -216,5 +216,97 @@
       { "question": "What happens to assets left after debts are paid?", "answer": "Any remaining assets are distributed to the members according to the founding agreement, after all obligations are settled and the authorities confirm taxes and contributions are paid." }
     ],
     "relatedArticles": ["change-company-manager-north-macedonia", "transfer-sale-company-share-north-macedonia"]
+  },
+  {
+    "id": "chg-5",
+    "slug": "reduce-share-capital-company-north-macedonia",
+    "category_id": "2",
+    "author": "Nexa Legal Network",
+    "publishedDate": "2026-12-10",
+    "updatedDate": "2026-12-10",
+    "image": "/categories/company-changes.jpg",
+    "relatedArticles": [
+      "vlog-vs-udel-north-macedonia",
+      "transfer-sale-company-share-north-macedonia",
+      "change-company-manager-north-macedonia"
+    ],
+    "title": "Reducing the Share Capital of a DOO in North Macedonia: Steps and the 90-Day Creditor Period",
+    "excerpt": "A DOO can reduce its share capital only by a members' decision that amends the founding agreement. The intention is registered, announced in the Official Gazette, creditors get 90 days, and only then is the reduction registered. Capital cannot go below EUR 5,000.",
+    "readingTime": "6 min read",
+    "content": {
+      "introduction": "<p>A limited liability company (DOO) in North Macedonia can reduce its share capital (основна главнина) only through a members' decision that amends the founding agreement, and never below <strong>EUR 5,000</strong> in denar equivalent. The procedure has two registrations in the Central Registry with a <strong>90-day creditor period</strong> between them: first the intention to reduce is registered and announced in the Official Gazette, and only after creditors have had their chance is the reduction itself registered (Law on Trade Companies, Articles 261–264). Money can go back to the members only after that second registration.</p>",
+      "sections": [
+        {
+          "heading": "What counts as a reduction of share capital?",
+          "level": 2,
+          "paragraphs": [
+            "<p>Any decrease of the capital amount written in the founding agreement is a reduction, whatever the method (Art. 261(2)). The law names three ways: returning <a href=\"/blog/vlog-vs-udel-north-macedonia\">contributions</a> to the members, lowering the nominal amounts of the contributions, or fully or partly releasing members (or their legal predecessors) from the duty to pay in their contributions in full.</p>",
+            "<p>The members' decision has the character of an amendment to the founding agreement. It must state <strong>how much</strong> the capital is reduced by, <strong>why</strong>, and <strong>how</strong> the reduction will be carried out (Art. 261(1)).</p>"
+          ]
+        },
+        {
+          "heading": "How low can the capital go?",
+          "level": 2,
+          "paragraphs": [
+            "<p>The share capital may not be reduced below <strong>EUR 5,000</strong> in denar equivalent (Art. 261(3)). A stricter rule applies when the reduction is done by paying contributions back or by releasing members from paying them in: the contributions that remain in the company may not fall below <strong>EUR 2,500</strong>, and at the same time the members must adopt a decision to increase the capital to at least EUR 5,000.</p>"
+          ]
+        },
+        {
+          "heading": "Step 1: register and announce the intention",
+          "level": 2,
+          "paragraphs": [
+            "<p>The manager files the decision on the <strong>intention</strong> to reduce the capital for entry in the trade register kept by the <a href=\"/blog/how-to-register-company-north-macedonia\">Central Registry</a> (Art. 262(1)). Immediately after that entry, the manager publishes a notice of the intended reduction in the Official Gazette (Службен весник). In the notice the company states that it will, at a creditor's request, pay the creditor's claim or give security for it. Known creditors also receive a written notice (Art. 262(3)).</p>",
+            "<p>If no creditor asks for payment within <strong>90 days</strong> of the notice being published, all creditors are deemed to agree with the reduction (Art. 262(2)).</p>"
+          ]
+        },
+        {
+          "heading": "Step 2: register the reduction after the 90 days",
+          "level": 2,
+          "paragraphs": [
+            "<p>Once the creditors' period has expired, the decision on the reduction is filed for registration (Art. 263(1)). The application must include:</p>",
+            "<ul><li>a copy of the notice published in the Official Gazette;</li><li>proof that creditors who came forward were given security that their claims will be paid;</li><li>a statement by the manager that all known creditors were notified and that no other creditors came forward apart from those who were paid or given security;</li><li>a copy of the Register of Shares (Книга на удели).</li></ul>",
+            "<p>The manager signs that statement personally. If the proof of payment or security is untrue, the manager is <strong>personally and without limit</strong> liable with all their property to the misled creditors, but only for the amount those creditors could not collect from the company's assets (Art. 263(3)). A manager who proves they did not know the documents were untrue is not liable (Art. 263(4)).</p>"
+          ]
+        },
+        {
+          "heading": "When can members be paid out?",
+          "level": 2,
+          "paragraphs": [
+            "<p>Payments to members based on the reduction are allowed only after the amendment of the founding agreement is entered in the trade register (Art. 264(1)). A release from the duty to pay in outstanding contributions also takes effect only on the day the reduction is registered (Art. 264(2)). In practice the whole procedure takes at least three months, because of the 90-day creditor period. Legal basis checked on 10 December 2026.</p>"
+          ]
+        }
+      ],
+      "conclusion": "<p>Plan a capital reduction around the two registrations and the 90-day wait in between, and keep a record of every creditor you notified and every claim you paid or secured: the manager's statement depends on it. If the goal is to change who owns the company rather than its capital, see our guide to <a href=\"/blog/transfer-sale-company-share-north-macedonia\">transferring a share</a>.</p>"
+    },
+    "seo": {
+      "metaTitle": "Reducing Share Capital of a DOO in North Macedonia: 90 Days",
+      "metaDescription": "How a DOO in North Macedonia reduces its share capital: members' decision, Central Registry entry, Official Gazette notice, 90-day creditor period, EUR 5,000.",
+      "keywords": [
+        "reduce share capital North Macedonia",
+        "capital reduction DOO",
+        "намалување на основна главнина",
+        "decrease company capital Macedonia",
+        "Law on Trade Companies Article 261",
+        "creditor protection capital reduction"
+      ]
+    },
+    "faq": [
+      {
+        "question": "How long does a capital reduction take in North Macedonia?",
+        "answer": "At least about three months. After the intention is registered and announced in the Official Gazette, creditors have 90 days to ask for payment or security, and only then can the reduction be filed for registration (Law on Trade Companies, Arts. 262–263)."
+      },
+      {
+        "question": "What is the minimum share capital after a reduction?",
+        "answer": "EUR 5,000 in denar equivalent. If the reduction is done by returning contributions or releasing members from paying them in, the remaining contributions cannot fall below EUR 2,500 and the members must at the same time decide to increase capital to at least EUR 5,000 (Art. 261(3))."
+      },
+      {
+        "question": "When can the money be paid back to the members?",
+        "answer": "Only after the amendment of the founding agreement on the reduction is entered in the trade register (Art. 264(1))."
+      },
+      {
+        "question": "Is the manager personally liable in a capital reduction?",
+        "answer": "Yes, if the proof that creditors were paid or secured is untrue. The manager is then liable with all their property for the amount creditors could not collect from the company, unless they prove they did not know the documents were untrue (Art. 263(3)–(4))."
+      }
+    ]
   }
 ]
