@@ -20,6 +20,8 @@ import {
 import { getDictionary } from '@/lib/dictionary';
 import { canonicalUrl, localizedHref, SITE_URL, type Locale } from '@/lib/i18n';
 
+const LAWYER_DIRECTORY_URL = 'https://mba.org.mk/index.php/mk/imenik-advokati/imenik-aktivni-advokati';
+
 const AUTHOR = {
   name: 'Martin Boshkoski',
   image: `${SITE_URL}/martin-boshkoski.jpg`,
@@ -207,6 +209,17 @@ export default function ArticleView({ locale, slug }: { locale: Locale; slug: st
                     </div>
                   </section>
                 )}
+
+                {/* Per-article legal disclaimer (all articles, both languages) */}
+                <p className="mt-8 rounded-lg border border-slate-200 bg-slate-50 px-4 py-3 text-sm leading-relaxed text-gray-600 [&_a]:text-[#1E4DB7] [&_a]:underline">
+                  {locale === 'mk' ? (
+                    <>Овој текст е општа информација, а не правен совет; за Вашата конкретна ситуација најдобро е да побарате правен совет од лиценциран адвокат од{' '}
+                      <a href={LAWYER_DIRECTORY_URL} target="_blank" rel="noopener noreferrer">Именикот на адвокати</a>.</>
+                  ) : (
+                    <>This article is general information, not legal advice; for your specific situation, it is best to seek advice from a licensed lawyer listed in the{' '}
+                      <a href={LAWYER_DIRECTORY_URL} target="_blank" rel="noopener noreferrer">Macedonian Bar Association&apos;s directory of lawyers (Именик на адвокати)</a>.</>
+                  )}
+                </p>
                 </div>
 
                 {/* Inline contact form */}

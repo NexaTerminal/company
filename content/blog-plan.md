@@ -121,6 +121,7 @@ Each links to the matching Nexa document via `lib/nexaTools.ts`.
 - `seo.metaTitle` 50–60 characters, lead with the number or answer the searcher wants. `metaDescription` 150–160.
 - First paragraph = the direct answer with the key number (AI engines quote it). Section headings = questions people type.
 - Cite the law and article for every concrete claim; only current statute texts. Never invent facts. Never claim "reviewed by a lawyer"; Nexa is not a law firm.
+- Every article shows a one-sentence "not legal advice" disclaimer linking to the Именик на адвокати (mba.org.mk). It is rendered by `components/pages/ArticleView.tsx`; don't repeat it in article content.
 - Add a "last checked" date when figures can change (rates, thresholds, fees).
 - Macedonian articles for companies: add an entry in `lib/nexaTools.ts` with the matching free Nexa tool (check the path returns the right page on nexa.mk). English pages get no Nexa tool links.
 - Each new article links to 2–3 older ones, and one older article gets a link to the new one.
@@ -135,3 +136,4 @@ Each links to the matching Nexa document via `lib/nexaTools.ts`.
 | 2026-12-10 | reduce-share-capital-company-north-macedonia (EN+MK) | new: capital reduction, ЗТД чл. 261–264; MK → nexa.mk capital-reduction document; backlink from vlog-vs-udel |
 | 2026-12-10 | increase-share-capital-company-north-macedonia (EN+MK) | new: capital increase, ЗТД чл. 254–260; MK → nexa.mk promeni-vo-firma (no dedicated capital-increase document on nexa.mk yet); backlink from reduce-share-capital |
 | 2026-12-10 | company-manager-liability-dismissal-resignation (EN+MK) | new: manager duty of care, liability, dismissal, resignation (ЗТД чл. 241–242); MK → promeni-vo-firma; backlink from change-company-manager |
+| 2026-12-10 | all articles (EN+MK) | per-article "not legal advice" disclaimer + Именик на адвокати link (ArticleView template) |
