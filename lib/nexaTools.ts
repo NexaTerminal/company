@@ -133,6 +133,7 @@ const ARTICLE_TOOLS: Record<string, { primary: ToolKey; more?: ToolKey[]; after:
   'company-legal-forms-north-macedonia': { primary: 'osnovanje', more: ['testBiznis'], after: 0 },
   'how-to-register-company-north-macedonia': { primary: 'osnovanje', more: ['testBiznis'], after: 1 },
   'register-company-as-foreigner': { primary: 'osnovanje', more: ['proverka'], after: 2 },
+  'company-name-rules-north-macedonia': { primary: 'osnovanje', more: ['promeni'], after: 4 },
   // Company changes
   'change-company-manager-north-macedonia': { primary: 'promeni', after: 1 },
   'transfer-sale-company-share-north-macedonia': { primary: 'promeni', more: ['kursUdel'], after: 2 },

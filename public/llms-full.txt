@@ -154,6 +154,88 @@ Q: Can the company give me residence in North Macedonia?
 A: Directors may apply for a renewable residence permit based on their role, and family members may join under family reunification.
 
 ---
+## Choosing a Company Name in North Macedonia: Rules, Check and Reservation
+URL: https://company.nexa.mk/blog/company-name-rules-north-macedonia
+Category: Founding a Company
+Published: 2026-12-25
+Updated: 2026-12-25
+Summary: A company name in North Macedonia must show the activity, the seat and the legal form, be in Macedonian Cyrillic and differ clearly from every registered name. You can check it online and reserve it for 15 days for 150 denars. "Macedonia" needs a permit from the Ministry of Justice.
+
+A company name (фирма) in North Macedonia must indicate three things: the activity, the seat and the legal form, such as DOO or DOOEL. It must be true, written in Macedonian in Cyrillic, and clearly different from every name already in the trade register (Law on Trade Companies, Art. 45, 46, 50 and 56). You can check a name online at the Central Registry and reserve it for 15 calendar days for 150 denars. The word "Macedonia" is allowed only with a permit from the Ministry of Justice (Art. 48).
+
+### What must a company name contain?
+Every company name needs an indication of what the company does, where its seat is, and its legal form (Art. 46(1)). Most founders also add a distinctive word, because that is what sets the company apart from others in the same trade and city. A made-up example: Друштво за трговија ПРИМЕР ДООЕЛ Битола shows the activity (trade), the distinctive word, the form and the seat.
+The marking for the legal form is set by law:
+Legal formMarking in the nameLegal basisLimited liability companyДОО (DOO)Art. 169(1)Limited liability company with one memberДООЕЛ (DOOEL)Art. 169(2)Simplified limited liability companyПДОО (PDOO)Art. 169(3)Joint-stock companyАД (AD)Art. 271Sole proprietorТП (TP), plus the owner's first name, father's name and surnameArt. 15
+For the four types of company, the full words can be used instead of the abbreviation. If you have not picked a form yet, start with our comparison of DOO, DOOEL, PDOO and AD.
+
+### What is not allowed in a company name?
+A name cannot mislead, imitate someone else or borrow official symbols. The law excludes:
+Untrue information of any kind (Art. 45).
+Additions that confuse: words, drawings or symbols that give a wrong idea of the activity, suggest a link with another company, or infringe industrial property or other rights, in the country or abroad (Art. 46(2)).
+Names, flags, coats of arms and emblems of other states or international organisations without their permission, including imitations (Art. 47(1)).
+Official marks of control and quality guarantee (Art. 47(2)).
+Words that can be mixed up with another company, an institution or another entity (Art. 47(3)).
+
+### Can you use "Macedonia", a city or a person's name?
+Yes, but each one needs someone's permission or consent first:
+Element in the nameWho has to agree"Macedonia", words derived from it, its abbreviations, the flag or the coat of armsMinistry of Justice (Art. 48(1))Name of a municipality or the City of SkopjeThe competent body of that local government unit (Art. 48(2))First name and surname of a living personThat person (Art. 49(1))First name and surname of a deceased personRelatives up to the third degree in the direct line (Art. 49(1))A deceased historical or well-known person with no such relativesMinistry of Justice (Art. 49(2))
+Consent does not cover everything. If the use of a person's name harms their honour and reputation, they, or their heirs, can ask the court to prohibit it (Art. 49(3)).
+
+### Does the company name have to be in Macedonian?
+Yes. The name is in Macedonian, in Cyrillic script (Art. 50(1)). A brand you normally write in Latin letters therefore needs a Cyrillic form for the register, which is worth deciding early if you are registering a company as a foreigner.
+There is one addition. If the seat is in a municipality where at least 20% of citizens speak another official language, the name can also be in that language, but it is used only together with the Macedonian Cyrillic version (Art. 50(2)).
+
+### How do you check and reserve a company name?
+Use the Central Registry's online name check and reservation. The check needs no account; the reservation does.
+1. Search in Cyrillic. The search accepts only Macedonian Cyrillic. Enter part of the name, not only the whole, so that close variants also appear.
+2. Judge the similarity yourself. The search shows what exists; it does not approve your name. The Registry keeps the right to refuse a name that is too similar to a registered or reserved one.
+3. Look for trademarks too. A name that is free in the register can still infringe a protected trademark.
+4. Create an account and reserve. Enter the exact name and pay 150 denars by card. The name is protected for 15 calendar days.
+5. File the registration in time. Have your founding documents ready before you reserve. The next steps are in our guide on how to register a company.
+Fee and reservation period checked on the Central Registry's website on 25 December 2026.
+
+### When is a name too similar to an existing one?
+A name is too similar when the difference cannot be noticed with the attention usual in business (Art. 56(4)). The register cannot enter a name that is identical to, or not clearly different from, one already entered, and it checks this on its own initiative (Art. 56(2)).
+If two founders file the same or nearly the same name, the earlier application wins (Art. 57(1)). The later applicant can still win by proving that they were already using the name on the market, as the mark of their business or as a trademark for their products or services, and that they did so before the other applicant (Art. 57(2)).
+Related companies are an exception. With consent, they can share common elements in their names or mark the connection in a usual way (Art. 56(5)).
+
+### What can you do if another company uses a similar name?
+You can sue. A trader whose rights or market position are infringed or threatened, or whose business reputation is used without authorisation, can ask the court to prohibit the use of the name and to award damages (Art. 58(1)). The deadline is 3 years from the publication of the name's registration (Art. 58(3)).
+Losing such a case is serious. If the company does not file for a name change within 8 days of the final decision, the court appoints a liquidator and the company is liquidated (Art. 58(2)). The same applies when the court prohibits the use of a person's name (Art. 49(3)). Protection under copyright and industrial property law is available separately (Art. 59).
+
+### How must the company use its name, and what are the fines?
+The company must use the name exactly as registered (Art. 52(1)). A shortened name is allowed if it contains the distinctive word, the abbreviated legal form and the seat, and if it is also entered in the trade register (Art. 52(2) and (3)). The full or the shortened name must be displayed at the business premises (Art. 52(4)).
+Using a name differently from the register, or using an unregistered short name, is an offence (Art. 599):
+Who is finedFine (in denar equivalent)Micro companyEUR 500–1,000Small companyEUR 1,000–2,000Medium companyEUR 3,000–6,000Large companyEUR 5,000–10,000Responsible person in the companyEUR 100–500
+Branches work under the name of the parent company, with their own seat and the word "подружница" (branch) added (Art. 26(5)). During bankruptcy or liquidation, the name must carry the marking "во стечај" (in bankruptcy) or "во ликвидација" (in liquidation) (Art. 51).
+
+### How do you change or transfer a company name?
+The name is set in the founding act, so changing it means amending that act and registering the change (Art. 44). In a DOO, the members decide with at least three quarters of all votes, unless the founding agreement requires more (Art. 252(1)). The manager, or a person they authorise, files the decision and the consolidated text of the agreement with the trade register (Art. 253). In a DOOEL, the sole member decides.
+You cannot sell a name on its own. It is transferred only together with the business or its predominant part, and a name containing a person's name also needs that person's consent (Art. 53). When a member joins or leaves, the company can keep its name (Art. 54), so a share transfer does not require a new one. Legal basis checked on 25 December 2026.
+
+Before you pay for a logo, a domain and a sign, do three things: search the register for close variants, check for trademarks, and find out whether your name needs a permit. Then reserve it once your founding documents are ready, because 15 days pass quickly.
+
+### FAQ
+Q: How much does it cost to reserve a company name in North Macedonia?
+A: 150 denars, paid online by card on the Central Registry website. The reserved name is protected for 15 calendar days (checked on 25 December 2026).
+
+Q: Can I use the word "Macedonia" in my company name?
+A: Only with a permit from the Ministry of Justice. This also covers words derived from "Macedonia", its abbreviations, the flag and the coat of arms (Law on Trade Companies, Art. 48(1)).
+
+Q: Can my company name be in English?
+A: The registered name must be in Macedonian, in Cyrillic script (Art. 50(1)). A second official language can be added only if at least 20% of citizens in the municipality of the seat speak it, and only next to the Macedonian name (Art. 50(2)).
+
+Q: Is a company name the same as a trademark?
+A: No. The company name identifies the company in the trade register, while a trademark is protected under industrial property law. A company name can also be used as a trademark under the conditions set by law (Art. 46(3)).
+
+Q: Can two companies have the same name?
+A: No. A name that is identical to a registered one, or not clearly different from it, cannot be entered in the trade register (Art. 56(2)). Related companies can share common elements with consent (Art. 56(5)).
+
+Q: Do I have to change the company name when a member leaves?
+A: No. The existing name can stay in use when a member joins or leaves the company (Art. 54).
+
+---
 ## How to Change the Manager of a Company in North Macedonia
 URL: https://company.nexa.mk/blog/change-company-manager-north-macedonia
 Category: Company Changes
