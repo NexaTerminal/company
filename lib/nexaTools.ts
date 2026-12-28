@@ -101,6 +101,12 @@ const TOOLS = {
     title: 'Пресметајте го данокот на добивка',
     text: 'Од приходите и расходите до даночната основа: непризнаени расходи, намалувања, аконтации и рокови — со членовите од законот. Без регистрација.',
   },
+  regres: {
+    path: '/alatki/dokumenti/odluka-za-isplata-na-regres-za-godishen-odmor',
+    label: 'Одлука за исплата на регрес (К-15)',
+    title: 'Подгответе одлука за исплата на регрес',
+    text: 'Образец на одлука за исплата на регрес за годишен одмор, пополнет со податоците на Вашата фирма.',
+  },
   usoglDobivka: {
     path: '/alatki/usoglasenost/danok-na-dobivka',
     label: 'Проверка: данок на добивка',
@@ -152,6 +158,7 @@ const ARTICLE_TOOLS: Record<string, { primary: ToolKey; more?: ToolKey[]; after:
   // Tax
   'company-taxes-north-macedonia': { primary: 'danokDobivka', more: ['netoPlata', 'plati'], after: 0 },
   'corporate-profit-tax-north-macedonia': { primary: 'danokDobivka', more: ['usoglDobivka'], after: 1 },
+  'employee-expense-allowances-tax-north-macedonia': { primary: 'danokDobivka', more: ['regres', 'usoglDobivka'], after: 4 },
   'vat-north-macedonia': { primary: 'ddv', more: ['danokDobivka'], after: 1 },
 };
 

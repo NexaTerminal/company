@@ -562,7 +562,7 @@ A: VAT registration is mandatory once taxable turnover exceeds MKD 2,000,000 in 
 URL: https://company.nexa.mk/blog/corporate-profit-tax-north-macedonia
 Category: Tax
 Published: 2026-09-22
-Updated: 2026-09-22
+Updated: 2026-12-28
 Summary: The profit tax rate is a flat 10%. The base is your accounting profit adjusted for non-deductible expenses, tax is paid monthly in advance, and the annual return is due in the following year.
 
 Corporate profit tax (данок на добивка) is the tax a company pays on its profit. In North Macedonia the rate is a flat 10% — one of the lowest in Europe — but the amount you actually pay depends on how the taxable base is calculated, and the tax is collected in monthly advance instalments rather than in one lump sum. This guide explains the base, the rate, the payment rhythm, and how losses are treated, under the Law on Profit Tax.
@@ -572,7 +572,7 @@ The profit tax rate is a flat 10%. It is paid by resident companies (DOO, DOOEL,
 
 ### How the taxable base is calculated
 The base is not simply your accounting profit. You start from the profit shown in your income statement and then increase it by non-deductible (unrecognised) expenses and any under-reported income. In other words, expenses your business incurred but which the law does not accept for tax purposes are added back, which raises the taxable base above the accounting profit.
-Typical examples of expenses that are wholly or partly non-deductible include private expenses run through the company, certain entertainment and representation costs above statutory limits, penalties and fines, and amounts that exceed the caps the law sets for specific categories. Because the add-backs determine your real tax bill, this is the area where an accountant adds the most value.
+Typical examples of expenses that are wholly or partly non-deductible include private expenses run through the company, certain entertainment and representation costs above statutory limits, penalties and fines, and amounts that exceed the caps the law sets for specific categories, such as employee allowances. Because the add-backs determine your real tax bill, this is the area where an accountant adds the most value.
 
 ### Monthly advances and the annual return
 Profit tax is paid during the year in monthly advance instalments (аконтации), generally based on the previous year's liability. After the year ends, you file an annual profit-tax return together with your annual account, and the difference between the advances you paid and your actual liability is settled — you either pay the shortfall or carry forward/recover the overpayment.
@@ -645,6 +645,78 @@ A: Yes. A registered business deducts input VAT on business purchases from the o
 
 Q: Should I register voluntarily below the threshold?
 A: Often yes if you trade mainly with VAT-registered partners and buy taxable inputs, since registration lets you reclaim input VAT. Voluntary registrants usually commit to a minimum registration period.
+
+---
+## Employee Allowances in North Macedonia: Tax-Free Limits and Non-Deductible Expenses
+URL: https://company.nexa.mk/blog/employee-expense-allowances-tax-north-macedonia
+Category: Tax
+Published: 2026-12-28
+Updated: 2026-12-28
+Summary: Per diems, private car use, meals, transport and the annual leave bonus each have two limits: one for personal income tax and one for profit tax. They are not always the same. Here are the amounts valid at the end of December 2026.
+
+When a company in North Macedonia pays an employee's work-related costs, each payment has to pass two separate tests. The Law on Personal Income Tax decides whether the employee's payment is tax-free (Art. 12). The Law on Profit Tax decides whether the company can deduct it (Art. 9). The limits differ: a private car allowance is tax-free up to 3,500 denars a month, yet only 30% of it is a deductible expense. A domestic per diem passes both tests up to 3,935 denars a day (valid until 21 January 2027).
+
+### Which employee allowances are tax-free and which are deductible?
+Most common allowances are both tax-free and deductible up to a set amount. The private car allowance and the annual leave bonus are the two exceptions to remember.
+PaymentFree of personal income taxDeductible for profit taxPer diem for travel in the countryUp to 8% of the base: 3,935 denarsUp to the same amountSeparation allowance (living apart from the family)Up to 60% of the base: 29,512 denars a monthUp to the same amountUse of the employee's own car30% of the price of a litre of fuel per kilometre, up to 3,500 denars a month30% of the amount paid, up to 60,000 denars a yearOrganised meals at workUp to 20% of last year's average net wage: 9,039 denars a month in 2026Up to the same amountOrganised transport to and from workUp to the actual cost of public transportUp to the same amountAnnual leave bonus (regres, K-15)No, it is taxed at 10%Up to 80% of the average gross wage: 59,840 denars
+The base is the average net wage per employee paid in the last three months (General Collective Agreement for the Private Sector, Art. 35). It is 49,186 denars from 22 December 2026 to 21 January 2027 and changes whenever the State Statistical Office publishes new wage data. Amounts checked on 28 December 2026.
+
+### How is the use of an employee's own car taxed?
+The employee pays no tax up to 3,500 denars a month, but the company can deduct only 30% of what it pays. The allowance itself is 30% of the price of a litre of fuel for every kilometre driven for work (Law on Personal Income Tax, Art. 12(1)(17)). For profit tax, the deductible part is 30% of the amount paid, and no more than 60,000 denars a year (Law on Profit Tax, Art. 9(1)(2)).
+Example. A sales representative drives 140 km a month for work in their own car, and fuel costs 80 denars a litre. The allowance is 140 × 80 × 30% = 3,360 denars a month. That is under 3,500, so there is no personal income tax. Over the year the company pays 40,320 denars. Only 12,096 denars are deductible; the other 28,224 are added back to the tax base, which means about 2,822 denars of profit tax.
+
+### What are the limits for per diems, field work and separation allowance?
+The limit is the lowest amount set by the General Collective Agreement, and the three payments exclude each other: for the same period, the company can deduct a per diem, a field allowance or a separation allowance, not a combination (Law on Profit Tax, Art. 9(1)(2)).
+Per diem in the country: at least 8% of the base.
+Per diem abroad: set by the employer's collective agreement or internal act, but not below the government decree that applies to state bodies.
+Separation allowance: at least 60% of the base, when the employee is assigned to work outside the company's seat or outside their permanent place of residence.
+Field allowance: the General Collective Agreement gives no figure. It leaves the amount to the branch or employer-level agreement, depending on the accommodation and food provided. Agree the treatment with your accountant before you set it.
+
+### Are meals and transport to work tax-free?
+Yes, when the employer organises them and stays within the limits. Meals can cost up to 20% of the average net wage paid in the previous year. That average was 45,198 denars for 2025, so the limit in 2026 is 9,039 denars per employee a month. Transport is limited to the actual cost of public transport (General Collective Agreement, Art. 35).
+The agreement says the employer can organise meals and transport, so they are an option and not a general duty. The tax rules are also written for organised meals and transport. Do not assume that a cash supplement on the payslip gets the same treatment. For employees who work at night, separate limits from the Law on Labour Relations apply to both taxes.
+
+### How is the annual leave bonus (regres, K-15) taxed?
+The bonus is always taxed for the employee, but it is usually fully deductible for the company. It is not on the list of tax-free income, so 10% personal income tax applies from the first denar. For profit tax, the company can deduct up to 80% of the average gross wage published by the day of payment. With an average gross wage of 74,800 denars for October 2026, that is 59,840 denars per employee.
+The minimum bonus is 40% of the base, for employees with at least 6 months at the same employer in the calendar year. For a decision made between 22 December 2026 and 21 January 2027, that is 19,674 denars net. The gross amount is 21,860 denars, of which 2,186 is tax. All of it is deductible, because it is well under 59,840.
+
+### Which benefits are always taxable for the employee?
+Rent and private use of a company car are treated as income from work, whatever the amount (Law on Personal Income Tax, Art. 15 and 16):
+Rent paid for an employee, together with the related housing costs.
+A company flat given to an employee, valued at the market rent, or at the rent the employer pays.
+A company car used privately, including the drive to and from work. The monthly tax base is 1% of the car's book value on 31 December of the previous year, less anything the employee pays for its use. For a car with a book value of 900,000 denars, that is 9,000 denars a month. Leased cars have their own calculation.
+
+### Can a company pay hotel and travel costs for people it does not employ?
+Yes. For external people engaged in the company's business, hotel costs (up to four stars) are tax-free up to 6,000 denars a day, and so are transport costs, in the country and abroad (Law on Personal Income Tax, Art. 12(1)(42-а)). For profit tax, the law lists as non-deductible accommodation above four stars costing over 6,000 denars a day per person, and costs that are not documented (Art. 9(1)(3-а)).
+The documents decide the outcome. The law asks for proof of the costs, a report on the engagement and a document that shows why the person was engaged, such as an invitation, agenda, contract or work order. The dates of the accommodation, the transport and the work must match.
+
+### What happens if you pay more than the limit?
+You may pay more, and if a contract or collective agreement promises more, you owe it. The limits only decide the tax. As a rule, the amount above the limit is taxed as the employee's income and is added to the company's profit tax base.
+Example. Your company pays a per diem of 5,000 denars net. The excess over 3,935 is 1,065 denars. Grossed up, it is 1,183 denars, with 118 denars of personal income tax. The 1,183 denars are not deductible, which adds another 118 denars of profit tax. One day costs you about 237 denars more than the per diem itself.
+To keep the calculation clean:
+Write the allowances and amounts into an internal act or the employment contract.
+Issue a travel order before the trip, and keep the kilometre record, receipts and trip report.
+Book the part above the limit on a separate account during the year, so that it is ready for the tax balance (form ДБ).
+Check the base again on the day you make the decision, because it changes during the year.
+These records are also part of your annual compliance checklist. The legal basis was checked on 28 December 2026: Law on Personal Income Tax (last amended in Official Gazette 274/22) and Law on Profit Tax (199/23).
+
+Before you approve an allowance, ask two questions: will the employee be taxed on it, and can the company deduct it? For per diems and organised meals, one limit answers both. For a private car and the annual leave bonus, the answers differ, and that is where tax balances most easily go wrong.
+
+### FAQ
+Q: How much is the per diem in North Macedonia?
+A: For travel in the country, at least 8% of the average net wage from the last three months. From 22 December 2026 to 21 January 2027 that is 3,935 denars a day in the private sector.
+
+Q: Is the private car allowance tax-free?
+A: Yes, up to 3,500 denars a month, calculated as 30% of the price of a litre of fuel per kilometre (Law on Personal Income Tax, Art. 12). The company can deduct only 30% of the amount paid, up to 60,000 denars a year.
+
+Q: Is the annual leave bonus (K-15) taxed?
+A: Yes. The employee's bonus is taxed at 10% personal income tax. The company can deduct it up to 80% of the average gross wage, which is 59,840 denars based on the October 2026 figure.
+
+Q: Must an employer pay for meals and transport?
+A: Not under the General Collective Agreement for the Private Sector, which says the employer can organise them. A branch agreement, an employer-level agreement or the employment contract can make them an obligation.
+
+Q: Can I pay a per diem and a field allowance for the same day?
+A: For profit tax, per diems, field allowances and separation allowances exclude each other, so only one of them is deductible for the same period (Law on Profit Tax, Art. 9).
 
 ---
 ## Company Compliance in North Macedonia: An Annual Checklist
