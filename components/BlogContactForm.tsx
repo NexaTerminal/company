@@ -4,6 +4,7 @@ import { useState } from 'react';
 import { Mail, ShieldCheck } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import type { Locale } from '@/lib/i18n';
+import { track } from '@/lib/track';
 
 const COPY = {
   en: {
@@ -74,8 +75,10 @@ export default function BlogContactForm({
         }),
       });
       const data = await res.json();
-      if (res.ok && data.ok) setStatus('success');
-      else {
+      if (res.ok && data.ok) {
+        setStatus('success');
+        track('generate_lead', { form: 'article', topic: topicSlug || 'general', language: locale });
+      } else {
         setStatus('error');
         setErrorMsg(data?.error || c.error);
       }

@@ -112,7 +112,7 @@ export default function ArticleView({ locale, slug }: { locale: Locale; slug: st
       <main id="main" className="flex-1">
         {/* HERO */}
         <section className="relative h-[420px] sm:h-[500px] overflow-hidden">
-          <Image src={heroSrc} alt={article.title} fill sizes="100vw" priority quality={85} className="object-cover" />
+          <Image src={heroSrc} alt={article.title} fill sizes="100vw" priority quality={60} className="object-cover" />
           <div className="absolute inset-0 bg-gradient-to-t from-gray-950/95 via-gray-950/70 to-gray-950/25" />
           <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-full flex flex-col justify-end pb-16 lg:pb-20 [text-shadow:0_2px_18px_rgba(0,0,0,0.55)]">
             {/* Breadcrumb */}

@@ -52,7 +52,7 @@
       { "question": "What taxes will my company pay?", "answer": "Corporate profit tax is a flat 10% and personal income tax is a flat 10%. VAT is 18% standard, with reduced rates of 10% and 5%. VAT registration becomes mandatory above MKD 2,000,000 in annual turnover." },
       { "question": "Where is a company registered?", "answer": "At the Central Registry of the Republic of North Macedonia, through its One-Stop-Shop System, which also issues your tax number (EDB)." }
     ],
-    "relatedArticles": ["company-legal-forms-north-macedonia", "how-to-register-company-north-macedonia", "register-company-as-foreigner", "company-taxes-north-macedonia"]
+    "relatedArticles": ["company-legal-forms-north-macedonia", "how-to-register-company-north-macedonia", "register-company-as-foreigner", "company-taxes-north-macedonia", "company-name-rules-north-macedonia"]
   },
   {
     "id": "reg-2",
@@ -77,7 +77,7 @@
             "<p><strong>TP — Sole Proprietor (Trgovec Poedinec).</strong> A business run by a single individual who is personally liable for all obligations of the business with their entire personal assets. There is no minimum capital. It is the simplest and cheapest form, commonly used by craftspeople, farmers, artists, carriers, and small service providers — but the unlimited personal liability is a significant trade-off.</p>",
             "<p><strong>PDOO — Simplified LLC (the “1-euro company”).</strong> A simplified limited liability company can be founded by up to three individuals, one of whom is the manager. The minimum share capital is just EUR 1 (in denar equivalent), with a minimum nominal share of 10 cents. In exchange for the low entry capital, a PDOO must build a mandatory reserve by setting aside one quarter of its annual profit until the reserve reaches the level of standard share capital. It is designed to lower the barrier for first-time founders.</p>",
             "<p><strong>AD — Joint-Stock Company.</strong> Suitable for larger businesses and those that may raise capital from many shareholders. Minimum capital is higher — broadly EUR 25,000 for a private AD and EUR 50,000 for a public AD — and governance requirements are more demanding.</p>",
-            "<p><strong>Branch &amp; Representative Office.</strong> A foreign company can register a branch (podružnica), which is not a separate legal entity but can conduct commercial activity, or a representative office (pretstavništvo), which is limited to market research and promotion and cannot trade.</p>"
+            "<p><strong>Branch &amp; Representative Office.</strong> A <a href=\"/blog/register-company-as-foreigner\">foreign company</a> can register a branch (podružnica), which is not a separate legal entity but can conduct commercial activity, or a representative office (pretstavništvo), which is limited to market research and promotion and cannot trade.</p>"
           ]
         },
         {
@@ -98,7 +98,7 @@
       { "question": "What is the difference between a DOO and a DOOEL?", "answer": "A DOOEL has a single founder; a DOO has between two and fifty founders. Both require EUR 5,000 minimum capital and both limit liability to the amount contributed." },
       { "question": "Which legal form has the lowest capital?", "answer": "The simplified LLC (PDOO) requires only EUR 1, and a sole proprietor (TP) requires no minimum capital — though the sole proprietor carries unlimited personal liability." }
     ],
-    "relatedArticles": ["register-company-north-macedonia", "how-to-register-company-north-macedonia"]
+    "relatedArticles": ["register-company-north-macedonia", "how-to-register-company-north-macedonia", "register-company-as-foreigner", "company-name-rules-north-macedonia"]
   },
   {
     "id": "reg-3",

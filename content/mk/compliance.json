@@ -74,7 +74,7 @@
       { "question": "Кога морам да го регистрирам вистинскиот сопственик?", "answer": "Набргу по основањето и при секоја промена на сопственост или контрола — вообичаено во рок од 8 дена од промената — во регистарот на вистински сопственици при Централниот регистар. Задоцнетата регистрација носи растечки надоместоци." },
       { "question": "Кои се главните тековни обврски за усогласеност на компанија?", "answer": "Сметководство и годишна сметка, регистрација на вистински сопственик, даночни пријави (данок на добивка, ДДВ, плати), обврски за вработување, безбедност и здравје при работа, архивирање и заштита на податоци — плус секторски дозволи." }
     ],
-    "relatedArticles": ["occupational-health-safety-north-macedonia", "business-records-archiving-north-macedonia", "gdpr-for-businesses-north-macedonia"]
+    "relatedArticles": ["occupational-health-safety-north-macedonia", "business-records-archiving-north-macedonia", "gdpr-for-businesses-north-macedonia", "video-surveillance-rules-north-macedonia", "employee-expense-allowances-tax-north-macedonia"]
   },
   {
     "id": "cmp-2",
@@ -130,7 +130,7 @@
       { "question": "Дали ми треба стручно лице за безбедност?", "answer": "Да — назначено внатрешно лице или овластена надворешна фирма — и мора да им ги дадете сите информации за вашата дејност, ризици и опасни материи." },
       { "question": "Дали здравствените прегледи се задолжителни за вработените?", "answer": "Да. Ангажирате овластена установа за медицина на трудот за претходни (при вработување) и периодични здравствени прегледи според ризиците на секоја работа." }
     ],
-    "relatedArticles": ["company-compliance-checklist-north-macedonia", "business-records-archiving-north-macedonia"]
+    "relatedArticles": ["company-compliance-checklist-north-macedonia", "business-records-archiving-north-macedonia", "video-surveillance-rules-north-macedonia"]
   },
   {
     "id": "cmp-3",
@@ -188,6 +188,6 @@
       { "question": "Кои архивски документи мора да ги има компанијата?", "answer": "План на архивски знаци, листа на архивски материјал и листа на документарен материјал со рокови на чување, плус деловодник и интерен акт за одговорноста за архивско работење." },
       { "question": "Како мора да се чува архивскиот материјал?", "answer": "Одвоено од обичните документи, во означени архивски кутии во заклучен, контролиран простор заштитен од влага, температура, светлина и пожар, достапен само за овластени лица." }
     ],
-    "relatedArticles": ["company-compliance-checklist-north-macedonia", "occupational-health-safety-north-macedonia"]
+    "relatedArticles": ["company-compliance-checklist-north-macedonia", "occupational-health-safety-north-macedonia", "data-protection-officer-north-macedonia"]
   }
 ]

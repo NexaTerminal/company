@@ -38,7 +38,7 @@
       { "question": "What is the corporate profit tax rate in North Macedonia?", "answer": "The corporate profit tax is a flat 10%, among the lowest in Europe. Personal income tax is also a flat 10%." },
       { "question": "When do I have to register for VAT?", "answer": "VAT registration is mandatory once taxable turnover exceeds MKD 2,000,000 in a calendar year. You can also register voluntarily, generally within 15 days of incorporation." }
     ],
-    "relatedArticles": ["corporate-profit-tax-north-macedonia", "vat-north-macedonia", "how-to-register-company-north-macedonia"]
+    "relatedArticles": ["corporate-profit-tax-north-macedonia", "vat-north-macedonia", "how-to-register-company-north-macedonia", "employee-expense-allowances-tax-north-macedonia"]
   },
   {
     "id": "tax-2",
@@ -105,7 +105,7 @@
       { "question": "Can a company carry forward a loss?", "answer": "Yes. A tax loss can be carried forward against future profits; the carry-forward is requested from the Public Revenue Office by 31 March of the year after the loss year." },
       { "question": "Do I withhold tax when paying a foreign company?", "answer": "Payments such as dividends, interest and royalties to non-residents are generally subject to 10% withholding tax, unless a double-tax treaty grants an exemption or lower rate." }
     ],
-    "relatedArticles": ["company-taxes-north-macedonia", "vat-north-macedonia", "register-company-north-macedonia"]
+    "relatedArticles": ["company-taxes-north-macedonia", "vat-north-macedonia", "register-company-north-macedonia", "employee-expense-allowances-tax-north-macedonia", "business-records-archiving-north-macedonia"]
   },
   {
     "id": "tax-3",

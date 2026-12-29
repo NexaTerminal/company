@@ -22,7 +22,7 @@ export default function LanguageSwitcher({ locale }: { locale: Locale }) {
                 ? 'bg-[#1E4DB7] text-white'
                 : 'text-gray-600 hover:text-[#1E4DB7] hover:bg-gray-50'
             }`}
-            aria-label={LOCALES[l].name}
+            aria-label={`${l.toUpperCase()} – ${LOCALES[l].name}`}
           >
             {l.toUpperCase()}
           </Link>

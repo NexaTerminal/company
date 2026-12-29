@@ -1,11 +1,10 @@
 import type { MetadataRoute } from 'next';
 import { canonicalUrl, LOCALE_LIST } from '@/lib/i18n';
-import { getAllArticles, getAllArticleSlugs, getArticlesByCategory } from '@/lib/blogData';
+import { getAllArticles, getAllArticleSlugs, getArticleBySlug, getArticlesByCategory, type BlogArticle } from '@/lib/blogData';
 import { getAllCategorySlugs } from '@/lib/categories';
 
 // Portal routes exist in every locale (EN at "/", MK at "/mk").
 // hreflang alternates are emitted per-page via the Metadata API (alternates.languages).
-// Legacy single-guide pages are EN-only and self-canonical.
 
 // High-value commercial articles (P1 keywords) crawled/indexed first.
 const PRIORITY_SLUGS = new Set([
@@ -20,52 +19,50 @@ const PRIORITY_SLUGS = new Set([
   'company-liquidation-north-macedonia',
 ]);
 
+// lastmod must be a real change date. Google ignores it for the whole site when
+// it doesn't match reality (e.g. "now" on every build). Update these by hand.
+const STATIC_LASTMOD: Record<string, string> = {
+  '/about': '2026-12-29',
+  '/privacy': '2026-12-29',
+  '/terms': '2026-12-29',
+};
+
+const changedOn = (a: BlogArticle) => a.updatedDate ?? a.publishedDate;
+
+/** Date of the most recently changed article in a list. */
+const newest = (articles: BlogArticle[]) => articles.map(changedOn).sort().pop();
+
 export default function sitemap(): MetadataRoute.Sitemap {
-  const now = new Date();
   const entries: MetadataRoute.Sitemap = [];
 
-  // Article lastmod lookup (slugs are shared across locales).
-  const lastModBySlug = new Map<string, string>();
-  for (const a of getAllArticles('en')) {
-    lastModBySlug.set(a.slug, a.updatedDate ?? a.publishedDate);
-  }
-
-  const localisedPaths: { path: string; priority: number; changeFrequency: MetadataRoute.Sitemap[number]['changeFrequency'] }[] = [
-    { path: '/', priority: 1.0, changeFrequency: 'weekly' },
-    { path: '/contact', priority: 0.6, changeFrequency: 'yearly' },
-    // Empty categories are noindex, so they stay out of the sitemap.
-    ...getAllCategorySlugs().filter((slug) => getArticlesByCategory(slug, 'en').length > 0).map((slug) => ({
-      path: `/category/${slug}`,
-      priority: 0.8,
-      changeFrequency: 'weekly' as const,
-    })),
-    ...getAllArticleSlugs().map((slug) => ({
-      path: `/blog/${slug}`,
-      priority: PRIORITY_SLUGS.has(slug) ? 0.9 : 0.7,
-      changeFrequency: 'monthly' as const,
-    })),
-  ];
-
-  for (const { path, priority, changeFrequency } of localisedPaths) {
-    for (const locale of LOCALE_LIST) {
-      const slug = path.startsWith('/blog/') ? path.replace('/blog/', '') : undefined;
-      entries.push({
-        url: canonicalUrl(locale, path),
-        lastModified: slug ? new Date(lastModBySlug.get(slug) ?? now) : now,
-        changeFrequency,
-        priority,
-      });
-    }
-  }
-
-  // Legacy EN-only static/guide pages.
-  for (const path of ['/about', '/privacy', '/terms']) {
-    entries.push({
-      url: canonicalUrl('en', path),
-      lastModified: now,
-      changeFrequency: 'yearly',
-      priority: 0.3,
+  for (const locale of LOCALE_LIST) {
+    const add = (
+      path: string,
+      lastModified: string | undefined,
+      changeFrequency: MetadataRoute.Sitemap[number]['changeFrequency'],
+      priority: number,
+    ) => entries.push({
+      url: canonicalUrl(locale, path),
+      ...(lastModified ? { lastModified: new Date(lastModified) } : {}),
+      changeFrequency,
+      priority,
     });
+
+    add('/', newest(getAllArticles(locale)), 'weekly', 1.0);
+
+    // Empty categories are noindex, so they stay out of the sitemap.
+    for (const slug of getAllCategorySlugs()) {
+      const articles = getArticlesByCategory(slug, locale);
+      if (articles.length > 0) add(`/category/${slug}`, newest(articles), 'weekly', 0.8);
+    }
+
+    for (const slug of getAllArticleSlugs()) {
+      const article = getArticleBySlug(slug, locale);
+      if (article) add(`/blog/${slug}`, changedOn(article), 'monthly', PRIORITY_SLUGS.has(slug) ? 0.9 : 0.7);
+    }
+
+    add('/contact', undefined, 'yearly', 0.6);
+    for (const [path, date] of Object.entries(STATIC_LASTMOD)) add(path, date, 'yearly', 0.3);
   }
 
   return entries;

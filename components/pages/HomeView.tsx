@@ -34,6 +34,7 @@ export default function HomeView({ locale }: { locale: Locale }) {
             fill
             priority
             sizes="100vw"
+            quality={40}
             aria-hidden="true"
             className="object-cover opacity-[0.12] pointer-events-none"
           />
@@ -92,9 +93,38 @@ export default function HomeView({ locale }: { locale: Locale }) {
           </div>
         </section>
 
+        {/* ALL GUIDES: one link to every article, so none depends on the "latest" list */}
+        <section className="py-16">
+          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 className="text-3xl lg:text-4xl font-bold text-gray-900 mb-10 tracking-tight">
+              {locale === 'mk' ? 'Сите водичи' : 'All guides'}
+            </h2>
+            <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-x-10 gap-y-10">
+              {categories.map((c) => {
+                const articles = getArticlesByCategory(c.slug, locale);
+                if (articles.length === 0) return null;
+                return (
+                  <div key={c.slug}>
+                    <h3 className="text-sm font-bold uppercase tracking-wider text-[#1E4DB7] mb-3">{c.name}</h3>
+                    <ul className="space-y-2.5">
+                      {articles.map((a) => (
+                        <li key={a.id}>
+                          <Link href={localizedHref(locale, `/blog/${a.slug}`)} className="text-gray-700 leading-snug hover:text-[#1E4DB7] hover:underline">
+                            {a.title}
+                          </Link>
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+                );
+              })}
+            </div>
+          </div>
+        </section>
+
         {/* LATEST */}
         {latest.length > 0 && (
-          <section className="py-16">
+          <section className="py-16 bg-white border-t border-gray-100">
             <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
               <div className="flex items-end justify-between mb-10">
                 <h2 className="text-3xl lg:text-4xl font-bold text-gray-900 tracking-tight">

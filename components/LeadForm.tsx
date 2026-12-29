@@ -4,6 +4,7 @@ import { useState } from 'react';
 import { Button } from '@/components/ui/button';
 import type { Category } from '@/lib/categories';
 import type { Locale } from '@/lib/i18n';
+import { track } from '@/lib/track';
 
 const COPY = {
   en: {
@@ -62,6 +63,7 @@ export default function LeadForm({
       const data = await res.json();
       if (res.ok && data.ok) {
         setStatus('success');
+        track('generate_lead', { form: 'contact_page', topic: topic || 'general', language: locale });
       } else {
         setStatus('error');
         setErrorMsg(data?.error || c.error);

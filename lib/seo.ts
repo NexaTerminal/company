@@ -3,55 +3,6 @@ import { LOCALES, canonicalUrl, DEFAULT_LOCALE, type Locale } from '@/lib/i18n';
 
 export const SITE_URL = 'https://company.nexa.mk';
 
-/**
- * Per-page metadata. Canonical + hreflang are self-referential to the page URL
- * because the site serves EN and MK from the same URL (client-side toggle).
- *
- * NOTE: Used by the legacy single-guide pages (/doo, /cost, …). New portal
- * routes use buildMetadata() below, which is locale-path-aware.
- */
-export function pageMetadata({
-  path,
-  title,
-  description,
-  keywords,
-}: {
-  path: string;
-  title: string;
-  description: string;
-  keywords?: string;
-}): Metadata {
-  const url = `${SITE_URL}${path}`;
-  return {
-    title,
-    description,
-    keywords,
-    // Single-URL pages (EN/MK toggled in the browser): canonical only, no hreflang.
-    alternates: { canonical: url },
-    openGraph: {
-      title,
-      description,
-      url,
-      type: 'article',
-      locale: 'en_US',
-      alternateLocale: ['mk_MK'],
-      siteName: 'Company · Nexa',
-      images: [{ url: `${SITE_URL}/marketing-5.jpg`, width: 1200, height: 630, alt: title }],
-    },
-    twitter: {
-      card: 'summary_large_image',
-      title,
-      description,
-      images: [`${SITE_URL}/marketing-5.jpg`],
-    },
-    robots: {
-      index: true,
-      follow: true,
-      googleBot: { index: true, follow: true, 'max-image-preview': 'large', 'max-snippet': -1 },
-    },
-  };
-}
-
 const ORG = {
   '@type': 'Organization',
   name: 'Nexa',

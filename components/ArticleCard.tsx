@@ -61,6 +61,7 @@ export default function ArticleCard({
           className="mt-4 inline-flex items-center text-[#1E4DB7] hover:text-[#163d92] text-sm font-medium"
         >
           {t.common.readMore}
+          <span className="sr-only">: {article.title}</span>
           <ChevronRight className="ml-1 h-4 w-4" />
         </Link>
       </CardContent>

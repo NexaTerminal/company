@@ -38,7 +38,7 @@
       { "question": "Колкав е данокот на добивка во Македонија?", "answer": "Данокот на добивка е рамни 10%, меѓу најниските во Европа. Персоналниот данок на доход е исто така рамни 10%." },
       { "question": "Кога морам да се регистрирам за ДДВ?", "answer": "Регистрацијата за ДДВ е задолжителна штом оданочивиот промет надмине 2.000.000 денари во календарска година. Можете и доброволно да се регистрирате, вообичаено во рок од 15 дена од основањето." }
     ],
-    "relatedArticles": ["corporate-profit-tax-north-macedonia", "vat-north-macedonia", "how-to-register-company-north-macedonia"]
+    "relatedArticles": ["corporate-profit-tax-north-macedonia", "vat-north-macedonia", "how-to-register-company-north-macedonia", "employee-expense-allowances-tax-north-macedonia"]
   },
   {
     "id": "tax-2",
@@ -105,7 +105,7 @@
       { "question": "Може ли фирмата да пренесе загуба?", "answer": "Да. Даночната загуба може да се пренесе за пребивање со идни добивки; пренесувањето се бара од УЈП до 31 март од годината по годината на загубата." },
       { "question": "Дали задржувам данок кога плаќам странска фирма?", "answer": "Плаќања како дивиденди, камати и авторски надоместоци кон нерезиденти по правило подлежат на задршка од 10%, освен ако договор за двојно оданочување предвидува ослободување или пониска стапка." }
     ],
-    "relatedArticles": ["company-taxes-north-macedonia", "vat-north-macedonia", "register-company-north-macedonia"]
+    "relatedArticles": ["company-taxes-north-macedonia", "vat-north-macedonia", "register-company-north-macedonia", "employee-expense-allowances-tax-north-macedonia", "business-records-archiving-north-macedonia"]
   },
   {
     "id": "tax-3",

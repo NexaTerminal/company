@@ -1,5 +1,6 @@
 import '@/app/globals.css';
 import CookieBanner from '@/components/CookieBanner';
+import NexaClickTracker from '@/components/NexaClickTracker';
 import type { Metadata } from 'next';
 import { Inter } from 'next/font/google';
 
@@ -148,6 +149,7 @@ export default function RootShell({
         </a>
         {children}
         <CookieBanner />
+        <NexaClickTracker />
       </body>
     </html>
   );

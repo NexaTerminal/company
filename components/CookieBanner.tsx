@@ -128,7 +128,7 @@ export default function CookieBanner() {
             <>
               <p className="text-sm text-gray-600 leading-relaxed mb-4">
                 {t.body}{' '}
-                <Link href="/privacy" className="text-[#1E4DB7] underline hover:no-underline">
+                <Link href={language === 'mk' ? '/mk/privacy' : '/privacy'} className="text-[#1E4DB7] underline hover:no-underline">
                   {t.learnMore}
                 </Link>
                 .

@@ -74,7 +74,7 @@
       { "question": "When must I register my company's beneficial owner?", "answer": "Shortly after incorporation and on any change of ownership or control — typically within 8 days of the change — in the beneficial-owners register at the Central Registry. Late registration attracts escalating fees." },
       { "question": "What are the main ongoing compliance obligations for a company?", "answer": "Bookkeeping and annual accounts, beneficial-owner registration, tax filings (profit tax, VAT, payroll), employment obligations, occupational health & safety, archiving, and data protection — plus any sector licences." }
     ],
-    "relatedArticles": ["occupational-health-safety-north-macedonia", "business-records-archiving-north-macedonia", "gdpr-for-businesses-north-macedonia"]
+    "relatedArticles": ["occupational-health-safety-north-macedonia", "business-records-archiving-north-macedonia", "gdpr-for-businesses-north-macedonia", "video-surveillance-rules-north-macedonia", "employee-expense-allowances-tax-north-macedonia"]
   },
   {
     "id": "cmp-2",
@@ -130,7 +130,7 @@
       { "question": "Do I need a safety specialist?", "answer": "Yes — either an appointed internal person or an authorized external firm — and you must give them full information about your activity, risks and any hazardous substances." },
       { "question": "Are health checks mandatory for employees?", "answer": "Yes. You engage an authorized occupational-medicine institution to carry out pre-employment and periodic health checks matched to the risks of each job." }
     ],
-    "relatedArticles": ["company-compliance-checklist-north-macedonia", "business-records-archiving-north-macedonia"]
+    "relatedArticles": ["company-compliance-checklist-north-macedonia", "business-records-archiving-north-macedonia", "video-surveillance-rules-north-macedonia"]
   },
   {
     "id": "cmp-3",
@@ -188,6 +188,6 @@
       { "question": "What archiving documents must a company have?", "answer": "A plan of archival signs, a list of archival material, and a list of documentary material with retention periods, plus a registry book and an internal act assigning responsibility for archival work." },
       { "question": "How must archived material be stored?", "answer": "Separately from ordinary documents, in labelled archive boxes in a locked, controlled space protected from humidity, temperature, light and fire, accessible only to authorised staff." }
     ],
-    "relatedArticles": ["company-compliance-checklist-north-macedonia", "occupational-health-safety-north-macedonia"]
+    "relatedArticles": ["company-compliance-checklist-north-macedonia", "occupational-health-safety-north-macedonia", "data-protection-officer-north-macedonia"]
   }
 ]

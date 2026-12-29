@@ -66,7 +66,7 @@ export default function CategoryView({ locale, slug }: { locale: Locale; slug: s
         {/* HERO */}
         <section className="relative h-[320px] sm:h-[380px] overflow-hidden">
           {category.image ? (
-            <Image src={category.image} alt={category.name} fill sizes="100vw" priority className="object-cover" />
+            <Image src={category.image} alt={category.name} fill sizes="100vw" priority quality={60} className="object-cover" />
           ) : (
             <div className={`absolute inset-0 bg-gradient-to-br ${gradient}`} />
           )}
