@@ -1,4 +1,4 @@
-export const LAST_UPDATED = '2026-05-21';
+export const LAST_UPDATED = '2026-12-29';
 
 export const copy = {
   mk: {
@@ -19,7 +19,7 @@ export const copy = {
         body: [
           'Податоци доставени преку форми: име, е-пошта, телефон, опис на барањето, согласности.',
           'Стандардни серверски логови: IP адреса, user agent, временска ознака.',
-          'Колачиња и аналитика: Google Analytics (GA4) се вчитува само ако корисникот изречно се согласи. По дифолт сите non-essential колачиња се исклучени.',
+          'Колачиња и аналитика: скриптата на Google Analytics (GA4) се вчитува за сите посетители, но колачињата за аналитика се исклучени сè додека изречно не се согласите. Без согласност, GA4 не поставува и не чита колачиња; до Google се испраќаат само ограничени сигнали без колачиња (на пр. посетена страница, време, тип на прелистувач и уред), при што, како и при секое вчитување од интернет, се пренесува и IP адресата.',
         ],
       },
       {
@@ -27,14 +27,14 @@ export const copy = {
         body: [
           'Одговарање на барања и прашања на корисниците.',
           'Споделување на барањето со независен експерт од трета страна во рамки на Nexa мрежата (адвокат, сметководител, агент за регистрација или консултант) кој може да ја регистрира вашата фирма или да ви помогне со конкретното прашање. Nexa самата не врши регистрација — нашата улога е да ве поврземе со вистинскиот експерт.',
-          'Анализа на користење на страницата заради подобрување (само со согласност).',
+          'Анализа на користење на страницата заради подобрување: со колачиња само со ваша согласност, а без согласност само преку ограничени сигнали без колачиња.',
         ],
       },
       {
         h: '4. Правна основа',
         body: [
-          'Согласност (член 6(1)(а) ГДПР) за поднесувања преку форми и аналитика.',
-          'Легитимен интерес (член 6(1)(ф) ГДПР) за серверски логови потребни за безбедност и стабилност.',
+          'Согласност (член 6(1)(а) ГДПР) за поднесувања преку форми и за аналитика со колачиња.',
+          'Легитимен интерес (член 6(1)(ф) ГДПР) за серверски логови потребни за безбедност и стабилност, и за ограничени сигнали без колачиња за основна статистика на посетеноста.',
         ],
       },
       {
@@ -44,7 +44,7 @@ export const copy = {
           'Внимание — заштитете се: при првичниот контакт преку оваа страница не споделувајте чувствителни лични или деловни податоци (на пр. лични документи, банкарски детали, лозинки, медицински податоци, копии од договори или други доверливи документи). За такви детали почекајте безбеден канал директно со одбраниот експерт, откако ќе го верификувате неговиот идентитет.',
           'Провајдер за е-пошта: Resend (само за пренос на пораки).',
           'Hosting провајдер: Vercel.',
-          'Аналитика (само со согласност): Google Analytics 4.',
+          'Аналитика: Google Analytics 4 (колачиња само со согласност).',
           'Нема да го продаваме вашиот контакт ниту ќе го споделуваме надвор од Nexa мрежата или горенаведените процесори.',
         ],
       },
@@ -67,7 +67,7 @@ export const copy = {
         h: '8. Колачиња',
         body: [
           'Неопходни колачиња: за функционалност на страницата (секогаш активни).',
-          'Аналитика (Google Analytics): се вчитува само со ваша изречна согласност преку банерот за колачиња. Изборот се памти 12 месеци.',
+          'Аналитика (Google Analytics): колачињата се поставуваат само со ваша изречна согласност преку банерот за колачиња. Изборот се памти 12 месеци.',
         ],
       },
       {
@@ -106,7 +106,7 @@ export const copy = {
         body: [
           'Data submitted via forms: name, email, phone, request description, consents.',
           'Standard server logs: IP address, user agent, timestamp.',
-          'Cookies and analytics: Google Analytics (GA4) is loaded only if the user explicitly consents. By default all non-essential cookies are disabled.',
+          'Cookies and analytics: the Google Analytics (GA4) script loads for all visitors, but analytics cookies stay off until you explicitly consent. Without consent, GA4 does not set or read cookies; only limited cookieless signals are sent to Google (for example the page visited, the time, and browser and device type) and, as with any request on the internet, your IP address is transmitted.',
         ],
       },
       {
@@ -114,14 +114,14 @@ export const copy = {
         body: [
           'Answering user inquiries and questions.',
           'Sharing your request with an independent third-party expert within the Nexa network (a lawyer, accountant, registration agent, or consultant) who can incorporate your company or help with your specific question. Nexa itself does not perform the registration — our role is to connect you with the right expert.',
-          'Site usage analysis for improvement (with consent only).',
+          'Site usage analysis for improvement: with cookies only with your consent, and without consent only through limited cookieless signals.',
         ],
       },
       {
         h: '4. Legal basis',
         body: [
-          'Consent (Art. 6(1)(a) GDPR) for form submissions and analytics.',
-          'Legitimate interest (Art. 6(1)(f) GDPR) for server logs needed for security and stability.',
+          'Consent (Art. 6(1)(a) GDPR) for form submissions and for analytics that uses cookies.',
+          'Legitimate interest (Art. 6(1)(f) GDPR) for server logs needed for security and stability, and for limited cookieless signals used for basic visit statistics.',
         ],
       },
       {
@@ -131,7 +131,7 @@ export const copy = {
           'Important — protect yourself: do not share sensitive personal or business data in your initial contact through this site (for example, ID documents, bank details, passwords, medical information, copies of contracts, or any confidential documents). Save those details for a secure channel directly with the chosen expert, after you have verified their identity.',
           'Email service provider: Resend (for message delivery only).',
           'Hosting provider: Vercel.',
-          'Analytics (with consent only): Google Analytics 4.',
+          'Analytics: Google Analytics 4 (cookies only with consent).',
           'We will not sell your contact details and will not share them outside the Nexa network or the processors listed above.',
         ],
       },
@@ -154,7 +154,7 @@ export const copy = {
         h: '8. Cookies',
         body: [
           'Essential cookies: for site functionality (always on).',
-          'Analytics (Google Analytics): loaded only with your explicit consent via the cookie banner. Choice is stored for 12 months.',
+          'Analytics (Google Analytics): cookies are set only with your explicit consent via the cookie banner. Choice is stored for 12 months.',
         ],
       },
       {

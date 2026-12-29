@@ -75,7 +75,7 @@ export default function CookieBanner() {
   const t = language === 'mk'
     ? {
         heading: 'Колачиња и аналитика',
-        body: 'Користиме само неопходни колачиња по дифолт. Со ваша согласност можеме да користиме Google Analytics за да го разбереме користењето на страницата. Не користиме рекламни колачиња.',
+        body: 'Користиме само неопходни колачиња по дифолт. Колачињата на Google Analytics, за да го разбереме користењето на страницата, ги вклучуваме само со ваша согласност; без неа се испраќаат само ограничени сигнали без колачиња. Не користиме рекламни колачиња.',
         learnMore: 'Прочитајте ја нашата Политика за приватност',
         acceptAll: 'Прифати ги сите',
         rejectAll: 'Одбиј ги сите',
@@ -89,7 +89,7 @@ export default function CookieBanner() {
       }
     : {
         heading: 'Cookies and analytics',
-        body: 'We use only essential cookies by default. With your consent we may use Google Analytics to understand site usage. We do not use advertising cookies.',
+        body: 'We use only essential cookies by default. Google Analytics cookies, which help us understand site usage, are switched on only with your consent; without it, only limited cookieless signals are sent. We do not use advertising cookies.',
         learnMore: 'Read our Privacy Policy',
         acceptAll: 'Accept all',
         rejectAll: 'Reject all',
