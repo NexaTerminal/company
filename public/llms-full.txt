@@ -2,35 +2,58 @@
 > Plain-text corpus of every article on company.nexa.mk (guides for running a business in North Macedonia). Generated automatically. Attribute: "Company.Nexa.mk (Nexa)".
 
 ---
-## Company Registration in North Macedonia: Register a Company (2026)
+## Company Registration in North Macedonia: How to Register a Company (2027)
 URL: https://company.nexa.mk/blog/register-company-north-macedonia
 Category: Founding a Company
 Published: 2026-05-21
-Updated: 2026-09-14
-Summary: How to register a company in North Macedonia (Macedonia): company formation via DOO or DOOEL (EUR 5,000 capital, payable within a year), 100% foreign ownership with no residency, and a flat 10% corporate profit tax.
+Updated: 2026-12-31
+Summary: How to register a company in North Macedonia: choosing a DOO or DOOEL, the 500-denar fee, EUR 5,000 capital, the steps, foreign ownership and what to do after registration.
 
-You can register a company in North Macedonia in a matter of days. Most businesses choose a limited liability company (DOO or single-member DOOEL), which requires EUR 5,000 in share capital that you can pay within one year of registration. Foreigners can own and manage a company 100%, with no residency required, and registration is handled electronically through the Central Registry's One-Stop-Shop System. Corporate profit tax is a flat 10% — among the lowest in Europe.
+You register a company in North Macedonia online, through the Central Registry. Most businesses choose a limited liability company (DOO, or DOOEL with a single owner). It needs EUR 5,000 in share capital, which you can pay within one year. The registration fee is 500 denars (about EUR 8) in 2027. Foreigners can own 100% of a company without living in the country, and corporate profit tax is a flat 10%.
+
+### Which type of company should you register?
+For most small businesses the choice is between a DOOEL (one owner) and a DOO (two or more owners). In both, the owners are not liable for the company's debts.
+FormOwnersMinimum capitalLiabilityDOOEL (single-member LLC)1EUR 5,000, within one yearLimitedDOO (LLC)2 to 50EUR 5,000, within one yearLimitedPDOO (simplified LLC)Up to 3 individualsEUR 1, paid before filingLimitedTP (sole proprietor)1 individualNoneUnlimited, with personal assets
+A joint-stock company (AD) and a branch of a foreign company are also possible. See the full comparison of legal forms.
+
+### How do you register a company, step by step?
+Choose the legal form and the capital contribution.
+Check the company name and, if you want, reserve it for 15 days (175 denars).
+Prepare the founding act, the decision on the manager and the statements by the founders and the manager.
+File online with the Central Registry, yourself with a digital certificate or through a registration agent (an authorised accountant or lawyer).
+Receive the registration decision and the tax number (EDB).
+Open a company bank account and enter the beneficial owner.
+The Central Registry gives a deadline of 4 hours to approve an application once the documents are complete and valid. Fees, documents and timing are explained in how much company registration costs and how it works.
+
+### How much share capital do you need?
+A DOO or DOOEL needs at least EUR 5,000, in denars. You do not have to pay it before the company exists, but the full amount must be paid within one year of the registration being published (Company Law, Arts. 172, 175 and 186). It can be cash or property such as equipment, vehicles or real estate; property generally needs a valuation report from an authorised appraiser.
+A PDOO needs only EUR 1, but it must be paid in full before you file (Art. 172-а). A sole proprietor needs no minimum capital.
+
+### What is the Central Registry, and how do you look up a company?
+The Central Registry of the Republic of North Macedonia (Централен регистар) is the country's official business registry. It keeps the trade register, the register of beneficial owners and the companies' annual accounts.
+Anyone can look up a company in the public company search by name or registration number (EMBS). You can type the name in Latin letters. An official extract with the company's current status (тековна состојба) costs 295 denars under the Central Registry tariff.
+
+### Can a foreigner register a company?
+Yes. Foreign individuals and companies can own 100% of a company and appoint a foreign manager, with no residency requirement. Owning and managing a company can also open a path to a residence permit. See opening a company as a foreigner.
+
+### What must you do after registration?
+Beneficial owner: enter it within 15 days, while it is free. Late entry costs micro and small companies from 2,000 to 64,000 denars.
+VAT: registration is mandatory above 2,000,000 denars in annual turnover.
+Employees: register the manager, if employed, and all employees before they start work.
+Taxes: profit tax and personal income tax are both a flat 10%. See company taxes and corporate profit tax.
+Annual accounts: file them with the Central Registry every year, as a rule by the end of February.
+The full list is in the compliance checklist for companies.
 
 ### Why register a company in North Macedonia
-North Macedonia is one of the most accessible places in Southeast Europe to start a business. The country offers a flat 10% corporate profit tax and a flat 10% personal income tax — among the lowest rates in Europe — and free-trade access to more than 650 million consumers through agreements with the EU (Stabilisation and Association Agreement), CEFTA, and EFTA. Its location on major European transport corridors, a multilingual workforce, and a low cost of living make cities like Skopje, Bitola, Ohrid, and Tetovo attractive bases for technology, services, manufacturing, and trade.
-Registration itself is fast and largely electronic. The Central Registry of the Republic of North Macedonia operates a One-Stop-Shop System that lets you register your company, obtain a tax number, and complete several formalities in a single coordinated process. For founders who want to relocate, owning and managing a company can also open a path to a residence permit.
-
-### Minimum share capital
-For a DOO or DOOEL, the minimum share capital is EUR 5,000 (in denar equivalent). An important practical point: you do not have to deposit the full amount before the company exists. The capital can be paid in cash or contributed in kind (equipment, vehicles, real estate), and the law allows it to be paid within one year of registration. In-kind contributions must be independently valued. A simplified LLC (PDOO) requires only EUR 1, and a sole proprietor (TP) requires no minimum capital at all.
-
-### Where to go next
-This guide is the starting point. From here, choose the path that fits your situation:
-Compare the legal forms — DOO, DOOEL, PDOO, AD, sole proprietor and branch.
-The step-by-step registration process — documents, cost and timeline.
-Registering as a foreigner — 100% ownership, residence permits and FDI.
-Taxes for companies — profit tax, VAT and contributions.
+Profit tax and personal income tax are both a flat 10%, among the lowest rates in Europe. Free-trade agreements with the EU (Stabilisation and Association Agreement), CEFTA and EFTA open a market of more than 650 million consumers. The country lies on major European transport corridors, has a multilingual workforce and a low cost of living.
+Sources: Law on Trade Companies and Central Registry tariff (items 47, 57, 58 and 103). Checked on 31 December 2026.
 
 ### FAQ
 Q: How long does it take to register a company in North Macedonia?
-A: The Central Registry usually issues its decision within five business days, and in straightforward cases within 24–48 hours. Allow one to two weeks from first consultation to a fully operational company including bank account and seal.
+A: The Central Registry gives a deadline of 4 hours to approve an application once the documents are complete and valid. Allow one to two weeks for the whole process, including preparing the documents and opening a bank account.
 
 Q: What is the minimum capital to open a company?
-A: A DOO or DOOEL requires EUR 5,000, which can be paid within one year of registration. A simplified LLC (PDOO) requires only EUR 1, and a sole proprietor (TP) requires no minimum capital.
+A: A DOO or DOOEL needs EUR 5,000, which can be paid within one year of the registration being published. A simplified LLC (PDOO) needs only EUR 1, paid in full before filing, and a sole proprietor (TP) needs no minimum capital.
 
 Q: Can a foreigner register a company in North Macedonia?
 A: Yes. Foreign individuals and companies can own and manage a company 100%, with no residency requirement. Company directors may also apply for a residence permit on the basis of their role.
@@ -39,13 +62,13 @@ Q: What is the difference between DOO and DOOEL?
 A: A DOOEL has a single founder; a DOO has between two and fifty. Both require EUR 5,000 minimum capital and both limit liability to the amount contributed.
 
 Q: What is the “1-euro company”?
-A: It is the simplified LLC (PDOO), which can be founded with just EUR 1 by up to three individuals. In exchange it must set aside one quarter of its annual profit into a mandatory reserve until that reserve reaches the level of standard share capital.
+A: It is the simplified LLC (PDOO), which up to three individuals can found with just EUR 1. In exchange, it must put one quarter of its annual profit into a mandatory reserve until it raises its share capital to at least EUR 5,000.
 
 Q: What taxes will my company pay?
 A: Corporate profit tax is a flat 10% and personal income tax is a flat 10%. VAT is 18% standard, with reduced rates of 10% and 5%. VAT registration becomes mandatory above MKD 2,000,000 in annual turnover.
 
-Q: Where is a company registered?
-A: At the Central Registry of the Republic of North Macedonia, through its One-Stop-Shop System, which also issues your tax number (EDB).
+Q: Where is a company registered, and how can I look one up?
+A: At the Central Registry of the Republic of North Macedonia, the official business registry. Its public search shows the basic data of any registered company free of charge; an official extract of the current status costs 295 denars.
 
 ---
 ## LLC Registration in North Macedonia: DOO, DOOEL, PDOO & AD
@@ -742,7 +765,7 @@ A: For profit tax, per diems, field allowances and separation allowances exclude
 URL: https://company.nexa.mk/blog/company-compliance-checklist-north-macedonia
 Category: Compliance
 Published: 2026-09-23
-Updated: 2026-09-23
+Updated: 2026-12-31
 Summary: Running a company means recurring legal obligations, not just registration. This checklist covers the essentials: annual accounts, beneficial-owner registration, tax filings, employment, health & safety, archiving and data protection.
 
 Registering a company is the start, not the finish. Once you are operating, a set of recurring obligations keeps your company legally compliant in North Macedonia (Macedonia) — and missing them can mean fines, blocked accounts, or problems at inspection. This is a practical, plain-language checklist of the main ongoing compliance duties for a business owner. Treat it as a map; the specifics of each item depend on your size, activity and sector.
@@ -751,7 +774,7 @@ Registering a company is the start, not the finish. Once you are operating, a se
 Every company must keep proper books and file an annual account (годишна сметка) for the previous business year with the Central Registry. As a rule the deadline is the end of February (with the electronic-submission window running slightly later, generally to mid-March). Keeping accurate, up-to-date accounting throughout the year is what makes this filing — and your tax returns — straightforward.
 
 ### Beneficial owner (UBO) registration
-Companies must register their ultimate beneficial owner(s) — the natural person(s) who ultimately own or control the company — in the beneficial-owners register kept by the Central Registry. This must be done shortly after incorporation and updated on any change (typically within 8 days of the change). It is an anti-money-laundering obligation, and late registration attracts escalating fees, so keep it current whenever ownership or control changes.
+Companies must register their ultimate beneficial owner(s) — the natural person(s) who ultimately own or control the company — in the beneficial-owners register kept by the Central Registry. This must be done within 15 days of the company's registration, and within 15 days of any change of beneficial owner. It is an anti-money-laundering obligation, and late entry costs micro and small companies from 2,000 to 64,000 denars, so keep it current whenever ownership or control changes.
 
 ### Tax filings and payments
 Your tax calendar runs all year: monthly profit-tax advances and the annual profit-tax return, VAT returns for each tax period if you are VAT-registered, and payroll taxes and contributions on salaries. Getting these right is a compliance function as much as a financial one — see our guides to company taxes, corporate profit tax and VAT.
@@ -773,7 +796,7 @@ Q: When are annual accounts due in North Macedonia?
 A: The annual account for the previous year is filed with the Central Registry, as a rule by the end of February, with the electronic-submission window running slightly later (generally to mid-March).
 
 Q: When must I register my company's beneficial owner?
-A: Shortly after incorporation and on any change of ownership or control — typically within 8 days of the change — in the beneficial-owners register at the Central Registry. Late registration attracts escalating fees.
+A: Within 15 days of the company's registration, and within 15 days of any change of beneficial owner, in the beneficial-owners register at the Central Registry. Entry is free within that time; after it, micro and small companies pay from 2,000 to 64,000 denars.
 
 Q: What are the main ongoing compliance obligations for a company?
 A: Bookkeeping and annual accounts, beneficial-owner registration, tax filings (profit tax, VAT, payroll), employment obligations, occupational health & safety, archiving, and data protection — plus any sector licences.

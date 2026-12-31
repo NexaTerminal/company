@@ -7,7 +7,7 @@
     "excerpt": "Running a company means recurring legal obligations, not just registration. This checklist covers the essentials: annual accounts, beneficial-owner registration, tax filings, employment, health & safety, archiving and data protection.",
     "author": "Nexa Legal Network",
     "publishedDate": "2026-09-23",
-    "updatedDate": "2026-09-23",
+    "updatedDate": "2026-12-31",
     "readingTime": "7 min read",
     "image": "/categories/compliance.jpg",
     "content": {
@@ -24,7 +24,7 @@
           "heading": "Beneficial owner (UBO) registration",
           "level": 2,
           "paragraphs": [
-            "<p>Companies must register their <strong>ultimate beneficial owner(s)</strong> — the natural person(s) who ultimately own or control the company — in the beneficial-owners register kept by the Central Registry. This must be done shortly after incorporation and updated on any change (typically within <strong>8 days</strong> of the change). It is an anti-money-laundering obligation, and late registration attracts escalating fees, so keep it current whenever ownership or control changes.</p>"
+            "<p>Companies must register their <strong>ultimate beneficial owner(s)</strong> — the natural person(s) who ultimately own or control the company — in the beneficial-owners register kept by the Central Registry. This must be done within <strong>15 days</strong> of the company's registration, and within 15 days of any change of beneficial owner. It is an anti-money-laundering obligation, and late entry costs micro and small companies from 2,000 to 64,000 denars, so keep it current whenever ownership or control changes.</p>"
           ]
         },
         {
@@ -71,7 +71,7 @@
     },
     "faq": [
       { "question": "When are annual accounts due in North Macedonia?", "answer": "The annual account for the previous year is filed with the Central Registry, as a rule by the end of February, with the electronic-submission window running slightly later (generally to mid-March)." },
-      { "question": "When must I register my company's beneficial owner?", "answer": "Shortly after incorporation and on any change of ownership or control — typically within 8 days of the change — in the beneficial-owners register at the Central Registry. Late registration attracts escalating fees." },
+      { "question": "When must I register my company's beneficial owner?", "answer": "Within 15 days of the company's registration, and within 15 days of any change of beneficial owner, in the beneficial-owners register at the Central Registry. Entry is free within that time; after it, micro and small companies pay from 2,000 to 64,000 denars." },
       { "question": "What are the main ongoing compliance obligations for a company?", "answer": "Bookkeeping and annual accounts, beneficial-owner registration, tax filings (profit tax, VAT, payroll), employment obligations, occupational health & safety, archiving, and data protection — plus any sector licences." }
     ],
     "relatedArticles": ["occupational-health-safety-north-macedonia", "business-records-archiving-north-macedonia", "gdpr-for-businesses-north-macedonia", "video-surveillance-rules-north-macedonia", "employee-expense-allowances-tax-north-macedonia"]
@@ -121,8 +121,8 @@
       ]
     },
     "seo": {
-      "metaTitle": "Occupational Health & Safety for Employers — North Macedonia",
-      "metaDescription": "Occupational health and safety obligations for employers in North Macedonia (Macedonia): the written safety statement and risk assessment, safety specialist, occupational-medicine health checks, and training.",
+      "metaTitle": "Occupational Health and Safety in North Macedonia: Duties",
+      "metaDescription": "What employers in North Macedonia must have for health and safety at work: a safety statement with risk assessment, a safety expert, health checks and training.",
       "keywords": ["occupational health and safety Macedonia", "безбедност и здравје при работа", "safety statement Macedonia", "risk assessment workplace Macedonia", "employer safety obligations", "health and safety at work North Macedonia"]
     },
     "faq": [
@@ -179,8 +179,8 @@
       ]
     },
     "seo": {
-      "metaTitle": "Business Records & Archiving Obligations — North Macedonia",
-      "metaDescription": "Archiving obligations for companies in North Macedonia (Macedonia): the retention plan and lists, document retention periods (payroll 45 years, accounting 10 years), the registry book, storage and destruction.",
+      "metaTitle": "How Long to Keep Business Records in North Macedonia",
+      "metaDescription": "Payroll records are kept for 45 years and accounting documents for 10. See the archiving duties of companies in North Macedonia: plan, lists and destruction.",
       "keywords": ["archiving obligations Macedonia", "архивско работење", "document retention Macedonia", "business records retention North Macedonia", "деловодник", "record keeping company Macedonia"]
     },
     "faq": [

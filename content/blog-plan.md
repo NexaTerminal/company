@@ -141,3 +141,6 @@ Each links to the matching Nexa document via `lib/nexaTools.ts`.
 | 2026-12-28 | employee-expense-allowances-tax-north-macedonia (EN+MK) | new: employee allowances, income-tax vs profit-tax limits (ЗДЛД чл. 12, 15, 16; ЗДД чл. 9; ОКД чл. 35); MK → profit-tax calculator + regres decision; link to samodaprasham К-15 guide; backlink from corporate-profit-tax. **Amounts expire 21.01.2027** (base 49,186): update per diem, separation allowance, regres, and the meal limit once the 2026 average wage is out |
 | 2026-12-31 | how-to-register-company-north-macedonia (EN+MK) | refresh: official 2027 fees (CRM tariff 26.06.2026, items 47/57/103), cost section first, notary/seal/PDOO/4-hour corrections, 6 FAQs, new titles. Update the fee every 1 January (1,200 den. in 2028, 2,742 from 2029) |
 | 2026-12-31 | company-name-rules-north-macedonia (EN+MK) | fix: name reservation fee 150 → 175 den. |
+| 2026-12-31 | register-company-north-macedonia (EN+MK) | rewrite: 2027 fee, legal-form table, numbered steps, Central Registry / company lookup section, after-registration duties, sources |
+| 2026-12-31 | 24 article pages | meta titles/descriptions shortened to ≤60 / ≤160 |
+| 2026-12-31 | company-compliance-checklist-north-macedonia (EN+MK) | fix: beneficial owner deadline 8 → 15 days, late fees added |

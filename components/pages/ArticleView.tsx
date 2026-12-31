@@ -173,7 +173,7 @@ export default function ArticleView({ locale, slug }: { locale: Locale; slug: st
                           <div className="space-y-4">
                             {s.paragraphs.map((p, j) => (
                               <div key={j}
-                                className="text-base sm:text-lg leading-relaxed text-gray-700 [&_a]:text-[#1E4DB7] [&_a:hover]:underline [&_ul]:list-disc [&_ul]:pl-6 [&_ul]:space-y-1.5 [&_table]:w-full [&_table]:text-sm [&_th]:text-left [&_th]:font-semibold [&_th]:p-2 [&_th]:border-b [&_td]:p-2 [&_td]:border-b [&_td]:border-gray-100 [&_thead]:bg-slate-50"
+                                className="overflow-x-auto text-base sm:text-lg leading-relaxed text-gray-700 [&_a]:text-[#1E4DB7] [&_a:hover]:underline [&_ul]:list-disc [&_ul]:pl-6 [&_ul]:space-y-1.5 [&_ol]:list-decimal [&_ol]:pl-6 [&_ol]:space-y-1.5 [&_table]:w-full [&_table]:text-sm [&_th]:text-left [&_th]:font-semibold [&_th]:p-2 [&_th]:border-b [&_td]:p-2 [&_td]:border-b [&_td]:border-gray-100 [&_thead]:bg-slate-50"
                                 dangerouslySetInnerHTML={{ __html: p }} />
                             ))}
                           </div>
