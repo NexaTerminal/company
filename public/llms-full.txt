@@ -80,47 +80,66 @@ A: The simplified LLC (PDOO) requires only EUR 1, and a sole proprietor (TP) req
 URL: https://company.nexa.mk/blog/how-to-register-company-north-macedonia
 Category: Founding a Company
 Published: 2026-05-21
-Updated: 2026-09-14
-Summary: The registration process through the Central Registry's One-Stop-Shop System, the documents you need, what it costs, and how long it takes.
+Updated: 2026-12-31
+Summary: What it costs to register a company in 2027, with the official Central Registry fees, the documents you need, the steps, and how long it takes.
 
-Registration is coordinated by the Central Registry of the Republic of North Macedonia through its One-Stop-Shop System, which handles the company registration and the issuance of your tax number in one process.
+Registering a DOO or DOOEL in North Macedonia costs 500 denars (about EUR 8) in Central Registry fees from 1 January 2027. Until 31 December 2026 online registration is free. Reserving the name costs another 175 denars. The EUR 5,000 share capital is not a fee: it stays in your company and can be paid within one year.
+
+### How much does it cost to register a company in North Macedonia?
+The official fees are low. What you pay in total depends mostly on whether you hire an agent and whether you have foreign documents to translate.
+ItemAmountWhen you pay itRegistering a DOO, DOOEL, PDOO or AD online500 denars in 2027 (0 until 31 December 2026)AlwaysReserving the company name175 denars for 15 daysIf you reserve the name firstEntering the beneficial owner0 denars within 15 days of registrationAlways; late entry is chargedRegistration agent (accountant or lawyer)Agreed with the agentIf you do not file yourselfDigital certificateDepends on the issuerIf you file yourself: every signatory needs oneTranslation and notaryDepends on the documentsFor documents in a foreign languageCompany bank accountDepends on the bank; for example, Stopanska Banka charges 400 denars a month for turnover up to 500,000 denarsMonthlyCompany sealDepends on the makerOptional: the law does not require a seal
+The registration fee rises every year. The Central Registry tariff adopted on 26 June 2026 sets the fee for registering a company online in four phases:
+PeriodOnline registration feeUntil 31 December 20260 denars1 January to 31 December 2027500 denars1 January to 31 December 20281,200 denarsFrom 1 January 20292,742 denars
+Share capital is separate. A DOO or DOOEL needs at least EUR 5,000. You do not have to pay it before filing, but the full amount must be paid within one year of the registration being published (Company Law, Arts. 172, 175 and 186). A PDOO needs only EUR 1, but it must be paid in full before you file (Art. 172-а).
+Do not miss the beneficial owner deadline. After the free 15 days, micro and small companies pay from 2,000 denars (up to 7 days late) to 64,000 denars (more than 90 days late).
+Sources: Central Registry tariff (items 47, 57 and 103), Central Registry service page and the Law on Trade Companies. Checked on 31 December 2026.
 
 ### The registration process, step by step
 1. Choose legal form and capital. Decide between TP, DOOEL, DOO, PDOO, or AD, and decide whether your capital contribution will be in cash or in kind.
 2. Reserve company name and activity code. Your company name must be unique and not misleading; it can be checked and reserved through the Central Registry. You also select your principal activity code from the National Classification of Activities (NKD) maintained by the State Statistical Office.
-3. Prepare and notarize founding documents. For a DOO this is the Articles of Incorporation (founding agreement); for a DOOEL it is the founding statement. You also prepare the decision appointing the manager and the statutory statements required under the Company Law. Documents are notarized.
-4. Submit to the Central Registry (One-Stop-Shop). Documents are filed electronically with the Central Registry. The One-Stop-Shop System coordinates registration and the issuance of your tax number in one process.
+3. Prepare and sign the founding documents. For a DOO this is the Articles of Incorporation (founding agreement); for a DOOEL it is the founding statement. You also prepare the decision appointing the manager and the statutory statements required under the Company Law. You do not need a notary for the founding act: the founders sign it electronically, or the registration agent certifies it with an electronic signature (Company Law, Art. 170).
+4. Submit to the Central Registry (One-Stop-Shop). Companies can be registered only online. You can file yourself, if everyone who signs has a digital certificate, or through a registration agent: an authorised accountant or lawyer. The One-Stop-Shop System coordinates registration and the issuance of your tax number in one process.
 5. Receive your registration decision and tax number. The Central Registry reviews the application and, on approval, issues the registration decision and assigns your Unique Identification Number (EDB), the tax number you will use for all financial and legal operations.
-6. Company seal and bank account. After registration you produce the company seal and open a corporate bank account. The manager generally must appear in person at the bank to finalize the account.
+6. Bank account and beneficial owner. After registration, open a corporate bank account; the manager generally must appear in person at the bank. Enter the beneficial owner in the Central Registry within 15 days, while it is free. A company seal is optional: no law or state body may require one (Company Law, Art. 92).
 
 ### Documents required
 For a DOO or DOOEL:
 Founding agreement (DOO) or founding statement (DOOEL)
 Copies of the ID card or passport of each founder
 For a corporate founder: extract from its commercial register (apostilled and translated for foreign entities)
-Proof of the share-capital payment (or the agreement to pay within one year)
+Proof of the share-capital payment, if it is already paid (a PDOO must pay in full before filing)
 Valuation report and contribution agreement for any in-kind contribution
 Decision appointing the manager
-Statutory statements required of the manager and founders under the Company Law
+Statements by the founders (Arts. 29 and 32) and by the manager (Arts. 32 and 183) under the Company Law
+ZP form with the manager's signature
+Power of attorney, if someone else files for you
 For a sole proprietor (TP):
 Application for registration
 Copy of the ID card or passport
 The required statutory statement
-Foreign documents must generally be notarized and apostilled (unless a bilateral treaty waives this) and translated into Macedonian by a certified translator.
+Documents in a foreign language must be translated into Macedonian by a certified court translator, and the translation must be notarized. Foreign public documents generally also need an apostille, unless a bilateral treaty waives it.
 
-### How much does it cost?
-The total cost is made up of several components rather than a single fee. Separately, you commit the EUR 5,000 minimum share capital for a DOO/DOOEL — this is your own money that funds the business, not a fee, and it can be paid within one year.
-ComponentNotesCentral Registry / One-Stop-Shop feeLow, fixed administrative costNotary feesDepend on capital and number of documentsCompany sealOne-offBank account openingVaries by bankTranslation & apostille (foreign docs)Only for foreign founders/documentsProfessional / agent feesOptional but recommendedShare capital (DOO/DOOEL)EUR 5,000 — your funds, payable within 1 year
-
-### How long does it take?
-Registration is one of the faster processes in the region. Once a complete set of documents is submitted, the Central Registry typically issues its decision within five business days, and in straightforward cases within 24 to 48 hours. Realistically, from first consultation to a fully operational company — including the seal, a permanent bank account, and any initial VAT or employee registration — allow one to two weeks.
+### How long does it take to register a company?
+The Central Registry gives a deadline of 4 hours to approve an application once the documents are complete and valid. If something needs correcting, you have 5 days to fix it. Preparing the documents and opening the bank account take longer, so allow one to two weeks from the first step to a working company, including any initial VAT or employee registration.
 
 ### FAQ
-Q: What documents do I need to register a company?
-A: For a DOO/DOOEL: the founding act, ID/passport copies, manager appointment decision, statutory statements, and proof of (or commitment to) the capital. Foreign documents must be notarized, apostilled, and translated into Macedonian.
+Q: How much does it cost to register a company in North Macedonia?
+A: From 1 January 2027 the Central Registry charges 500 denars (about EUR 8) to register a DOO, DOOEL, PDOO or AD online. Until 31 December 2026 it is free. Reserving the name costs 175 denars. Agent, translation and bank costs are separate.
 
-Q: How long does registration take?
-A: The Central Registry usually decides within five business days, and within 24–48 hours in straightforward cases. Allow one to two weeks to be fully operational including seal and bank account.
+Q: Do I have to pay the EUR 5,000 share capital before registration?
+A: No. For a DOO or DOOEL you can register first and pay the capital within one year of the registration being published. A PDOO needs only EUR 1, but it must be paid in full before you file.
+
+Q: Do I need a notary to register a company?
+A: Not for the founding act of a DOO or DOOEL. The founders sign it electronically, or the registration agent certifies it. You do need a notary for the translation of documents in a foreign language.
+
+Q: Can I register a company myself, without an agent?
+A: Yes. You can file online in the Central Registry's e-registration system if everyone who signs has a valid digital certificate. Otherwise, a registration agent (an authorised accountant or lawyer) files for you.
+
+Q: What documents do I need to register a company?
+A: For a DOO or DOOEL: the founding act, ID or passport copies, the decision appointing the manager, the statements by the founders and the manager, and the ZP form. Documents in a foreign language must be translated by a court translator and the translation notarized.
+
+Q: How long does company registration take in North Macedonia?
+A: The Central Registry gives a deadline of 4 hours once the documents are complete and valid. Allow one to two weeks for the whole process, including preparing the documents and opening a bank account.
 
 ---
 ## Registering a Company in North Macedonia as a Foreigner
@@ -158,10 +177,10 @@ A: Directors may apply for a renewable residence permit based on their role, and
 URL: https://company.nexa.mk/blog/company-name-rules-north-macedonia
 Category: Founding a Company
 Published: 2026-12-25
-Updated: 2026-12-25
-Summary: A company name in North Macedonia must show the activity, the seat and the legal form, be in Macedonian Cyrillic and differ clearly from every registered name. You can check it online and reserve it for 15 days for 150 denars. "Macedonia" needs a permit from the Ministry of Justice.
+Updated: 2026-12-31
+Summary: A company name in North Macedonia must show the activity, the seat and the legal form, be in Macedonian Cyrillic and differ clearly from every registered name. You can check it online and reserve it for 15 days for 175 denars. "Macedonia" needs a permit from the Ministry of Justice.
 
-A company name (назив in Macedonian, or фирма in the law; име is a person's name) in North Macedonia must indicate three things: the activity, the seat and the legal form, such as DOO or DOOEL. It must be true, written in Macedonian in Cyrillic, and clearly different from every name already in the trade register (Law on Trade Companies, Art. 45, 46, 50 and 56). You can check a name online at the Central Registry and reserve it for 15 calendar days for 150 denars. The word "Macedonia" is allowed only with a permit from the Ministry of Justice (Art. 48).
+A company name (назив in Macedonian, or фирма in the law; име is a person's name) in North Macedonia must indicate three things: the activity, the seat and the legal form, such as DOO or DOOEL. It must be true, written in Macedonian in Cyrillic, and clearly different from every name already in the trade register (Law on Trade Companies, Art. 45, 46, 50 and 56). You can check a name online at the Central Registry and reserve it for 15 calendar days for 175 denars. The word "Macedonia" is allowed only with a permit from the Ministry of Justice (Art. 48).
 
 ### What must a company name contain?
 Every company name needs an indication of what the company does, where its seat is, and its legal form (Art. 46(1)). Most founders also add a distinctive word, because that is what sets the company apart from others in the same trade and city. A made-up example: Друштво за трговија ПРИМЕР ДООЕЛ Битола shows the activity (trade), the distinctive word, the form and the seat.
@@ -191,7 +210,7 @@ Use the Central Registry's online name check and reservation. The check needs no
 1. Search in Cyrillic. The search accepts only Macedonian Cyrillic. Enter part of the name, not only the whole, so that close variants also appear.
 2. Judge the similarity yourself. The search shows what exists; it does not approve your name. The Registry keeps the right to refuse a name that is too similar to a registered or reserved one.
 3. Look for trademarks too. A name that is free in the register can still infringe a protected trademark.
-4. Create an account and reserve. Enter the exact name and pay 150 denars by card. The name is protected for 15 calendar days.
+4. Create an account and reserve. Enter the exact name and pay 175 denars by card. The name is protected for 15 calendar days.
 5. File the registration in time. Have your founding documents ready before you reserve. The next steps are in our guide on how to register a company.
 Fee and reservation period checked on the Central Registry's website on 25 December 2026.
 
@@ -212,13 +231,13 @@ Branches work under the name of the parent company, with their own seat and the 
 
 ### How do you change or transfer a company name?
 The name is set in the founding act, so changing it means amending that act and registering the change (Art. 44). In a DOO, the members decide with at least three quarters of all votes, unless the founding agreement requires more (Art. 252(1)). The manager, or a person they authorise, files the decision and the consolidated text of the agreement with the trade register (Art. 253). In a DOOEL, the sole member decides.
-You cannot sell a name on its own. It is transferred only together with the business or its predominant part, and a name containing a person's name also needs that person's consent (Art. 53). When a member joins or leaves, the company can keep its name (Art. 54), so a share transfer does not require a new one. Legal basis checked on 25 December 2026.
+You cannot sell a name on its own. It is transferred only together with the business or its predominant part, and a name containing a person's name also needs that person's consent (Art. 53). When a member joins or leaves, the company can keep its name (Art. 54), so a share transfer does not require a new one. Legal basis checked on 31 December 2026.
 
 Before you pay for a logo, a domain and a sign, do three things: search the register for close variants, check for trademarks, and find out whether your name needs a permit. Then reserve it once your founding documents are ready, because 15 days pass quickly.
 
 ### FAQ
 Q: How much does it cost to reserve a company name in North Macedonia?
-A: 150 denars, paid online by card on the Central Registry website. The reserved name is protected for 15 calendar days (checked on 25 December 2026).
+A: 175 denars, paid online by card on the Central Registry website. The reserved name is protected for 15 calendar days (checked on 31 December 2026).
 
 Q: Can I use the word "Macedonia" in my company name?
 A: Only with a permit from the Ministry of Justice. This also covers words derived from "Macedonia", its abbreviations, the flag and the coat of arms (Law on Trade Companies, Art. 48(1)).
