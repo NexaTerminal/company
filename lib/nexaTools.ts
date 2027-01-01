@@ -136,7 +136,7 @@ type ToolKey = keyof typeof TOOLS;
 const ARTICLE_TOOLS: Record<string, { primary: ToolKey; more?: ToolKey[]; after: number }> = {
   // Registration
   'register-company-north-macedonia': { primary: 'osnovanje', more: ['testBiznis'], after: 1 },
-  'company-legal-forms-north-macedonia': { primary: 'osnovanje', more: ['testBiznis'], after: 0 },
+  'company-legal-forms-north-macedonia': { primary: 'osnovanje', more: ['testBiznis'], after: 1 },
   'how-to-register-company-north-macedonia': { primary: 'osnovanje', more: ['testBiznis'], after: 1 },
   'register-company-as-foreigner': { primary: 'osnovanje', more: ['proverka'], after: 2 },
   'company-name-rules-north-macedonia': { primary: 'osnovanje', more: ['promeni'], after: 4 },

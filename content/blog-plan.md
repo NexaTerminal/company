@@ -144,3 +144,4 @@ Each links to the matching Nexa document via `lib/nexaTools.ts`.
 | 2026-12-31 | register-company-north-macedonia (EN+MK) | rewrite: 2027 fee, legal-form table, numbered steps, Central Registry / company lookup section, after-registration duties, sources |
 | 2026-12-31 | 24 article pages | meta titles/descriptions shortened to ≤60 / ≤160 |
 | 2026-12-31 | company-compliance-checklist-north-macedonia (EN+MK) | fix: beneficial owner deadline 8 → 15 days, late fees added |
+| 2026-12-31 | company-legal-forms-north-macedonia (EN+MK) | rewrite: DOOEL meaning first, comparison table, DOO vs DOOEL, PDOO conditions corrected (ЗТД чл. 172-а), TP vs DOOEL with tax example, AD, branch; 6 FAQs, sources (ЗТД, УЈП) |

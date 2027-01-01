@@ -128,33 +128,86 @@
     "id": "reg-2",
     "slug": "company-legal-forms-north-macedonia",
     "category_id": "1",
-    "title": "LLC Registration in North Macedonia: DOO, DOOEL, PDOO & AD",
-    "excerpt": "LLC registration in Macedonia means a DOO or DOOEL. Compare the company legal forms — DOO, DOOEL (single-member LLC), PDOO, AD, sole proprietor and branch — by founders, capital, liability and best use.",
+    "title": "What Is a DOOEL? DOO, DOOEL, PDOO, TP and AD Compared",
+    "excerpt": "A DOOEL is a limited liability company with one owner; a DOO has two to fifty. Compare every company form in North Macedonia by owners, capital, liability and tax.",
     "author": "Nexa Legal Network",
     "publishedDate": "2026-05-21",
-    "updatedDate": "2026-09-14",
-    "readingTime": "7 min read",
+    "updatedDate": "2026-12-31",
+    "readingTime": "8 min read",
     "image": "/marketing-6.jpg",
     "content": {
-      "introduction": "<p>The legal form you choose determines your liability, your capital requirements, and your reporting obligations. North Macedonia recognizes several forms; most new businesses choose between the sole proprietor and one of the limited liability variants.</p>",
+      "introduction": "<p><strong>A DOOEL is a limited liability company with a single owner.</strong> It needs share capital of at least EUR 5,000, and the owner is not liable for the company's debts. With two or more owners, up to 50, the same company is called a DOO. The other options are the PDOO, which starts from EUR 1, the sole proprietor (TP) and the joint-stock company (AD).</p>",
       "sections": [
         {
-          "heading": "The main legal forms",
+          "heading": "What does DOOEL mean?",
           "level": 2,
           "paragraphs": [
-            "<p><strong>DOO — Limited Liability Company.</strong> The most common choice for small and medium businesses. A DOO can have between 2 and 50 founders, who may be individuals or legal entities, domestic or foreign. Liability is limited to each member's <a href=\"/blog/vlog-vs-udel-north-macedonia\">capital contribution</a>. The minimum share capital is EUR 5,000, which may be contributed in cash or in kind and may be paid within one year of registration.</p>",
-            "<p><strong>DOOEL — Single-Member LLC.</strong> A DOO with exactly one founder. It carries the same EUR 5,000 minimum capital and the same limited-liability protection. This is the typical structure for a solo entrepreneur or a wholly-owned subsidiary.</p>",
-            "<p><strong>TP — Sole Proprietor (Trgovec Poedinec).</strong> A business run by a single individual who is personally liable for all obligations of the business with their entire personal assets. There is no minimum capital. It is the simplest and cheapest form, commonly used by craftspeople, farmers, artists, carriers, and small service providers — but the unlimited personal liability is a significant trade-off.</p>",
-            "<p><strong>PDOO — Simplified LLC (the “1-euro company”).</strong> A simplified limited liability company can be founded by up to three individuals, one of whom is the manager. The minimum share capital is just EUR 1 (in denar equivalent), with a minimum nominal share of 10 cents. In exchange for the low entry capital, a PDOO must build a mandatory reserve by setting aside one quarter of its annual profit until the reserve reaches the level of standard share capital. It is designed to lower the barrier for first-time founders.</p>",
-            "<p><strong>AD — Joint-Stock Company.</strong> Suitable for larger businesses and those that may raise capital from many shareholders. Minimum capital is higher — broadly EUR 25,000 for a private AD and EUR 50,000 for a public AD — and governance requirements are more demanding.</p>",
-            "<p><strong>Branch &amp; Representative Office.</strong> A <a href=\"/blog/register-company-as-foreigner\">foreign company</a> can register a branch (podružnica), which is not a separate legal entity but can conduct commercial activity, or a representative office (pretstavništvo), which is limited to market research and promotion and cannot trade.</p>"
+            "<p>DOOEL (ДООЕЛ) stands for <em>društvo so ograničena odgovornost od edno lice</em>: “limited liability company of one person”. DOO (ДОО) is the same phrase without “of one person”. The law requires one of these labels in every such company's name (Art. 169), so you will see it on contracts, invoices and bank details.</p>",
+            "<p>In English, a DOOEL is a <strong>single-member LLC</strong>, close to a one-owner Ltd in the UK or a one-person GmbH in Germany. In a name such as “Example DOOEL Skopje”, the last word is the city where the company has its registered seat. To check that such a company exists, search the <a href=\"/blog/register-company-north-macedonia\">Central Registry</a>.</p>"
           ]
         },
         {
-          "heading": "Entity comparison",
+          "heading": "How do DOO, DOOEL, PDOO, TP and AD compare?",
           "level": 2,
           "paragraphs": [
-            "<table><thead><tr><th>Entity</th><th>Founders</th><th>Min. capital</th><th>Liability</th><th>Best for</th></tr></thead><tbody><tr><td>Sole Proprietor (TP)</td><td>1 individual</td><td>None</td><td>Unlimited (personal)</td><td>Craftspeople, freelancers, micro-business</td></tr><tr><td>Single-Member LLC (DOOEL)</td><td>1</td><td>EUR 5,000 (within 1 yr)</td><td>Limited to contribution</td><td>Solo entrepreneur, subsidiary</td></tr><tr><td>Limited Liability Company (DOO)</td><td>2–50</td><td>EUR 5,000 (within 1 yr)</td><td>Limited to contribution</td><td>SMEs, partnerships</td></tr><tr><td>Simplified LLC (PDOO)</td><td>Up to 3 individuals</td><td>EUR 1</td><td>Limited (with mandatory reserve)</td><td>First-time founders, low capital</td></tr><tr><td>Joint-Stock Company (AD)</td><td>1+ shareholders</td><td>EUR 25,000 private / 50,000 public</td><td>Limited to shares</td><td>Large/capital-raising businesses</td></tr><tr><td>Branch (Podružnica)</td><td>n/a (foreign parent)</td><td>n/a</td><td>Parent liable</td><td>Foreign company entering the market</td></tr></tbody></table>"
+            "<table><thead><tr><th>Form</th><th>Owners</th><th>Minimum capital</th><th>Who is liable for debts</th><th>Best for</th></tr></thead><tbody><tr><td>DOOEL</td><td>1 person or company</td><td>EUR 5,000, within one year</td><td>The company</td><td>One founder, or a subsidiary</td></tr><tr><td>DOO</td><td>2 to 50</td><td>EUR 5,000, within one year</td><td>The company</td><td>Partners, small and medium businesses</td></tr><tr><td>PDOO</td><td>1 to 3 individuals, one of them the manager</td><td>EUR 1, paid before filing</td><td>The company</td><td>First business with little capital</td></tr><tr><td>TP (sole proprietor)</td><td>1 individual living in the country</td><td>None</td><td>The owner, with all personal property</td><td>Small trade with low risk</td></tr><tr><td>AD (joint-stock)</td><td>1 or more shareholders</td><td>EUR 25,000, or 50,000 with a public share offer</td><td>The company</td><td>Large businesses raising capital</td></tr><tr><td>Branch</td><td>A foreign company</td><td>None</td><td>The foreign company</td><td>Foreign companies already trading</td></tr></tbody></table>",
+            "<p>There are also general and limited partnerships (JTD and KD), in which at least one partner is liable with all their property. Few new businesses need them.</p>"
+          ]
+        },
+        {
+          "heading": "What is the difference between a DOO and a DOOEL?",
+          "level": 2,
+          "paragraphs": [
+            "<p>Only the number of owners. Capital, tax and limited liability are the same. What changes in practice is how decisions are made:</p>",
+            "<table><thead><tr><th></th><th>DOOEL</th><th>DOO</th></tr></thead><tbody><tr><td>Founding act</td><td>Founding statement, signed by the owner</td><td>Founding agreement between all members</td></tr><tr><td>Decisions</td><td>The owner alone, recorded in the book of decisions</td><td>The members' meeting, by vote</td></tr><tr><td>Management</td><td>The owner, or a manager they appoint</td><td>One or more managers</td></tr><tr><td>If an owner dies</td><td>The company ends only if the heirs do not ask to continue it</td><td>The other members remain</td></tr></tbody></table>",
+            "<p>You can pay the EUR 5,000 in cash or in kind, and each contribution must be at least EUR 100 (Art. 174). See <a href=\"/blog/vlog-vs-udel-north-macedonia\">how a contribution differs from a share</a>.</p>",
+            "<p><strong>Owners of a DOOEL should keep one rule in mind.</strong> If you are both owner and manager, every contract between you and your company must be in writing or entered in minutes (Art. 243). That includes a loan you give the company.</p>",
+            "<p>A DOOEL becomes a DOO when a second member joins, for example by <a href=\"/blog/transfer-sale-company-share-north-macedonia\">buying a share</a>. The company stays the same legal entity.</p>"
+          ]
+        },
+        {
+          "heading": "What is a PDOO, the “1-euro company”?",
+          "level": 2,
+          "paragraphs": [
+            "<p>A PDOO (ПДОО) is a simplified limited liability company for up to three individuals. A company cannot be a founder. The low capital comes with conditions (Art. 172-a):</p>",
+            "<ul><li>The capital is paid in cash only, and in full <strong>before</strong> you file the registration.</li><li>A quarter of each year's profit must go into a mandatory reserve.</li><li>The reserve can be used only to cover losses or to increase the share capital.</li><li>These conditions end when you raise the share capital to EUR 5,000. Filling the reserve is not enough on its own.</li></ul>",
+            "<p>In a DOO or DOOEL, the yearly reserve is only 5% of profit, until it reaches a tenth of the share capital (Art. 485). If you can contribute EUR 5,000 within the first year, a DOOEL leaves you more freedom to pay out profit.</p>"
+          ]
+        },
+        {
+          "heading": "Sole proprietor (TP) or DOOEL: which is better?",
+          "level": 2,
+          "paragraphs": [
+            "<p>The main difference is risk. A sole proprietor is liable for business debts with <strong>all their property</strong>, including a home and savings (Art. 12). In a DOOEL you risk only what you put into the company.</p>",
+            "<table><thead><tr><th></th><th>TP</th><th>DOOEL</th></tr></thead><tbody><tr><td>Liability</td><td>Unlimited, personal</td><td>Limited to the company's property</td></tr><tr><td>Who can open it</td><td>A person permanently living in North Macedonia</td><td>Any person or company, including foreigners</td></tr><tr><td>Tax on profit</td><td>10% personal income tax</td><td>10% profit tax</td></tr><tr><td>Tax when you take the profit</td><td>None</td><td>10% on the dividend</td></tr><tr><td>Name</td><td>Your first name, father's name and surname, plus TP</td><td>A name you choose, plus DOOEL</td></tr><tr><td>Annual account</td><td>Yes, by 15 March</td><td>Yes</td></tr></tbody></table>",
+            "<p><strong>Example:</strong> on a profit of 1,000,000 denars, a sole proprietor pays 100,000 in tax. A DOOEL pays 100,000, and if the remaining 900,000 were all paid out, the owner would pay another 90,000. If the profit stays in the company, there is no second tax. Social contributions and the mandatory reserve are not included.</p>",
+            "<p>A person can be registered as only one sole proprietor at a time (Art. 14). Craftspeople, farmers and professions such as lawyers and doctors usually register with their own chamber or register instead. For the other taxes, see <a href=\"/blog/company-taxes-north-macedonia\">company taxes in North Macedonia</a>.</p>"
+          ]
+        },
+        {
+          "heading": "When do you need a joint-stock company (AD)?",
+          "level": 2,
+          "paragraphs": [
+            "<p>An AD divides its capital into shares that are kept electronically in the Central Securities Depository and can be freely transferred. It suits large businesses that want many investors. Special laws require this form for some activities, such as banking.</p>",
+            "<p>At least 25% of the cash price of each share must be paid before registration, and the total paid in must be at least EUR 12,500, or EUR 25,000 with a public offer. The rest is due within three years (Art. 290). An AD also needs a board of directors, or a management body with a supervisory board (Art. 342).</p>"
+          ]
+        },
+        {
+          "heading": "Branch or representative office of a foreign company",
+          "level": 2,
+          "paragraphs": [
+            "<p>A branch can do the same business as its foreign parent, but it is not a separate legal entity. The parent is liable for its debts with all its property (Arts. 586 and 590). A representative office cannot trade at all (Art. 596).</p>",
+            "<p>Many foreign owners choose a DOOEL instead, because it keeps the risk inside the Macedonian company. See <a href=\"/blog/register-company-as-foreigner\">opening a company as a foreigner</a>.</p>"
+          ]
+        },
+        {
+          "heading": "Which form should you choose, and can you change it later?",
+          "level": 2,
+          "paragraphs": [
+            "<ul><li><strong>One owner:</strong> DOOEL.</li><li><strong>Two or more owners:</strong> DOO.</li><li><strong>Little money to start, up to three people:</strong> PDOO.</li><li><strong>Small trade with almost no debts or risk:</strong> TP can be enough.</li><li><strong>Many investors:</strong> AD.</li></ul>",
+            "<p>Limited liability has limits. The court can hold owners personally liable if they misuse the company to harm creditors or treat its property as their own (Art. 28). Also, if a DOO or DOOEL you co-own has a blocked bank account, you cannot found another company until it is unblocked (Art. 29).</p>",
+            "<p>A company can change into another form without liquidation and keeps its rights and obligations (Arts. 508 and 509). When you are ready, see <a href=\"/blog/how-to-register-company-north-macedonia\">the registration cost and documents</a>.</p>",
+            "<p>Sources: <a href=\"https://www.crm.com.mk/CRMPublicPortalApi/api/files/a1754409-1749-426f-b195-0db1b44ffbf8?ln=1\" target=\"_blank\" rel=\"noopener noreferrer\">Law on Trade Companies</a>, and the Public Revenue Office's guides on <a href=\"https://ujp.gov.mk/files/attachment/0000/0730/08-2102-1-Odanocuvanje_na_prihodi_ostvareni_od_vrsenje_na_samostojna_dejnost_09.03.2026.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">self-employment income</a> and <a href=\"https://www.ujp.gov.mk/mk/vodic/category/543\" target=\"_blank\" rel=\"noopener noreferrer\">dividends</a>. Checked on 31 December 2026.</p>"
           ]
         }
       ]
@@ -162,13 +215,48 @@
     "seo": {
       "metaTitle": "DOOEL Meaning: DOO, DOOEL, PDOO and AD in North Macedonia",
       "metaDescription": "A DOOEL is a single-member limited liability company; a DOO has 2 to 50 members. Compare DOO, DOOEL, PDOO (€1) and AD by owners, capital and liability.",
-      "keywords": ["LLC registration Macedonia", "LLC registration North Macedonia", "DOO registration Macedonia", "DOOEL registration Macedonia", "DOO vs DOOEL", "limited liability company Macedonia", "company legal forms Macedonia"]
+      "keywords": [
+        "DOOEL meaning",
+        "what is a DOOEL",
+        "DOO meaning",
+        "DOO vs DOOEL",
+        "PDOO",
+        "sole proprietor North Macedonia",
+        "LLC registration North Macedonia"
+      ]
     },
     "faq": [
-      { "question": "What is the difference between a DOO and a DOOEL?", "answer": "A DOOEL has a single founder; a DOO has between two and fifty founders. Both require EUR 5,000 minimum capital and both limit liability to the amount contributed." },
-      { "question": "Which legal form has the lowest capital?", "answer": "The simplified LLC (PDOO) requires only EUR 1, and a sole proprietor (TP) requires no minimum capital — though the sole proprietor carries unlimited personal liability." }
+      {
+        "question": "What does DOOEL mean in English?",
+        "answer": "DOOEL means a limited liability company with one owner, or single-member LLC. The letters stand for the Macedonian “društvo so ograničena odgovornost od edno lice”."
+      },
+      {
+        "question": "What is the difference between a DOO and a DOOEL?",
+        "answer": "The number of owners. A DOOEL has one owner and a DOO has two to fifty. Both need EUR 5,000 in capital, and in both the owners are not liable for the company's debts."
+      },
+      {
+        "question": "Is a DOO the same as an LLC?",
+        "answer": "Yes, in practice. A DOO is North Macedonia's limited liability company, similar to an LLC in the US, a Ltd in the UK or a GmbH in Germany."
+      },
+      {
+        "question": "Can a foreigner own a DOOEL?",
+        "answer": "Yes. A foreign person or company can own 100% of a DOOEL. A sole proprietor (TP), in contrast, must live permanently in North Macedonia."
+      },
+      {
+        "question": "Which legal form needs the least capital?",
+        "answer": "A sole proprietor (TP) needs no capital but is liable with all personal property. A PDOO needs EUR 1 and keeps liability limited. A DOO or DOOEL needs EUR 5,000, which can be paid within one year."
+      },
+      {
+        "question": "Is a sole proprietor cheaper than a DOOEL in tax?",
+        "answer": "If you take all the profit out, yes: a sole proprietor pays 10% once, while a DOOEL pays 10% profit tax and the owner 10% on the dividend. If the profit stays in the company, the rate is the same."
+      }
     ],
-    "relatedArticles": ["register-company-north-macedonia", "how-to-register-company-north-macedonia", "register-company-as-foreigner", "company-name-rules-north-macedonia"]
+    "relatedArticles": [
+      "register-company-north-macedonia",
+      "how-to-register-company-north-macedonia",
+      "register-company-as-foreigner",
+      "company-name-rules-north-macedonia"
+    ]
   },
   {
     "id": "reg-3",
